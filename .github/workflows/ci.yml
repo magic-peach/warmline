@@ -24,6 +24,10 @@ jobs:
           node-version: 24
           cache: npm
       - run: npm ci
+        env:
+          # onnxruntime-node (used only by the local embedding script) would download
+          # CUDA binaries here; CI doesn't need them.
+          ONNXRUNTIME_NODE_INSTALL: skip
       - run: npm run typecheck
       - run: npm run lint
       - run: npm test
