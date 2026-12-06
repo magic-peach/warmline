@@ -1,0 +1,122 @@
+// The truthfulness guard. A sentence is supported when every specific thing it says
+// (names, numbers, places, schools, companies, tools) appears in a fact it cites.
+// First-person claims ("I built…") need a fact about the user; claims about the startup
+// need a fact about them. The checker never rewrites text: it flags, and the user edits.
+import { SPAM_PHRASES } from "../knowledge";
+import type { DraftSentence } from "../types";
+import type { FactBook } from "./factbook";
+
+export const MAX_WORDS = 120;
+
+const ALWAYS_OK = new Set(
+  [
+    "i", "i'm", "i've", "i'd", "i'll", "hi", "hello", "hey", "dear", "thanks", "thank", "best", "regards",
+    "cheers", "warmly", "sincerely", "would", "could", "happy", "looking", "if", "no", "yes", "and", "but",
+    "also", "since", "while", "your", "you", "we", "our", "my", "the", "a", "an", "it", "this", "that",
+    "monday", "tuesday", "wednesday", "thursday", "friday", "next", "week", "p.s", "ps", "quick", "question",
+    "following", "just", "re", "still", "either", "way", "whenever", "totally", "understand", "fair",
+    "in", "on", "at", "for", "as", "like", "with", "after", "before", "when", "what", "how", "why",
+    "sorry", "great", "good", "glad", "keen", "excited", "curious", "one", "two", "three", "15", "20",
+    "minutes", "minute", "call", "chat", "coffee", "remote", "india", "engineering", "engineer",
+  ].map((w) => w.toLowerCase()),
+);
+
+const FIRST_PERSON_CLAIM =
+  /\b(I|I've|I have|I'm|I am)\s+(?:also\s+|recently\s+|just\s+)?(built|build|building|worked|working|interned|studied|study|studying|led|shipped|won|published|created|founded|graduated|contributed|wrote|maintain|maintained|ran|run|developed|designed|deployed|scaled)\b/i;
+const THEM_CLAIM =
+  /\b(you|your team|you've|you're)\s+(?:just\s+|recently\s+)?(raised|grew|launched|built|are hiring|hired|scaled|shipped|announced|won|closed)\b/i;
+
+export type SentenceCheck = {
+  index: number;
+  ok: boolean;
+  unsupported: string[];
+  problems: string[];
+};
+
+export type DraftCheck = {
+  words: number;
+  sentences: SentenceCheck[];
+  spam: string[];
+  personalised: boolean;
+  hasAsk: boolean;
+  overLimit: boolean;
+  score: number; // 0..100
+  issues: string[];
+};
+
+/** Tokens that make a specific claim: capitalised words (not sentence-initial), acronyms, numbers. */
+export function claimTokens(text: string): string[] {
+  const words = text.match(/[A-Za-z0-9][A-Za-z0-9.+#'’&-]*/g) ?? [];
+  const out: string[] = [];
+  words.forEach((w, i) => {
+    const clean = w.replace(/[.'’]+$/, "").replace(/’/g, "'");
+    if (!clean) return;
+    const isNumber = /\d/.test(clean);
+    const isAcronym = /^[A-Z]{2,}[A-Za-z]*$/.test(clean);
+    const isCapital = /^[A-Z]/.test(clean) && i > 0;
+    if (isNumber || isAcronym || isCapital) out.push(clean);
+  });
+  return out;
+}
+
+const lc = (s: string) => s.toLowerCase().replace(/’/g, "'");
+
+export function checkSentence(s: DraftSentence, index: number, book: FactBook, names: string[]): SentenceCheck {
+  const cited = s.factIds.map((id) => book.get(id)).filter((f): f is NonNullable<typeof f> => Boolean(f));
+  const problems: string[] = [];
+  const missing = s.factIds.filter((id) => !book.has(id));
+  if (missing.length) problems.push(`cites facts that don't exist: ${missing.join(", ")}`);
+
+  const haystack = lc(cited.map((f) => `${f.value} ${f.evidence ?? ""}`).join(" | "));
+  const nameOk = names.map(lc);
+  const unsupported = claimTokens(s.text).filter((t) => {
+    const w = lc(t);
+    if (ALWAYS_OK.has(w) || /^\d{1,2}-minute$/.test(w)) return false;
+    if (nameOk.some((n) => n === w || n.split(/\s+/).includes(w))) return false;
+    return !haystack.includes(w);
+  });
+  if (unsupported.length) problems.push(`not in the facts it cites: ${unsupported.join(", ")}`);
+
+  if (FIRST_PERSON_CLAIM.test(s.text) && !cited.some((f) => f.side === "you"))
+    problems.push("says something about you without citing a fact from your CV or profile");
+  if (THEM_CLAIM.test(s.text) && !cited.some((f) => f.side === "them"))
+    problems.push("says something about them without citing a public fact");
+
+  return { index, ok: problems.length === 0, unsupported, problems };
+}
+
+export function wordCount(text: string): number {
+  return (text.match(/\S+/g) ?? []).length;
+}
+
+export function checkDraft(
+  sentences: DraftSentence[],
+  book: FactBook,
+  opts: { founderName: string; startupName: string; userName: string },
+): DraftCheck {
+  const names = [opts.founderName, opts.startupName, opts.userName].filter(Boolean);
+  const body = sentences.map((s) => s.text).join(" ");
+  const words = wordCount(body);
+  const checks = sentences.map((s, i) => checkSentence(s, i, book, names));
+  const lower = lc(body);
+  const spam = SPAM_PHRASES.filter((p) => lower.includes(p));
+  const first = lc(opts.founderName.split(/\s+/)[0] ?? "");
+  const mentionsThem = (first && lower.includes(first)) || lower.includes(lc(opts.startupName));
+  const sharedFact = sentences.some((s) => s.factIds.some((id) => id.startsWith("you:") && id !== "you:name") && s.factIds.some((id) => id.startsWith("them:") && id !== "them:name"));
+  const personalised = Boolean(mentionsThem && sharedFact);
+  const asks = (body.match(/\?/g) ?? []).length;
+  const hasAsk = asks >= 1;
+
+  const issues: string[] = [];
+  const bad = checks.filter((c) => !c.ok).length;
+  if (bad) issues.push(`${bad} sentence${bad > 1 ? "s" : ""} not backed by a fact`);
+  if (words > MAX_WORDS) issues.push(`${words} words; keep it under ${MAX_WORDS}`);
+  if (spam.length) issues.push(`sounds like spam: ${spam.map((p) => `"${p}"`).join(", ")}`);
+  if (!personalised) issues.push("no sentence connects a fact about you with a fact about them");
+  if (!hasAsk) issues.push("no clear ask (a question they can answer)");
+  if (asks > 2) issues.push("more than one ask");
+
+  let score = 100 - 25 * bad - (words > MAX_WORDS ? 15 : 0) - 10 * spam.length - (personalised ? 0 : 20) - (hasAsk ? 0 : 10) - (asks > 2 ? 5 : 0);
+  score = Math.max(0, Math.min(100, score));
+  return { words, sentences: checks, spam, personalised, hasAsk, overLimit: words > MAX_WORDS, score, issues };
+}

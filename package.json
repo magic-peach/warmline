@@ -1,0 +1,47 @@
+{
+  "name": "warmline",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "eslint",
+    "data:yc": "node scripts/data/fetch-yc.mjs",
+    "data:careers": "node scripts/data/fetch-careers.mjs",
+    "data:select": "node scripts/data/select.mjs",
+    "data:emails": "node scripts/emails/run.mjs",
+    "test": "vitest run",
+    "e2e": "playwright test",
+    "typecheck": "tsc --noEmit",
+    "data:embed": "node scripts/data/embed.mjs",
+    "data:all": "npm run data:yc && npm run data:careers && npm run data:select && npm run data:emails && npm run data:select && npm run data:embed"
+  },
+  "dependencies": {
+    "@huggingface/transformers": "^4.3.2",
+    "@mlc-ai/web-llm": "^0.2.89",
+    "dexie": "^4.4.7",
+    "dexie-react-hooks": "^4.4.0",
+    "next": "16.5.0",
+    "nodemailer": "^10.6.4",
+    "pdfjs-dist": "^6.5.438",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.65.2",
+    "@tailwindcss/turbopack": "4.3.3",
+    "@types/node": "^24.19.4",
+    "@types/nodemailer": "^8.0.2",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "eslint": "^10",
+    "eslint-config-next": "16.5.0",
+    "fake-indexeddb": "^6.2.9",
+    "tailwindcss": "4.3.3",
+    "typescript": "^5",
+    "vitest": "^5.1.2"
+  },
+  "type": "module"
+}

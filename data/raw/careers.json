@@ -1,0 +1,676 @@
+{
+ "swadesh": {
+  "checked_at": "2026-12-06T19:32:11.591Z",
+  "homepage": "http://www.swadesh.co",
+  "careers_url": null,
+  "engineering": [],
+  "status": "no careers link found"
+ },
+ "exly": {
+  "checked_at": "2026-12-06T19:32:11.603Z",
+  "homepage": "https://exlyapp.com/",
+  "careers_url": null,
+  "engineering": [],
+  "status": "no careers link found"
+ },
+ "cityfurnish": {
+  "checked_at": "2026-12-06T19:30:50.782Z",
+  "homepage": "https://cityfurnish.com/",
+  "careers_url": "https://cityfurnish.com/pages/careers",
+  "engineering": [],
+  "status": "careers page, no engineering role found in its HTML"
+ },
+ "dockup": {
+  "checked_at": "2026-12-06T19:32:11.613Z",
+  "homepage": "https://getdockup.com/",
+  "careers_url": null,
+  "engineering": [],
+  "status": "no careers link found"
+ },
+ "fampay": {
+  "checked_at": "2026-12-06T19:30:55.792Z",
+  "homepage": "https://fampay.in",
+  "careers_url": "https://www.famapp.in/careers/",
+  "engineering": [],
+  "status": "careers page, no engineering role found in its HTML"
+ },
+ "kosh": {
+  "checked_at": "2026-12-06T19:32:11.617Z",
+  "homepage": "https://getkosh.com",
+  "careers_url": null,
+  "engineering": [],
+  "status": "no careers link found"
+ },
+ "farmtheory": {
+  "checked_at": "2026-12-06T19:32:11.618Z",
+  "homepage": "http://farmtheory.in/",
+  "careers_url": null,
+  "engineering": [],
+  "status": "no careers link found"
+ },
+ "zeo-route-planner": {
+  "checked_at": "2026-12-06T19:31:02.753Z",
+  "homepage": "https://zeorouteplanner.com",
+  "careers_url": "https://zeorouteplanner.com/category/job-career-opportunities-in-delivery/",
+  "engineering": [],
+  "status": "careers page, no engineering role found in its HTML"
+ },
+ "hiration": {
+  "checked_at": "2026-12-06T19:31:06.019Z",
+  "homepage": "https://www.hiration.com/",
+  "careers_url": "https://www.hiration.com/app",
+  "engineering": [],
+  "status": "careers page, no engineering role found in its HTML"
+ },
+ "anatomic": {
+  "checked_at": "2026-12-06T19:32:11.632Z",
+  "homepage": "https://askanatomic.com",
+  "careers_url": null,
+  "engineering": [],
+  "status": "no careers link found"
+ },
+ "spenny": {
+  "checked_at": "2026-12-06T19:31:11.750Z",
+  "homepage": "http://spennyapp.com",
+  "careers_url": "https://angel.co/company/spenny",
+  "engineering": [
+   "Senior Software Engineer - Platform Services",
+   "Junior Software Engineer Jobs",
+   "Remote Software Engineer Jobs",
+   "Software Engineer Jobs",
+   "Software Engineer Jobs in San Francisco",
+   "Software Engineer Jobs in New York City"
+  ],
+  "status": "engineering roles listed"
+ },
+ "volopay": {
+  "checked_at": "2026-12-06T19:31:15.733Z",
+  "homepage": "https://www.volopay.com/",
+  "careers_url": "https://app.dover.io/dover/careers/ebed3959-fa8a-4719-b143-0730e1223ec8",
+  "engineering": [],
+  "status": "careers page, no engineering role found in its HTML"
+ },
+ "cradle": {
+  "checked_at": "2026-12-06T19:32:13.160Z",
+  "homepage": "https://www.cradlefinance.com",
+  "careers_url": null,
+  "engineering": [],
+  "status": "homepage HTTP ENOTFOUND"
+ },
+ "wareiq": {
+  "checked_at": "2026-12-06T19:31:22.350Z",
+  "homepage": "https://www.wareiq.com/",
+  "careers_url": "https://wareiq.com/careers",
+  "engineering": [
+   "Senior Software Engineer"
+  ],
+  "status": "engineering roles listed"
+ },
+ "decentro": {
+  "checked_at": "2026-12-06T19:31:25.414Z",
+  "homepage": "https://decentro.tech",
+  "careers_url": "https://decentro.tech/careers",
+  "engineering": [],
+  "status": "careers page, no engineering role found in its HTML"
+ },
+ "medpiper-technologies-inc": {
+  "checked_at": "2026-12-06T19:32:14.686Z",
+  "homepage": "https://www.medpiper.com",
+  "careers_url": null,
+  "engineering": [],
+  "status": "homepage HTTP ENOTFOUND"
+ },
+ "rocketsdr": {
+  "checked_at": "2026-12-06T19:32:14.691Z",
+  "homepage": "https://rocketsdr.ai",
+  "careers_url": null,
+  "engineering": [],
+  "status": "no careers link found"
+ },
+ "gromo": {
+  "checked_at": "2026-12-06T19:31:32.207Z",
+  "homepage": "https://www.gromo.in",
+  "careers_url": "https://play.google.com/store/apps/details?id=com.gromo.partner&amp;referrer=utm_source%3Dgromo_blog%26utm_medium%3Dorganic%26utm_campaign%3Donline-jobs-for-teachers_button",
+  "engineering": [],
+  "status": "careers page, no engineering role found in its HTML"
+ },
+ "weekday": {
+  "checked_at": "2026-12-06T19:31:36.150Z",
+  "homepage": "https://weekday.works",
+  "careers_url": "https://www.weekday.works/candidates",
+  "engineering": [
+   "Top Backend Developer remote jobs",
+   "Top Frontend Developer remote jobs",
+   "Top Backend Developer jobs in Bangalore",
+   "Top Frontend Developer jobs in Bangalore",
+   "Jr. Front-end Engineer",
+   "Web Designer / Graphic Designer / Frontend Developer"
+  ],
+  "status": "engineering roles listed"
+ },
+ "pragmatic-leaders-ankai-inc": {
+  "checked_at": "2026-12-06T19:32:16.635Z",
+  "homepage": "https://pragmaticleaders.io",
+  "careers_url": null,
+  "engineering": [],
+  "status": "no careers link found"
+ },
+ "cashbook": {
+  "checked_at": "2026-12-06T19:32:18.283Z",
+  "homepage": "https://cashbook.in",
+  "careers_url": null,
+  "engineering": [],
+  "status": "no careers link found"
+ },
+ "bimaplan": {
+  "checked_at": "2026-12-06T19:32:20.052Z",
+  "homepage": "https://www.bimaplan.co",
+  "careers_url": null,
+  "engineering": [],
+  "status": "no careers link found"
+ },
+ "kodo": {
+  "checked_at": "2026-12-06T19:32:23.160Z",
+  "homepage": "https://www.kodo.com",
+  "careers_url": "https://www.kodo.com/careers",
+  "engineering": [],
+  "status": "careers page, no engineering role found in its HTML"
+ },
+ "gimbooks": {
+  "checked_at": "2026-12-06T19:32:26.551Z",
+  "homepage": "https://gimbooks.com/",
+  "careers_url": "https://www.gimbooks.com/careers",
+  "engineering": [],
+  "status": "careers page, no engineering role found in its HTML"
+ },
+ "zoko": {
+  "checked_at": "2026-12-06T19:32:28.116Z",
+  "homepage": "https://www.zoko.io/",
+  "careers_url": null,
+  "engineering": [],
+  "status": "no careers link found"
+ },
+ "reclaim-protocol": {
+  "checked_at": "2026-12-06T19:32:30.379Z",
+  "homepage": "https://reclaimprotocol.org",
+  "careers_url": "https://www.ycombinator.com/companies/reclaim-protocol/jobs",
+  "engineering": [],
+  "status": "careers page, no engineering role found in its HTML"
+ },
+ "businessonbot": {
+  "checked_at": "2026-12-06T19:32:32.005Z",
+  "homepage": "https://www.businessonbot.com/",
+  "careers_url": null,
+  "engineering": [],
+  "status": "no careers link found"
+ },
+ "marketfeed": {
+  "checked_at": "2026-12-06T19:32:35.712Z",
+  "homepage": "https://marketfeed.com",
+  "careers_url": "https://www.marketfeed.com/careers",
+  "engineering": [],
+  "status": "careers page, no engineering role found in its HTML"
+ },
+ "frontpage": {
+  "checked_at": "2026-12-06T19:32:37.333Z",
+  "homepage": "https://front.page",
+  "careers_url": null,
+  "engineering": [],
+  "status": "no careers link found"
+ },
+ "koshex": {
+  "checked_at": "2026-12-06T19:32:39.778Z",
+  "homepage": "https://www.koshex.com",
+  "careers_url": "https://www.ycombinator.com/companies/koshex/jobs",
+  "engineering": [],
+  "status": "careers page, no engineering role found in its HTML"
+ },
+ "coulomb-ai": {
+  "checked_at": "2026-12-06T19:32:42.855Z",
+  "homepage": "https://coulomb.ai/",
+  "careers_url": "https://coulomb.ai/JoinUs",
+  "engineering": [
+   "Data Engineer",
+   "Lead Platform Developer",
+   "Senior Software Engineer - Full Stack"
+  ],
+  "status": "engineering roles listed"
+ },
+ "odwen": {
+  "checked_at": "2026-12-06T19:32:44.445Z",
+  "homepage": "https://www.odwen.co.in",
+  "careers_url": null,
+  "engineering": [],
+  "status": "homepage HTTP ERR_TLS_CERT_ALTNAME_INVALID"
+ },
+ "salarybook": {
+  "checked_at": "2026-12-06T19:32:46.050Z",
+  "homepage": "https://salarybook.co.in/",
+  "careers_url": null,
+  "engineering": [],
+  "status": "no careers link found"
+ },
+ "rivia-ai": {
+  "checked_at": "2026-12-06T19:32:47.916Z",
+  "homepage": "https://rivia.ai",
+  "careers_url": null,
+  "engineering": [],
+  "status": "no careers link found"
+ },
+ "swipe-2": {
+  "checked_at": "2026-12-06T19:32:49.515Z",
+  "homepage": "https://getswipe.in",
+  "careers_url": null,
+  "engineering": [],
+  "status": "no careers link found"
+ },
+ "appx": {
+  "checked_at": "2026-12-06T19:32:51.208Z",
+  "homepage": "https://appx.co.in",
+  "careers_url": null,
+  "engineering": [],
+  "status": "no careers link found"
+ },
+ "salarybox": {
+  "checked_at": "2026-12-06T19:32:54.262Z",
+  "homepage": "https://salarybox.in/",
+  "careers_url": "https://salarybox.in/careers/",
+  "engineering": [],
+  "status": "careers page, no engineering role found in its HTML"
+ },
+ "spark-studio": {
+  "checked_at": "2026-12-06T19:32:55.875Z",
+  "homepage": "https://sparkstudio.co",
+  "careers_url": null,
+  "engineering": [],
+  "status": "no careers link found"
+ },
+ "writesonic": {
+  "checked_at": "2026-12-06T19:32:59.092Z",
+  "homepage": "https://writesonic.com/",
+  "careers_url": "https://writesonic.com/careers",
+  "engineering": [],
+  "status": "careers page, no engineering role found in its HTML"
+ },
+ "infer": {
+  "checked_at": "2026-12-06T19:33:00.654Z",
+  "homepage": "https://www.infer.so/",
+  "careers_url": null,
+  "engineering": [],
+  "status": "no careers link found"
+ },
+ "stownest": {
+  "checked_at": "2026-12-06T19:33:02.216Z",
+  "homepage": "https://stownest.com",
+  "careers_url": null,
+  "engineering": [],
+  "status": "no careers link found"
+ },
+ "apollo-3": {
+  "checked_at": "2026-12-06T19:33:05.366Z",
+  "homepage": "https://www.apollofirst.xyz/",
+  "careers_url": "https://www.apollofirst.xyz/careers2",
+  "engineering": [],
+  "status": "careers page, no engineering role found in its HTML"
+ },
+ "inferedge": {
+  "checked_at": "2026-12-06T19:33:08.272Z",
+  "homepage": "https://www.inferedge.com",
+  "careers_url": "https://www.ycombinator.com/companies/inferedge/jobs",
+  "engineering": [
+   "Software Engineer - AI Platform"
+  ],
+  "status": "engineering roles listed"
+ },
+ "fieldproxy": {
+  "checked_at": "2026-12-06T19:33:11.813Z",
+  "homepage": "http://fieldproxy.ai/",
+  "careers_url": "https://www.fieldproxy.ai/solutions/work-order-jobs",
+  "engineering": [],
+  "status": "careers page, no engineering role found in its HTML"
+ },
+ "national-finance-olympiad": {
+  "checked_at": "2026-12-06T19:33:13.457Z",
+  "homepage": "https://www.nationalfinanceolympiad.com",
+  "careers_url": null,
+  "engineering": [],
+  "status": "no careers link found"
+ },
+ "redbrick-ai": {
+  "checked_at": "2026-12-06T19:33:15.367Z",
+  "homepage": "https://redbrickai.com",
+  "careers_url": null,
+  "engineering": [],
+  "status": "no careers link found"
+ },
+ "recordbook": {
+  "checked_at": "2026-12-06T19:33:15.626Z",
+  "homepage": "https://play.google.com/store/apps/details?id=com.foodmonk.rekordapp",
+  "careers_url": null,
+  "engineering": [],
+  "status": "no careers link found"
+ },
+ "salt": {
+  "checked_at": "2026-12-06T19:33:19.914Z",
+  "homepage": "https://salt.pe",
+  "careers_url": "https://www.salt.pe/careers",
+  "engineering": [],
+  "status": "careers page, no engineering role found in its HTML"
+ },
+ "spadeworks": {
+  "checked_at": "2026-12-06T19:33:21.427Z",
+  "homepage": "https://www.spadeworks.co",
+  "careers_url": null,
+  "engineering": [],
+  "status": "homepage HTTP ENOTFOUND"
+ },
+ "kaagaz": {
+  "checked_at": "2026-12-06T19:33:24.468Z",
+  "homepage": "https://kaagaz.app",
+  "careers_url": "https://kaagaz.app/joinus",
+  "engineering": [],
+  "status": "careers page, no engineering role found in its HTML"
+ },
+ "paycrunch": {
+  "checked_at": "2026-12-06T19:33:26.231Z",
+  "homepage": "https://paycrunch.in",
+  "careers_url": null,
+  "engineering": [],
+  "status": "homepage HTTP ERR_SSL_TLSV1_ALERT_INTERNAL_ERROR"
+ },
+ "better-opinions": {
+  "checked_at": "2026-12-06T19:33:27.824Z",
+  "homepage": "https://betteropinions.in/",
+  "careers_url": null,
+  "engineering": [],
+  "status": "homepage HTTP CERT_HAS_EXPIRED"
+ },
+ "coupl": {
+  "checked_at": "2026-12-06T19:33:29.397Z",
+  "homepage": "https://coupl.money/",
+  "careers_url": null,
+  "engineering": [],
+  "status": "no careers link found"
+ },
+ "craze": {
+  "checked_at": "2026-12-06T19:33:31.260Z",
+  "homepage": "https://www.craze.ai/?utm_source=yc",
+  "careers_url": null,
+  "engineering": [],
+  "status": "no careers link found"
+ },
+ "ethosx": {
+  "checked_at": "2026-12-06T19:33:33.037Z",
+  "homepage": "https://www.ethosx.finance/",
+  "careers_url": null,
+  "engineering": [],
+  "status": "no careers link found"
+ },
+ "raven": {
+  "checked_at": "2026-12-06T19:33:34.600Z",
+  "homepage": "https://startraven.com",
+  "careers_url": null,
+  "engineering": [],
+  "status": "no careers link found"
+ },
+ "gullak-money": {
+  "checked_at": "2026-12-06T19:33:36.149Z",
+  "homepage": "https://gullak.money",
+  "careers_url": "https://candid.hub.gullak.money/jobs/",
+  "engineering": [],
+  "status": "careers page HTTP 404"
+ },
+ "slidely-ai": {
+  "checked_at": "2026-12-06T19:33:39.338Z",
+  "homepage": "https://slidely.ai/",
+  "careers_url": null,
+  "engineering": [],
+  "status": "no careers link found"
+ },
+ "100x": {
+  "checked_at": "2026-12-06T19:33:41.633Z",
+  "homepage": "https://100x.bot?utm_source=inbound&utm_medium=bookface&utm_campaign=yc&utm_id=122",
+  "careers_url": null,
+  "engineering": [],
+  "status": "no careers link found"
+ },
+ "peoplebox": {
+  "checked_at": "2026-12-06T19:33:44.718Z",
+  "homepage": "https://www.peoplebox.ai",
+  "careers_url": "https://www.peoplebox.ai/careers/",
+  "engineering": [],
+  "status": "careers page, no engineering role found in its HTML"
+ },
+ "maya-labs": {
+  "checked_at": "2026-12-06T19:33:46.349Z",
+  "homepage": "https://mayalabs.io",
+  "careers_url": "mailto:founders@mayalabs.io",
+  "engineering": [],
+  "status": "careers page HTTP TypeError"
+ },
+ "compup": {
+  "checked_at": "2026-12-06T19:33:47.983Z",
+  "homepage": "https://www.compup.io",
+  "careers_url": null,
+  "engineering": [],
+  "status": "no careers link found"
+ },
+ "primevault": {
+  "checked_at": "2026-12-06T19:33:49.512Z",
+  "homepage": "https://www.primevault.com",
+  "careers_url": null,
+  "engineering": [],
+  "status": "no careers link found"
+ },
+ "algotest": {
+  "checked_at": "2026-12-06T19:33:53.628Z",
+  "homepage": "https://algotest.in",
+  "careers_url": "https://www.workatastartup.com/companies/algotest",
+  "engineering": [],
+  "status": "careers page, no engineering role found in its HTML"
+ },
+ "landeed": {
+  "checked_at": "2026-12-06T19:33:56.697Z",
+  "homepage": "https://www.landeed.com/",
+  "careers_url": "https://www.landeed.com/careers",
+  "engineering": [],
+  "status": "careers page, no engineering role found in its HTML"
+ },
+ "cone": {
+  "checked_at": "2026-12-06T19:33:58.778Z",
+  "homepage": "https://www.getcone.io",
+  "careers_url": null,
+  "engineering": [],
+  "status": "no careers link found"
+ },
+ "drdroid": {
+  "checked_at": "2026-12-06T19:34:02.178Z",
+  "homepage": "https://drdroid.io/",
+  "careers_url": "https://www.ycombinator.com/companies/drdroid/jobs",
+  "engineering": [],
+  "status": "careers page, no engineering role found in its HTML"
+ },
+ "floworks": {
+  "checked_at": "2026-12-06T19:34:03.785Z",
+  "homepage": "https://floworks.ai/",
+  "careers_url": null,
+  "engineering": [],
+  "status": "no careers link found"
+ },
+ "shortloop": {
+  "checked_at": "2026-12-06T19:34:07.076Z",
+  "homepage": "https://shortloop.dev/",
+  "careers_url": null,
+  "engineering": [],
+  "status": "no careers link found"
+ },
+ "clickpe": {
+  "checked_at": "2026-12-06T19:34:08.746Z",
+  "homepage": "https://clickpe.ai/",
+  "careers_url": null,
+  "engineering": [],
+  "status": "no careers link found"
+ },
+ "superkalam": {
+  "checked_at": "2026-12-06T19:34:11.624Z",
+  "homepage": "https://superkalam.com",
+  "careers_url": "https://www.ycombinator.com/companies/superkalam/jobs",
+  "engineering": [
+   "Mobile Engineer (React Native + Fullstack)",
+   "Mobile Engineer - React Native (Internship)",
+   "Senior Backend Engineer (Fullstack)"
+  ],
+  "status": "engineering roles listed"
+ },
+ "clueso": {
+  "checked_at": "2026-12-06T19:34:13.245Z",
+  "homepage": "https://clueso.io",
+  "careers_url": null,
+  "engineering": [],
+  "status": "no careers link found"
+ },
+ "retape": {
+  "checked_at": "2026-12-06T19:34:18.657Z",
+  "homepage": "https://www.retape.ai/",
+  "careers_url": null,
+  "engineering": [],
+  "status": "no careers link found"
+ },
+ "superapi": {
+  "checked_at": "2026-12-06T19:34:20.416Z",
+  "homepage": "https://trysuperapi.com",
+  "careers_url": null,
+  "engineering": [],
+  "status": "no careers link found"
+ },
+ "heysol": {
+  "checked_at": "2026-12-06T19:34:22.873Z",
+  "homepage": "https://getcore.me",
+  "careers_url": null,
+  "engineering": [],
+  "status": "no careers link found"
+ },
+ "yenmo": {
+  "checked_at": "2026-12-06T19:34:24.427Z",
+  "homepage": "https://yenmo.in/",
+  "careers_url": null,
+  "engineering": [],
+  "status": "no careers link found"
+ },
+ "infinity": {
+  "checked_at": "2026-12-06T19:34:26.080Z",
+  "homepage": "https://www.infinityapp.in/",
+  "careers_url": null,
+  "engineering": [],
+  "status": "no careers link found"
+ },
+ "solari-ai": {
+  "checked_at": "2026-12-06T19:34:28.331Z",
+  "homepage": "https://www.usesolari.ai/",
+  "careers_url": null,
+  "engineering": [],
+  "status": "homepage HTTP 404"
+ },
+ "xpay": {
+  "checked_at": "2026-12-06T19:34:30.062Z",
+  "homepage": "https://www.xpaycheckout.com/",
+  "careers_url": null,
+  "engineering": [],
+  "status": "no careers link found"
+ },
+ "paasa": {
+  "checked_at": "2026-12-06T19:34:31.715Z",
+  "homepage": "https://paasa.com",
+  "careers_url": null,
+  "engineering": [],
+  "status": "no careers link found"
+ },
+ "surebright": {
+  "checked_at": "2026-12-06T19:34:34.061Z",
+  "homepage": "https://surebright.com/",
+  "careers_url": null,
+  "engineering": [],
+  "status": "no careers link found"
+ },
+ "rowboat-labs": {
+  "checked_at": "2026-12-06T19:34:35.618Z",
+  "homepage": "https://www.rowboatlabs.com",
+  "careers_url": null,
+  "engineering": [],
+  "status": "no careers link found"
+ },
+ "bolna-ai": {
+  "checked_at": "2026-12-06T19:34:39.065Z",
+  "homepage": "https://bolna.ai",
+  "careers_url": "https://jobs.ashbyhq.com/bolna",
+  "engineering": [],
+  "status": "careers page, no engineering role found in its HTML"
+ },
+ "redapto": {
+  "checked_at": "2026-12-06T19:34:42.147Z",
+  "homepage": "https://www.redapto.com/",
+  "careers_url": "https://www.redapto.com/careers",
+  "engineering": [],
+  "status": "careers page, no engineering role found in its HTML"
+ },
+ "efficient-computation-inc": {
+  "checked_at": "2026-12-06T19:34:44.011Z",
+  "homepage": "https://ecomp.so/",
+  "careers_url": null,
+  "engineering": [],
+  "status": "no careers link found"
+ },
+ "ramain": {
+  "checked_at": "2026-12-06T19:34:47.807Z",
+  "homepage": "https://ramain.ai",
+  "careers_url": "https://ramain.ai/careers/",
+  "engineering": [],
+  "status": "careers page, no engineering role found in its HTML"
+ },
+ "cardboard": {
+  "checked_at": "2026-12-06T19:34:51.037Z",
+  "homepage": "https://cardboard.ai",
+  "careers_url": "https://www.cardboard.ai/careers",
+  "engineering": [
+   "Backend Engineer",
+   "Senior Applied ML Engineer, Evals &amp; Data",
+   "AI Engineering"
+  ],
+  "status": "engineering roles listed"
+ },
+ "ressl-ai": {
+  "checked_at": "2026-12-06T19:34:52.605Z",
+  "homepage": "https://ressl.ai",
+  "careers_url": null,
+  "engineering": [],
+  "status": "no careers link found"
+ },
+ "lab0": {
+  "checked_at": "2026-12-06T19:34:54.242Z",
+  "homepage": "https://lab0.ai",
+  "careers_url": null,
+  "engineering": [],
+  "status": "no careers link found"
+ },
+ "waybill": {
+  "checked_at": "2026-12-06T19:34:55.839Z",
+  "homepage": "https://www.waybill.to/",
+  "careers_url": null,
+  "engineering": [],
+  "status": "no careers link found"
+ },
+ "adalat-ai": {
+  "checked_at": "2026-12-06T19:34:59.173Z",
+  "homepage": "https://adalat.ai/",
+  "careers_url": "https://www.adalat.ai/careers",
+  "engineering": [],
+  "status": "careers page, no engineering role found in its HTML"
+ },
+ "kailash-labs": {
+  "checked_at": "2026-12-06T19:35:00.818Z",
+  "homepage": "https://www.kailashlabs.com/",
+  "careers_url": null,
+  "engineering": [],
+  "status": "no careers link found"
+ }
+}

@@ -1,0 +1,65 @@
+{
+  "description": "Which startups go into data/startups.json. Applied by scripts/data/select.mjs, so the pool can be rebuilt and audited. Edit here, then rerun `npm run data:select`.",
+  "location": "India: the company's YC location or regions name India",
+  "status": [
+    "Active"
+  ],
+  "stage": [
+    "Early"
+  ],
+  "min_batch_year": 2019,
+  "max_team_size": 150,
+  "software_tags": [
+    "Artificial Intelligence",
+    "AI",
+    "Generative AI",
+    "Developer Tools",
+    "SaaS",
+    "B2B",
+    "Infrastructure",
+    "DevOps",
+    "Open Source",
+    "API",
+    "Machine Learning",
+    "Security",
+    "Analytics",
+    "Data Engineering",
+    "Enterprise Software",
+    "Workflow Automation",
+    "Fintech",
+    "Payments",
+    "AI Assistant",
+    "Automation",
+    "Cloud Computing"
+  ],
+  "exclude_tags": [
+    "Hardware",
+    "Hard Tech",
+    "Drones",
+    "Aerospace",
+    "Medical Devices",
+    "Biotech",
+    "Consumer Health Services",
+    "Food Tech",
+    "Real Estate"
+  ],
+  "software_industries": [
+    "B2B",
+    "Fintech"
+  ],
+  "require_founders": true,
+  "hiring_signal": "An engineering role on the YC page or the company's careers page (strong), or YC lists the company as hiring / a careers page exists (weaker). Companies with no signal found stay in the pool as 'watchlist': ranked lower, and the UI says no hiring signal was found on the date checked.",
+  "rationale_tags": {
+    "ai-native": "AI is in the product, not only the pitch (AI or ML tag)",
+    "dev-tools": "builds for developers (Developer Tools, API, Open Source tag)",
+    "infra": "infrastructure or data platform work (Infrastructure, DevOps, Cloud, Data Engineering, Security)",
+    "saas": "B2B software (SaaS, B2B or Enterprise Software)",
+    "hiring-engineers": "an engineering role is posted on the YC page",
+    "hiring": "YC lists the company as hiring",
+    "technical-founder": "a founder's public bio mentions engineering, CTO, a CS degree or building software",
+    "small-team": "team of 30 or fewer, so a new engineer owns a lot",
+    "recent-batch": "YC batch 2022 or later",
+    "remote-friendly": "YC lists Remote or Partly Remote",
+    "watchlist": "no hiring signal found on the date checked; may still hire (many careers pages need JavaScript and were not read)"
+  }
+}

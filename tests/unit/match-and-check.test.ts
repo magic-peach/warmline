@@ -1,0 +1,130 @@
+import { describe, expect, it } from "vitest";
+import { extractWithRules } from "@/lib/cv/extract-rules";
+import { DEMO_CV, DEMO_PREFS } from "@/lib/demo";
+import { checkDraft, claimTokens } from "@/lib/email/check";
+import { buildFactBook } from "@/lib/email/factbook";
+import { draftWithRules } from "@/lib/email/generate-rules";
+import { WEIGHTS, rank } from "@/lib/match/score";
+import type { Profile, Startup } from "@/lib/types";
+
+const yc = "https://www.ycombinator.com/companies/acme";
+const startup = (id: string, over: Partial<Startup> = {}): Startup => ({
+  id,
+  name: id === "acme" ? "Acme AI" : "Other Co",
+  website: "https://acme.in",
+  domain: "acme.in",
+  one_liner: "Observability for LLM apps",
+  description: "We help teams debug LLM pipelines.",
+  sector_tags: ["Artificial Intelligence", "Developer Tools"],
+  rationale_tags: [],
+  stage: "Early",
+  batch: "Winter 2024",
+  founded_year: 2023,
+  city: "Bengaluru",
+  location: "Bengaluru, KA, India",
+  remote_friendly: false,
+  team_size: 8,
+  hiring: { signal: "engineering_roles", roles: [{ title: "Founding Backend Engineer", posted: null, url: yc }], jobs_url: yc, careers_url: null, checked_at: "2026-12-07" },
+  tech_hints: [{ value: "Go", source_url: yc, evidence: "Job posting: Go engineer" }],
+  founders: [
+    {
+      id: `${id}--meera`,
+      name: "Meera Iyer",
+      role: "Founder",
+      bio: "CTO. Previously at Swiggy. IIT Delhi.",
+      technical: true,
+      education: [{ value: "IIT Delhi", source_url: yc, evidence: "IIT Delhi." }],
+      companies: [{ value: "Swiggy", source_url: yc, evidence: "Previously at Swiggy." }],
+      links: { linkedin: null, twitter: null },
+      email: { address: null, display: null, pattern: null, status: "not_checked", confidence: 0, steps: [], checked_at: null },
+      source_url: yc,
+      retrieved_at: "2026-12-07",
+    },
+  ],
+  sources: [{ url: yc, what: "YC page", retrieved_at: "2026-12-07" }],
+  ...over,
+});
+
+const facts = extractWithRules(DEMO_CV, "demo").facts;
+const profile: Profile = {
+  id: "me", name: "Ananya Rao", email: "me@example.com", headline: "Final-year B.Tech student", cvText: DEMO_CV, cvFileName: null,
+  preferences: DEMO_PREFS, updatedAt: 0,
+};
+
+describe("ranking", () => {
+  it("weights add up to 1", () => {
+    expect(Object.values(WEIGHTS).reduce((a, b) => a + b, 0)).toBeCloseTo(1, 6);
+  });
+
+  it("ranks shared college + company above a stranger, with fact-backed reasons", () => {
+    const other = startup("other", {
+      sector_tags: ["Fintech"], city: "Mumbai", tech_hints: [],
+      founders: [{ ...startup("x").founders[0], id: "other--sam", name: "Sam Roy", bio: "Ex-banker.", technical: false, education: [], companies: [] }],
+    });
+    const out = rank({ facts, prefs: DEMO_PREFS, startups: [other, startup("acme")] });
+    expect(out[0].founder.name).toBe("Meera Iyer");
+    expect(out[0].score).toBeGreaterThan(out[1].score);
+    const signals = out[0].reasons.map((r) => r.signal);
+    expect(signals).toEqual(expect.arrayContaining(["same_college", "same_company"]));
+    for (const r of out[0].reasons) {
+      expect(r.userFacts.length + r.theirFacts.length).toBeGreaterThan(0);
+      expect(r.theirFacts.every((t) => t.source_url)).toBe(true);
+    }
+    // The parts are the score (before any penalty).
+    const sum = Object.values(out[0].parts).reduce((a, b) => a + b, 0);
+    expect(out[0].score).toBeCloseTo(sum, 0);
+  });
+
+  it("'not interested' removes the startup and pushes similar ones down", () => {
+    const a = startup("acme");
+    const b = startup("other", { founders: [{ ...a.founders[0], id: "other--meera" }] });
+    const before = rank({ facts, prefs: DEMO_PREFS, startups: [a, b] });
+    const after = rank({ facts, prefs: DEMO_PREFS, startups: [a, b], dismissed: new Set(["acme"]) });
+    expect(after.find((r) => r.startup.id === "acme")).toBeUndefined();
+    const bBefore = before.find((r) => r.startup.id === "other")!;
+    const bAfter = after.find((r) => r.startup.id === "other")!;
+    expect(bAfter.score).toBeLessThan(bBefore.score);
+    expect(bAfter.penalty).toBeGreaterThan(0);
+  });
+});
+
+describe("truthfulness checker", () => {
+  const s = startup("acme");
+  const item = rank({ facts, prefs: DEMO_PREFS, startups: [s] })[0];
+  const book = buildFactBook(profile, facts, s.founders[0], s);
+  const opts = { founderName: "Meera Iyer", startupName: "Acme AI", userName: "Ananya Rao" };
+
+  it("the rules draft passes its own check", () => {
+    const d = draftWithRules(item, profile, facts, book, "warm");
+    const c = checkDraft(d.sentences, book, opts);
+    expect(c.sentences.filter((x) => !x.ok)).toEqual([]);
+    expect(c.personalised).toBe(true);
+    expect(c.hasAsk).toBe(true);
+    expect(c.words).toBeLessThanOrEqual(120);
+  });
+
+  it("flags a claim that no cited fact supports", () => {
+    const c = checkDraft([{ text: "I interned at Google and won the ACM ICPC in 2024.", factIds: ["you:company:swiggy"] }], book, opts);
+    expect(c.sentences[0].ok).toBe(false);
+    expect(c.sentences[0].unsupported).toEqual(expect.arrayContaining(["Google", "ACM", "ICPC", "2024"]));
+  });
+
+  it("flags first-person claims with no fact about the user", () => {
+    const c = checkDraft([{ text: "I built a lot of distributed systems.", factIds: ["them:startup"] }], book, opts);
+    expect(c.sentences[0].problems.join(" ")).toMatch(/about you/);
+  });
+
+  it("flags facts that don't exist, spam, length and a missing ask", () => {
+    const long = Array.from({ length: 130 }, () => "word").join(" ");
+    const c = checkDraft([{ text: `Act now, this is guaranteed. ${long}.`, factIds: ["you:made-up"] }], book, opts);
+    expect(c.sentences[0].problems.join(" ")).toMatch(/don't exist/);
+    expect(c.spam).toEqual(expect.arrayContaining(["act now", "guaranteed"]));
+    expect(c.overLimit).toBe(true);
+    expect(c.hasAsk).toBe(false);
+    expect(c.score).toBeLessThan(50);
+  });
+
+  it("claim tokens skip the first word and catch numbers and acronyms", () => {
+    expect(claimTokens("Like you, I studied at IIT Delhi in 2024.")).toEqual(["I", "IIT", "Delhi", "2024"]);
+  });
+});
