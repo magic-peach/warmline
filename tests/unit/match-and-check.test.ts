@@ -165,3 +165,15 @@ describe("checker: uncited but true", async () => {
     expect(bad.sentences[0].unsupported).toEqual(expect.arrayContaining(["Series", "Sequoia"]));
   });
 });
+
+describe("checker: numbers", async () => {
+  const { checkSentence } = await import("@/lib/email/check");
+  const book = new Map([
+    ["you:looking", { id: "you:looking", side: "you" as const, label: "Looking for", value: "a backend role, starting mid-2026", origin: "your profile" }],
+    ["them:batch", { id: "them:batch", side: "them" as const, label: "Batch", value: "Winter 2024", origin: "YC" }],
+  ]);
+  it("takes a number from your own facts for a sentence about you, not from theirs", () => {
+    expect(checkSentence({ text: "Could I join your team starting mid-2026?", factIds: [] }, 1, book, []).unsupported).toEqual([]);
+    expect(checkSentence({ text: "I shipped three products in 2024.", factIds: [] }, 1, book, []).unsupported).toContain("2024");
+  });
+});

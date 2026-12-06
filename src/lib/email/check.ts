@@ -84,8 +84,14 @@ export function checkSentence(s: DraftSentence, index: number, book: FactBook, n
     const word = new RegExp(`(^|[^a-z0-9])${w.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")}($|[^a-z0-9])`);
     // Only short canonical values (a school, a company, a tag, a skill), never whole CV lines,
     // so a word like "series" in "time-series workloads" can't vouch for "Series B".
-    // Numbers (years, counts, money) must always be cited: too easy to borrow from the wrong fact.
-    const other = /\d/.test(w) ? undefined : [...book.values()].find((f) => f.value.split(/\s+/).length <= 4 && word.test(lc(f.value)));
+    // Numbers (years, counts, money) may only come from the side the sentence talks about:
+    // "I ... mid-2026" from your own facts, never from their YC batch year.
+    const side = /\b(I|I'm|I've|my|me)\b/.test(s.text) ? "you" : /\b(you|your)\b/i.test(s.text) ? "them" : null;
+    const other = /\d/.test(w)
+      ? side
+        ? [...book.values()].find((f) => f.side === side && word.test(lc(f.value)))
+        : undefined
+      : [...book.values()].find((f) => f.value.split(/\s+/).length <= 4 && word.test(lc(f.value)));
     if (other) {
       if (!autoCited.includes(other.id)) autoCited.push(other.id);
       return false;

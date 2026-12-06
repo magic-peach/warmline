@@ -21,7 +21,7 @@ function normalise(items: { text: string; facts: string[] }[]): { text: string; 
     const text = it.text.replace(/^(hi|hello|dear)\s+[^,]{1,40},\s*/i, "").trim();
     for (const s of text.match(/[^.!?]+[.!?]+(\s|$)|[^.!?]+$/g) ?? [text]) {
       const st = s.trim();
-      if (st && !/^(thanks|thank you|best|regards|cheers)\b/i.test(st)) out.push({ text: st, facts: it.facts });
+      if (st && !/^(thanks|thank you|best|regards|cheers)\b/i.test(st)) out.push({ text: st[0].toUpperCase() + st.slice(1), facts: it.facts });
     }
   }
   return out.slice(0, 5);

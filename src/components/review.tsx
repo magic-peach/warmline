@@ -228,12 +228,12 @@ function Letter(props: { draft: Draft; founder: Founder; startup: Startup; book:
         <span className="text-xs text-ink-3">{founder.email.display ?? "no address on record"}</span>
       </div>
 
-      <div className="letter relative overflow-hidden rounded-lg border border-rule px-6 py-6 pl-16 shadow-sm sm:px-10 sm:pl-20">
+      <div className="letter relative overflow-hidden rounded-lg border border-rule py-6 pr-5 pl-16 shadow-sm sm:pr-10 sm:pl-20">
         {lastSend ? <Postmark key={lastSend.at} at={lastSend.at} transport={lastSend.transport} fresh={Boolean(sent)} /> : null}
         <label className="block font-sans text-xs text-ink-3" htmlFor="subject">
           Subject
         </label>
-        <div className="mt-1 flex flex-wrap items-center gap-2 pr-28">
+        <div className="mt-1 flex flex-wrap items-center gap-2 sm:pr-28">
           <input
             id="subject"
             value={draft.subject}
@@ -336,7 +336,7 @@ function Letter(props: { draft: Draft; founder: Founder; startup: Startup; book:
                   </div>
                 ) : null}
                 {!isEdge ? (
-                  <span className="absolute -right-2 top-0 hidden translate-x-full gap-1 pl-2 font-sans group-focus-within:flex group-hover:flex xl:flex-col">
+                  <span className="absolute right-0 -top-7 z-10 hidden gap-0.5 rounded-md border border-rule bg-sheet p-0.5 font-sans shadow-sm group-focus-within:flex group-hover:flex">
                     <button
                       type="button"
                       className="rounded px-1.5 py-0.5 text-xs text-ink-3 hover:bg-sheet-2 hover:text-ink"
