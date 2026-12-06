@@ -1,5 +1,5 @@
 import { connection } from "next/server";
-import nodemailer from "nodemailer";
+import nodemailer, { type TestAccount, type Transporter } from "nodemailer";
 import { z } from "zod";
 import { assertSafe, configFromEnv, resolveDelivery } from "@/lib/send/guard";
 
@@ -13,7 +13,7 @@ const Body = z.object({
   intendedTo: z.string().max(200).optional(),
 });
 
-let ethereal: Promise<nodemailer.TestAccount> | null = null;
+let ethereal: Promise<TestAccount> | null = null;
 
 export async function POST(request: Request) {
   const parsed = Body.safeParse(await request.json().catch(() => null));
@@ -25,7 +25,7 @@ export async function POST(request: Request) {
   const delivery = resolveDelivery(cfg, req);
 
   try {
-    let transporter: nodemailer.Transporter;
+    let transporter: Transporter;
     let from = "Warmline test <test@warmline.test>";
     if (cfg.transport === "ethereal") {
       ethereal ??= nodemailer.createTestAccount();

@@ -1,0 +1,21 @@
+{
+ "generated_at": "2026-12-06T19:46:47.284Z",
+ "founders_checked": 89,
+ "startups": 47,
+ "domains": 47,
+ "pages_read": 232,
+ "pages_blocked_by_robots": 0,
+ "port25": "blocked",
+ "smtp_probe": false,
+ "status_counts": {
+  "unknown": 86,
+  "likely": 1,
+  "public": 2
+ },
+ "founders_with_published_team_address": 68,
+ "providers": {
+  "Google Workspace": 85,
+  "Zoho Mail": 1,
+  "Microsoft 365": 3
+ }
+}

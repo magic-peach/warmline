@@ -1,26 +1,171 @@
 @import "tailwindcss";
 
+@custom-variant dark (&:where(.dark, .dark *));
+
+/* Inland-letter palette: cool blue paper, navy ink, one postmark crimson. */
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  --paper: #e9eef4;
+  --sheet: #f7f9fb;
+  --sheet-2: #dfe6ee;
+  --ink: #16203a;
+  --ink-2: #4f5b73;
+  --ink-3: #7a869c;
+  --rule: #c5cfdc;
+  --accent: #b3202e;
+  --accent-ink: #ffffff;
+  --accent-soft: #f3dcde;
+  --good: #23704a;
+  --good-soft: #d9ece1;
+  --warn: #8a5a00;
+  --warn-soft: #f4e6c8;
+  --muted-soft: #dde3ea;
+  --flag: #a3122a;
+  --flag-soft: #fbe3e6;
+  --focus: #2b59c3;
+}
+
+.dark {
+  --paper: #0e1525;
+  --sheet: #162036;
+  --sheet-2: #1d2942;
+  --ink: #e6ebf3;
+  --ink-2: #a3aec3;
+  --ink-3: #7c879c;
+  --rule: #2b3854;
+  --accent: #f26a75;
+  --accent-ink: #1a0b0d;
+  --accent-soft: #3a1d26;
+  --good: #6fcf97;
+  --good-soft: #17352a;
+  --warn: #e7b65a;
+  --warn-soft: #3a2f17;
+  --muted-soft: #24304a;
+  --flag: #ff8b97;
+  --flag-soft: #3d1a23;
+  --focus: #8fb0ff;
 }
 
 @theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+  --color-paper: var(--paper);
+  --color-sheet: var(--sheet);
+  --color-sheet-2: var(--sheet-2);
+  --color-ink: var(--ink);
+  --color-ink-2: var(--ink-2);
+  --color-ink-3: var(--ink-3);
+  --color-rule: var(--rule);
+  --color-accent: var(--accent);
+  --color-accent-ink: var(--accent-ink);
+  --color-accent-soft: var(--accent-soft);
+  --color-good: var(--good);
+  --color-good-soft: var(--good-soft);
+  --color-warn: var(--warn);
+  --color-warn-soft: var(--warn-soft);
+  --color-muted-soft: var(--muted-soft);
+  --color-flag: var(--flag);
+  --color-flag-soft: var(--flag-soft);
+  --font-sans: var(--font-ui), ui-sans-serif, system-ui, sans-serif;
+  --font-serif: var(--font-letter), ui-serif, Georgia, serif;
+  /* Major-third scale on a 16px base. */
+  --text-xs: 0.8rem;
+  --text-sm: 0.875rem;
+  --text-base: 1rem;
+  --text-lg: 1.25rem;
+  --text-xl: 1.5625rem;
+  --text-2xl: 1.953rem;
+  --text-3xl: 2.441rem;
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
+html {
+  background: var(--paper);
+  color: var(--ink);
+  color-scheme: light;
+}
+html.dark {
+  color-scheme: dark;
+}
+body {
+  font-family: var(--font-sans);
+  font-feature-settings: "ss01", "tnum" 0;
+  -webkit-font-smoothing: antialiased;
+}
+
+:focus-visible {
+  outline: 2px solid var(--focus);
+  outline-offset: 2px;
+  border-radius: 3px;
+}
+
+::selection {
+  background: var(--accent-soft);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
   }
 }
 
-body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+/* The letter: a sheet with a faint ruled margin, like an inland letter card. */
+.letter {
+  background:
+    linear-gradient(to right, transparent 3.25rem, color-mix(in oklab, var(--accent) 22%, transparent) 3.25rem, color-mix(in oklab, var(--accent) 22%, transparent) calc(3.25rem + 1px), transparent calc(3.25rem + 1px)),
+    var(--sheet);
+  font-family: var(--font-serif);
+}
+
+/* The postmark: the one bold element. It stamps in once when a test send lands. */
+.postmark {
+  border: 2px solid var(--accent);
+  color: var(--accent);
+  border-radius: 9999px;
+  outline: 1px solid var(--accent);
+  outline-offset: 3px;
+  transform: rotate(-9deg);
+  mix-blend-mode: multiply;
+}
+.dark .postmark {
+  mix-blend-mode: normal;
+}
+@keyframes stamp {
+  0% {
+    opacity: 0;
+    transform: rotate(-9deg) scale(1.6);
+  }
+  70% {
+    opacity: 1;
+    transform: rotate(-9deg) scale(0.96);
+  }
+  100% {
+    transform: rotate(-9deg) scale(1);
+  }
+}
+.postmark-in {
+  animation: stamp 420ms cubic-bezier(0.2, 0.8, 0.2, 1) both;
+}
+
+/* Unsupported sentences in the editor. */
+.unsupported {
+  background: var(--flag-soft);
+  text-decoration: underline wavy var(--flag);
+  text-decoration-thickness: 1px;
+  text-underline-offset: 4px;
+}
+.cited {
+  text-decoration: underline dotted var(--ink-3);
+  text-underline-offset: 4px;
+}
+
+.skeleton {
+  background: linear-gradient(90deg, var(--sheet-2), var(--sheet), var(--sheet-2));
+  background-size: 200% 100%;
+  animation: shimmer 1.4s linear infinite;
+  border-radius: 4px;
+}
+@keyframes shimmer {
+  to {
+    background-position: -200% 0;
+  }
 }

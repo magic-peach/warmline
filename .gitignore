@@ -53,3 +53,7 @@ models/
 /test-results/
 /playwright-report/
 * [0-9].*
+
+# copied from data/ before dev and build
+/public/data/startups.json
+/public/data/emails-report.json

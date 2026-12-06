@@ -128,3 +128,13 @@ describe("truthfulness checker", () => {
     expect(claimTokens("Like you, I studied at IIT Delhi in 2024.")).toEqual(["I", "IIT", "Delhi", "2024"]);
   });
 });
+
+describe("pitch cleaning", async () => {
+  const { pitch } = await import("@/lib/email/generate-rules");
+  it("drops the name prefix and cut-off text, keeps brand capitals", () => {
+    expect(pitch("RamAIn", "RamAIn - AI Employees with a computer to perform business tasks just...")).toBe("");
+    expect(pitch("Acme", "Acme - AI agents for courts, built for India, and more…")).toBe("AI agents for courts, built for India");
+    expect(pitch("X", "Affordable insurance for the next billion Indians")).toBe("affordable insurance for the next billion Indians");
+    expect(pitch("X", "AppX helps social media creators launch their own mobile apps.")).toBe("AppX helps social media creators launch their own mobile apps");
+  });
+});

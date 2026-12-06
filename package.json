@@ -15,7 +15,10 @@
     "e2e": "playwright test",
     "typecheck": "tsc --noEmit",
     "data:embed": "node scripts/data/embed.mjs",
-    "data:all": "npm run data:yc && npm run data:careers && npm run data:select && npm run data:emails && npm run data:select && npm run data:embed"
+    "data:all": "npm run data:yc && npm run data:careers && npm run data:select && npm run data:emails && npm run data:select && npm run data:embed",
+    "predev": "node scripts/data/publish.mjs",
+    "prebuild": "node scripts/data/publish.mjs",
+    "data:publish": "node scripts/data/publish.mjs"
   },
   "dependencies": {
     "@huggingface/transformers": "^4.3.2",

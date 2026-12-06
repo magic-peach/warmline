@@ -7,6 +7,31 @@ import { firstName, type FactBook } from "./factbook";
 const lowerFirst = (s: string) => (s ? s[0].toLowerCase() + s.slice(1) : s);
 const trimDot = (s: string) => s.replace(/[.\s]+$/, "");
 
+/** "Acme (observability for LLM apps)", or just "Acme" when the one-liner isn't usable. */
+const named = (name: string, oneLiner: string) => {
+  const p = pitch(name, oneLiner);
+  return p ? `${name} (${p})` : name;
+};
+
+/**
+ * A startup's one-liner, cleaned for use mid-sentence: drops a leading "Name - ", cut-off
+ * text ("…"), stray spaces; keeps acronyms and brand capitals. Empty if nothing usable is left.
+ */
+export function pitch(name: string, oneLiner: string): string {
+  let s = oneLiner.replace(/\s+/g, " ").trim();
+  s = s.replace(new RegExp(`^${name.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")}\\s*[-–—:]\\s*`, "i"), "");
+  if (/(…|\.\.\.)$/.test(s)) {
+    const cut = s.replace(/(…|\.\.\.)$/, "");
+    const stop = Math.max(cut.lastIndexOf(","), cut.lastIndexOf(";"));
+    s = stop > 15 ? cut.slice(0, stop) : "";
+  }
+  s = trimDot(s);
+  if (!s || s.toLowerCase().startsWith(name.toLowerCase())) return s ? s : "";
+  const first = s.split(" ")[0];
+  // Lowercase an ordinary first word ("Affordable"), never "AI", "AppX" or "India".
+  return /^[A-Z][a-z]+$/.test(first) && !/^(India|Indian|Bharat)/.test(first) ? lowerFirst(s) : s;
+}
+
 function factId(book: FactBook, uf: UserFact): string {
   return `you:${uf.id}`;
 }
@@ -53,10 +78,10 @@ function hookFor(r: Reason, item: Ranked, book: FactBook, tone: Tone, variant: n
     case "sector": {
       const opts =
         tone === "formal"
-          ? [`I am looking to work in ${r.theirFacts[0].value.split(", ")[0]}, and ${s.name} (${lowerFirst(trimDot(s.one_liner))}) is the kind of team I hope to join.`]
+          ? [`I am looking to work in ${r.theirFacts[0].value.split(", ")[0]}, and ${named(s.name, s.one_liner)} is the kind of team I hope to join.`]
           : [
-              `${s.name} (${lowerFirst(trimDot(s.one_liner))}) is exactly the kind of ${r.theirFacts[0].value.split(", ")[0]} work I want to do.`,
-              `I want to work in ${r.theirFacts[0].value.split(", ")[0]}, and ${lowerFirst(trimDot(s.one_liner))} is a problem I'd love to work on.`,
+              `${named(s.name, s.one_liner)} is exactly the kind of ${r.theirFacts[0].value.split(", ")[0]} work I want to do.`,
+              `I want to work in ${r.theirFacts[0].value.split(", ")[0]}, and what ${named(s.name, s.one_liner)} is building is the kind of problem I'd love to take on.`,
             ];
       const tagId = theirId(book, r.theirFacts[0].value.split(", ")[0], "them:tag:");
       return { text: opts[variant % opts.length], factIds: [...you, "them:startup", "them:oneliner", ...(tagId ? [tagId] : [])] };
@@ -126,7 +151,7 @@ export function draftWithRules(item: Ranked, profile: Profile, facts: UserFact[]
   const sentences: DraftSentence[] = [greeting(item.founder.name, tone)];
   const hooks = item.reasons.map((r, i) => hookFor(r, item, book, tone, variant + i)).filter((x): x is DraftSentence => Boolean(x));
   if (hooks.length === 0)
-    hooks.push({ text: `I came across ${item.startup.name} on YC: ${lowerFirst(trimDot(item.startup.one_liner))}.`, factIds: ["them:startup", "them:oneliner"] });
+    hooks.push({ text: pitch(item.startup.name, item.startup.one_liner) ? `I came across ${item.startup.name} on YC: ${pitch(item.startup.name, item.startup.one_liner)}.` : `I came across ${item.startup.name} on YC and liked what you're building.`, factIds: ["them:startup", "them:oneliner"] });
   sentences.push(...hooks.slice(0, 2));
   const me = aboutMe(profile, facts, variant);
   if (me) sentences.push(me);

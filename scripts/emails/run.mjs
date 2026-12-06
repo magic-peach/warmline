@@ -66,7 +66,10 @@ const probing = port25.ok && process.env.PROBE_SMTP === "1";
 console.log(`port 25 outbound: ${port25.ok ? "open" : "blocked"} (${port25.why}); SMTP probing ${probing ? "on" : "off"}`);
 
 // ---- Public pages per domain ---------------------------------------------------------
-const PAGES = ["", "/about", "/about-us", "/team", "/contact", "/contact-us"];
+// Privacy and terms pages often name a grievance officer with an email (Indian IT Rules,
+// 2021 ask for one), which is a public address published by the company itself.
+const PAGES = ["", "/about", "/about-us", "/team", "/contact", "/contact-us", "/privacy", "/privacy-policy", "/terms"];
+const CHANNEL_ORDER = ["founders", "founder", "hello", "hi", "team", "contact", "careers", "jobs", "hiring", "info", "business", "partnerships", "support"];
 const domainPages = new Map();
 async function publicAddresses(startup) {
   if (domainPages.has(startup.id)) return domainPages.get(startup.id);
@@ -182,7 +185,13 @@ outer: for (const s of pool) {
     steps.push({ step: "catch_all", result: "skipped", detail: "needs an SMTP probe, so unknown" });
 
     const { status, confidence } = statusFrom({ publicAddress, patternFromKnown, syntaxOk, hasMx, smtp: "not_run", catchAll: null });
+    // A published team address is a legitimate channel even when the founder's own isn't.
+    const channel =
+      found
+        .filter((x) => isRoleAddress(x.address))
+        .sort((a, b) => CHANNEL_ORDER.indexOf(a.address.split("@")[0]) - CHANNEL_ORDER.indexOf(b.address.split("@")[0]))[0] ?? null;
     results[f.id] = {
+      channel: channel ? { address: channel.address, source_url: channel.url } : null,
       address: publicAddress, // only public addresses are stored in the committed file
       display: publicAddress ?? (address ? maskAddress(address) : null),
       pattern: publicAddress ? inferPattern(publicAddress, f.name) : best?.pattern ?? null,
@@ -207,9 +216,13 @@ for (const r of Object.values(results)) {
 await writeFile("data/emails.json", JSON.stringify({ generated_at: now(), port25: port25.ok ? "open" : "blocked", smtp_probe: probing, founders: results }, null, 1) + "\n");
 await mkdir("data/private", { recursive: true });
 await writeFile("data/private/emails-full.json", JSON.stringify(full, null, 1) + "\n");
+const withChannel = Object.values(results).filter((r) => r.channel).length;
+const domains = new Set(pool.flatMap((s) => (s.domain ? [s.domain] : []))).size;
+const pagesRead = [...domainPages.values()].reduce((n, d) => n + d.checked.filter((c) => c.result === "read").length, 0);
+const pagesBlocked = [...domainPages.values()].reduce((n, d) => n + d.checked.filter((c) => c.result === "robots.txt disallows").length, 0);
 await writeFile(
   "data/emails-report.json",
-  JSON.stringify({ generated_at: now(), founders_checked: count, startups: pool.length, port25: port25.ok ? "open" : "blocked", smtp_probe: probing, status_counts: tally, providers }, null, 1) + "\n",
+  JSON.stringify({ generated_at: now(), founders_checked: count, startups: pool.length, domains, pages_read: pagesRead, pages_blocked_by_robots: pagesBlocked, port25: port25.ok ? "open" : "blocked", smtp_probe: probing, status_counts: tally, founders_with_published_team_address: withChannel, providers }, null, 1) + "\n",
 );
-console.log({ founders_checked: count, status_counts: tally, providers });
+console.log({ founders_checked: count, status_counts: tally, withChannel, providers, pagesRead, pagesBlocked });
 void localPart;

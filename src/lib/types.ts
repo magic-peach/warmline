@@ -21,6 +21,8 @@ export type EmailStep = {
 };
 
 export type FounderEmail = {
+  /** A team address the company publishes (hello@, founders@…), with where it's published. */
+  channel?: { address: string; source_url: string } | null;
   /** Only set when the address is published publicly (status "public"). */
   address: string | null;
   /** What the UI shows for inferred addresses, e.g. "a•••@example.in". */
