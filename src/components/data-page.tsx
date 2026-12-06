@@ -1,7 +1,7 @@
 "use client";
 import { useEffect, useMemo, useState } from "react";
 import { useStartups } from "@/lib/data";
-import type { EmailStatus } from "@/lib/types";
+import type { EmailStatus, Founder, StartupDb } from "@/lib/types";
 import { Chip, EmailStatusChip, PageHead, Skeleton, SourceLink, emailHelp, fmtDate } from "./ui";
 
 type Report = {
@@ -110,6 +110,8 @@ export function DataPage() {
         </section>
       </div>
 
+      <EmailAuditTable startups={data.startups} />
+
       <section aria-labelledby="all-h" className="mt-10">
         <div className="mb-3 flex flex-wrap items-baseline justify-between gap-3">
           <h2 id="all-h" className="text-lg font-semibold">
@@ -160,5 +162,71 @@ export function DataPage() {
         </div>
       </section>
     </div>
+  );
+}
+
+function EmailAuditTable({ startups }: { startups: StartupDb["startups"] }) {
+  const [status, setStatus] = useState<EmailStatus | "all">("all");
+  const rows = startups.flatMap((s) => s.founders.filter((f) => f.email.status !== "not_checked").map((f) => ({ s, f })));
+  const shown = rows.filter((r) => status === "all" || r.f.email.status === status);
+  const step = (f: Founder, k: string) => f.email.steps.find((x) => x.step === k);
+  return (
+    <section aria-labelledby="audit-all-h" className="mt-10">
+      <div className="mb-3 flex flex-wrap items-baseline justify-between gap-3">
+        <h2 id="audit-all-h" className="text-lg font-semibold">
+          Email finder audit, every founder checked
+        </h2>
+        <div className="flex flex-wrap gap-1" role="group" aria-label="Filter by status">
+          {(["all", "public", "likely", "unknown", "invalid"] as const).map((s) => (
+            <button key={s} type="button" aria-pressed={status === s} onClick={() => setStatus(s)} className={`rounded-full border px-3 py-1 text-xs capitalize ${status === s ? "border-ink bg-ink text-paper" : "border-rule text-ink-2 hover:border-ink-3"}`}>
+              {s === "unknown" ? "unverified guess" : s}
+            </button>
+          ))}
+        </div>
+      </div>
+      <div className="overflow-x-auto rounded-lg border border-rule">
+        <table className="w-full min-w-[56rem] bg-sheet text-sm">
+          <thead className="text-left text-xs text-ink-3">
+            <tr className="border-b border-rule">
+              <th className="px-4 py-2 font-medium">Founder</th>
+              <th className="px-4 py-2 font-medium">Status</th>
+              <th className="px-4 py-2 font-medium">Address shown</th>
+              <th className="px-4 py-2 font-medium">Evidence</th>
+              <th className="px-4 py-2 font-medium">MX and provider</th>
+              <th className="px-4 py-2 font-medium">SMTP</th>
+              <th className="px-4 py-2 font-medium">Team inbox</th>
+            </tr>
+          </thead>
+          <tbody className="divide-y divide-rule">
+            {shown.map(({ s, f }) => {
+              const ev = f.email.status === "public" ? step(f, "public") : step(f, "pattern");
+              return (
+                <tr key={f.id} className="align-top">
+                  <td className="px-4 py-2.5">
+                    <a href={`/people/${encodeURIComponent(f.id)}`} className="text-ink hover:underline">
+                      {f.name}
+                    </a>
+                    <span className="block text-xs text-ink-3">{s.name}</span>
+                  </td>
+                  <td className="px-4 py-2.5">
+                    <EmailStatusChip status={f.email.status} confidence={f.email.confidence} />
+                  </td>
+                  <td className="px-4 py-2.5 text-ink-2">{f.email.display ?? "–"}</td>
+                  <td className="max-w-xs px-4 py-2.5 text-xs text-ink-2">
+                    {ev?.detail ?? "–"} {ev?.source_url ? <SourceLink url={ev.source_url}>source</SourceLink> : null}
+                  </td>
+                  <td className="px-4 py-2.5 text-xs text-ink-2">
+                    {step(f, "mx")?.result === "pass" ? "✓ " : "× "}
+                    {step(f, "provider")?.detail ?? step(f, "mx")?.detail}
+                  </td>
+                  <td className="px-4 py-2.5 text-xs text-ink-3">{step(f, "smtp")?.result === "skipped" ? "not run" : step(f, "smtp")?.result}</td>
+                  <td className="px-4 py-2.5 text-xs">{f.email.channel ? <SourceLink url={f.email.channel.source_url}>{f.email.channel.address}</SourceLink> : <span className="text-ink-3">–</span>}</td>
+                </tr>
+              );
+            })}
+          </tbody>
+        </table>
+      </div>
+    </section>
   );
 }

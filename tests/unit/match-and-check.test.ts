@@ -138,3 +138,30 @@ describe("pitch cleaning", async () => {
     expect(pitch("X", "AppX helps social media creators launch their own mobile apps.")).toBe("AppX helps social media creators launch their own mobile apps");
   });
 });
+
+describe("checker: uncited but true", async () => {
+  const { checkDraft } = await import("@/lib/email/check");
+  const { buildFactBook } = await import("@/lib/email/factbook");
+  const { extractWithRules } = await import("@/lib/cv/extract-rules");
+  const { DEMO_CV } = await import("@/lib/demo");
+  it("accepts possessives and words backed by an uncited fact, still flags inventions", async () => {
+    const yc = "https://www.ycombinator.com/companies/acme";
+    const facts = extractWithRules(DEMO_CV, "demo").facts;
+    const s = {
+      id: "acme", name: "DrDroid", website: null, domain: null, one_liner: "Your best friend in production", description: "",
+      sector_tags: ["Developer Tools", "SaaS"], rationale_tags: [], stage: "Early", batch: "Winter 2024", founded_year: null, city: "Bengaluru",
+      location: null, remote_friendly: false, team_size: null,
+      hiring: { signal: "none" as const, roles: [], jobs_url: null, careers_url: null, checked_at: "2026-12-07" }, tech_hints: [], sources: [],
+      founders: [{ id: "acme--s", name: "Siddarth Jain", role: "Founder", bio: "", technical: true, education: [{ value: "IIT Delhi", source_url: yc }], companies: [],
+        links: { linkedin: null, twitter: null }, email: { address: null, display: null, pattern: null, status: "not_checked" as const, confidence: 0, steps: [], checked_at: null }, source_url: yc, retrieved_at: "2026-12-07" }],
+    };
+    const profile = { id: "me" as const, name: "Ananya Rao", email: "", headline: "", cvText: "", cvFileName: null, preferences: { sectors: [], stages: [], cities: [], lookingFor: "", openToRelocate: true, remoteOk: true }, updatedAt: 0 };
+    const book = buildFactBook(profile as never, facts, s.founders[0], s as never);
+    const opts = { founderName: "Siddarth Jain", startupName: "DrDroid", userName: "Ananya Rao" };
+    const ok = checkDraft([{ text: "We both studied at IIT Delhi, and I've followed DrDroid's work in developer tools and SaaS.", factIds: ["them:edu:0"] }], book, opts);
+    expect(ok.sentences[0].ok).toBe(true);
+    expect(ok.sentences[0].autoCited.length).toBeGreaterThan(0);
+    const bad = checkDraft([{ text: "DrDroid's Series B from Sequoia impressed me.", factIds: ["them:startup"] }], book, opts);
+    expect(bad.sentences[0].unsupported).toEqual(expect.arrayContaining(["Series", "Sequoia"]));
+  });
+});

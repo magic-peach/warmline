@@ -164,7 +164,11 @@ for (const c of raw) {
 startups.sort((a, b) => a.name.localeCompare(b.name));
 const db = {
   generated_at: new Date().toISOString(),
-  criteria: "data/criteria.json",
+  criteria:
+    `Y Combinator companies located in India, status ${criteria.status.join("/")}, stage ${criteria.stage.join("/")}, ` +
+    `batch ${criteria.min_batch_year} or later, team of ${criteria.max_team_size} or fewer, with a software tag (AI, developer tools, SaaS, infrastructure and similar) ` +
+    `and none of the hardware, health, food or real-estate tags, and at least one founder listed. Hiring is checked on the YC page and the company's careers page; ` +
+    `companies with no hiring signal stay in as a labelled watchlist. Rules in data/criteria.json, applied by scripts/data/select.mjs.`,
   counts: { startups: startups.length, founders: startups.reduce((s, x) => s + x.founders.length, 0) },
   startups,
 };

@@ -89,9 +89,28 @@ export function People() {
     router.push(`/review?f=${encodeURIComponent(r.founder.id)}`);
   };
 
+  const writeTop = async (n: number) => {
+    setBusy("batch");
+    const have = new Set((await db.drafts.toArray()).map((d) => d.id));
+    const picks = shown.filter((r) => !have.has(r.founder.id)).slice(0, n);
+    for (const [i, r] of picks.entries()) {
+      setBusy(`batch:${i + 1}/${picks.length}`);
+      await createDraft(r, profile!, facts!);
+    }
+    router.push(picks[0] ? `/review?f=${encodeURIComponent(picks[0].founder.id)}` : "/review");
+  };
+
   return (
     <div>
-      <PageHead step="Step 2 of 4" title="People worth writing to">
+      <PageHead
+        step="Step 2 of 4"
+        title="People worth writing to"
+        actions={
+          <Button onClick={() => writeTop(5)} disabled={busy !== null || shown.length === 0}>
+            {busy?.startsWith("batch") ? `Writing draft ${busy.split(":")[1] ?? ""}…` : "Draft the top 5"}
+          </Button>
+        }
+      >
         Founders of {data!.counts.startups} early-stage Indian startups, ranked for you. Each reason names a fact on your side and a public fact on theirs; open it to see both.
       </PageHead>
 

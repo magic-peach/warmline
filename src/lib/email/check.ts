@@ -31,6 +31,8 @@ export type SentenceCheck = {
   ok: boolean;
   unsupported: string[];
   problems: string[];
+  /** Facts the sentence didn't cite but that back one of its words. */
+  autoCited: string[];
 };
 
 export type DraftCheck = {
@@ -49,7 +51,8 @@ export function claimTokens(text: string): string[] {
   const words = text.match(/[A-Za-z0-9][A-Za-z0-9.+#'’&-]*/g) ?? [];
   const out: string[] = [];
   words.forEach((w, i) => {
-    const clean = w.replace(/[.'’]+$/, "").replace(/’/g, "'");
+    // "DrDroid's" is a claim about DrDroid.
+    const clean = w.replace(/[.'’]+$/, "").replace(/’/g, "'").replace(/'s$/i, "");
     if (!clean) return;
     const isNumber = /\d/.test(clean);
     const isAcronym = /^[A-Z]{2,}[A-Za-z]*$/.test(clean);
@@ -67,22 +70,37 @@ export function checkSentence(s: DraftSentence, index: number, book: FactBook, n
   const missing = s.factIds.filter((id) => !book.has(id));
   if (missing.length) problems.push(`cites facts that don't exist: ${missing.join(", ")}`);
 
-  const haystack = lc(cited.map((f) => `${f.value} ${f.evidence ?? ""}`).join(" | "));
+  const text = (f: { value: string; evidence?: string }) => lc(`${f.value} ${f.evidence ?? ""}`);
+  const haystack = cited.map(text).join(" | ");
   const nameOk = names.map(lc);
+  // A token the sentence didn't cite a fact for is still fine if some fact in the book has
+  // it (models often forget to cite): that fact is added as support. Anything else is flagged.
+  const autoCited: string[] = [];
   const unsupported = claimTokens(s.text).filter((t) => {
     const w = lc(t);
     if (ALWAYS_OK.has(w) || /^\d{1,2}-minute$/.test(w)) return false;
     if (nameOk.some((n) => n === w || n.split(/\s+/).includes(w))) return false;
-    return !haystack.includes(w);
+    if (haystack.includes(w)) return false;
+    const word = new RegExp(`(^|[^a-z0-9])${w.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")}($|[^a-z0-9])`);
+    // Only short canonical values (a school, a company, a tag, a skill), never whole CV lines,
+    // so a word like "series" in "time-series workloads" can't vouch for "Series B".
+    // Numbers (years, counts, money) must always be cited: too easy to borrow from the wrong fact.
+    const other = /\d/.test(w) ? undefined : [...book.values()].find((f) => f.value.split(/\s+/).length <= 4 && word.test(lc(f.value)));
+    if (other) {
+      if (!autoCited.includes(other.id)) autoCited.push(other.id);
+      return false;
+    }
+    return true;
   });
-  if (unsupported.length) problems.push(`not in the facts it cites: ${unsupported.join(", ")}`);
+  if (unsupported.length) problems.push(`no fact says: ${unsupported.join(", ")}`);
+  const support = [...cited, ...autoCited.map((id) => book.get(id)!)];
 
-  if (FIRST_PERSON_CLAIM.test(s.text) && !cited.some((f) => f.side === "you"))
+  if (FIRST_PERSON_CLAIM.test(s.text) && !support.some((f) => f.side === "you"))
     problems.push("says something about you without citing a fact from your CV or profile");
-  if (THEM_CLAIM.test(s.text) && !cited.some((f) => f.side === "them"))
+  if (THEM_CLAIM.test(s.text) && !support.some((f) => f.side === "them"))
     problems.push("says something about them without citing a public fact");
 
-  return { index, ok: problems.length === 0, unsupported, problems };
+  return { index, ok: problems.length === 0, unsupported, problems, autoCited };
 }
 
 export function wordCount(text: string): number {

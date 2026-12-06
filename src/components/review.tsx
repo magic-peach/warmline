@@ -311,14 +311,17 @@ function Letter(props: { draft: Draft; founder: Founder; startup: Startup; book:
                 ) : null}
                 {openFact === i ? (
                   <div className="mt-2 mb-1 rounded-md border border-rule bg-sheet p-3 font-sans text-xs leading-relaxed text-ink-2">
-                    {s.factIds.length === 0 ? (
+                    {s.factIds.length + (c?.autoCited.length ?? 0) === 0 ? (
                       <p>No facts cited. Greetings and sign-offs don't need any.</p>
                     ) : (
-                      s.factIds.map((id) => {
+                      [...s.factIds, ...(c?.autoCited ?? []).filter((id) => !s.factIds.includes(id))].map((id) => {
                         const f = book.get(id);
                         return (
                           <p key={id} className="py-0.5">
-                            <span className="text-ink-3">{f ? (f.side === "you" ? "You" : founder.name.split(" ")[0]) : "Missing"}: </span>
+                            <span className="text-ink-3">
+                              {f ? (f.side === "you" ? "You" : founder.name.split(" ")[0]) : "Missing"}
+                              {!s.factIds.includes(id) ? " (not cited, but backs a word here)" : ""}:{" "}
+                            </span>
                             {f ? (
                               <>
                                 <span className="text-ink">{f.evidence ? `“${f.evidence}”` : f.value}</span> ({f.url ? <SourceLink url={f.url}>{f.origin}</SourceLink> : f.origin})

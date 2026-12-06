@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-06T19:47:38.897Z",
- "criteria": "data/criteria.json",
+ "generated_at": "2026-12-06T20:05:53.325Z",
+ "criteria": "Y Combinator companies located in India, status Active, stage Early, batch 2019 or later, team of 150 or fewer, with a software tag (AI, developer tools, SaaS, infrastructure and similar) and none of the hardware, health, food or real-estate tags, and at least one founder listed. Hiring is checked on the YC page and the company's careers page; companies with no hiring signal stay in as a labelled watchlist. Rules in data/criteria.json, applied by scripts/data/select.mjs.",
  "counts": {
   "startups": 92,
   "founders": 170
