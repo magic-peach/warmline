@@ -1,0 +1,9 @@
+# Local test inbox. Every test send lands here; nothing leaves your machine.
+#   docker compose up -d mailpit   then open http://localhost:8025
+services:
+  mailpit:
+    image: axllent/mailpit:v1.34.1
+    ports:
+      - "127.0.0.1:1025:1025" # SMTP
+      - "127.0.0.1:8025:8025" # web inbox
+    restart: unless-stopped

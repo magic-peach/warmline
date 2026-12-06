@@ -8,10 +8,24 @@ import type { DraftSentence, Profile, Tone } from "../types";
 import { firstName, type FactBook } from "./factbook";
 import { greeting, signoff } from "./generate-rules";
 
+// Lenient on shape (small models vary), strict on content: the checker judges every sentence.
 const Out = z.object({
-  subjects: z.array(z.string().min(3).max(90)).min(1).max(3),
-  sentences: z.array(z.object({ text: z.string().min(3).max(300), facts: z.array(z.string()).max(6) })).min(2).max(6),
+  subjects: z.array(z.string().min(3)).min(1),
+  sentences: z.array(z.object({ text: z.string().min(3).max(600), facts: z.array(z.string()).default([]) })).min(1),
 });
+
+/** Split multi-sentence items, drop greetings/sign-offs the model added anyway. */
+function normalise(items: { text: string; facts: string[] }[]): { text: string; facts: string[] }[] {
+  const out: { text: string; facts: string[] }[] = [];
+  for (const it of items) {
+    const text = it.text.replace(/^(hi|hello|dear)\s+[^,]{1,40},\s*/i, "").trim();
+    for (const s of text.match(/[^.!?]+[.!?]+(\s|$)|[^.!?]+$/g) ?? [text]) {
+      const st = s.trim();
+      if (st && !/^(thanks|thank you|best|regards|cheers)\b/i.test(st)) out.push({ text: st, facts: it.facts });
+    }
+  }
+  return out.slice(0, 5);
+}
 
 const TONES: Record<Tone, string> = {
   warm: "friendly and warm, like a thoughtful student writing to someone they admire",
@@ -45,10 +59,11 @@ ${bookText(book)}`;
   if (!reply) return null;
   const parsed = Out.safeParse(parseJsonLoose(reply.text));
   if (!parsed.success) return null;
-  const body: DraftSentence[] = parsed.data.sentences.map((s) => ({ text: s.text.trim(), factIds: s.facts.filter((id) => book.has(id)) }));
+  const body: DraftSentence[] = normalise(parsed.data.sentences).map((s) => ({ text: s.text, factIds: s.facts.filter((id) => book.has(id)) }));
+  if (body.length < 2) return null;
   return {
     by: reply.by,
-    subjects: parsed.data.subjects,
+    subjects: parsed.data.subjects.map((s) => s.trim()).filter((s) => s.length <= 90).slice(0, 3),
     sentences: [greeting(item.founder.name, tone), ...body, signoff(profile, tone)],
   };
 }

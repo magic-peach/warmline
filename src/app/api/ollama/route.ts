@@ -6,7 +6,7 @@ import { z } from "zod";
 
 const OLLAMA = process.env.OLLAMA_URL ?? "http://127.0.0.1:11434";
 const MODEL = process.env.OLLAMA_MODEL ?? "qwen2.5:7b";
-const enabled = () => process.env.DISABLE_OLLAMA !== "true";
+const enabled = () => !["1", "true", "yes"].includes((process.env.DISABLE_OLLAMA ?? "").toLowerCase());
 
 const Body = z.object({
   system: z.string().max(8000),

@@ -19,7 +19,7 @@ export async function generateDraft(item: Ranked, profile: Profile, facts: UserF
   let draft: Draft = { ...base, id: item.founder.id, approved: false, updatedAt: Date.now() };
   if (aiStore.get().tier !== "rules") {
     const m = await draftWithModel(item, profile, book, tone);
-    if (m) draft = { ...draft, sentences: m.sentences, subjectOptions: [...new Set([...m.subjects, ...base.subjectOptions])].slice(0, 4), subject: m.subjects[0], generatedBy: m.by === "webllm" ? "webllm" : "ollama" };
+    if (m) draft = { ...draft, sentences: m.sentences, subjectOptions: [...new Set([...m.subjects, ...base.subjectOptions])].slice(0, 4), subject: m.subjects[0] ?? base.subject, generatedBy: m.by === "webllm" ? "webllm" : "ollama" };
   }
   return draft;
 }

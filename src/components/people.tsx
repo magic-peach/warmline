@@ -142,7 +142,7 @@ export function People() {
       {shown.length === 0 ? (
         <Empty title="Nobody matches these filters">Clear a filter or two.</Empty>
       ) : (
-        <ol className="divide-y divide-rule rounded-lg border border-rule bg-sheet">
+        <ol aria-label="Ranked founders" className="divide-y divide-rule rounded-lg border border-rule bg-sheet">
           {shown.slice(0, limit).map((r, i) => (
             <PersonRow key={r.founder.id} r={r} n={i + 1} busy={busy === r.founder.id} onWrite={() => write(r)} />
           ))}
