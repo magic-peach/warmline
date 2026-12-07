@@ -25,6 +25,7 @@
     "@mlc-ai/web-llm": "^0.2.89",
     "dexie": "^4.4.7",
     "dexie-react-hooks": "^4.4.0",
+    "fflate": "^0.8.4",
     "next": "16.5.0",
     "nodemailer": "^10.6.4",
     "pdfjs-dist": "^6.5.438",

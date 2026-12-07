@@ -6,7 +6,7 @@ import { createDraft, rankedFor } from "@/lib/drafts";
 import { db } from "@/lib/db";
 import { findFounder, useFacts, useProfile, useStartups } from "@/lib/data";
 import { SIGNAL_LABELS, type Signal, WEIGHTS } from "@/lib/match/score";
-import type { EmailStep, Founder } from "@/lib/types";
+import { type EmailStep, type Founder, originLabel } from "@/lib/types";
 import { BriefCard, PasteCard } from "./brief-card";
 import { Button, ButtonLink, Chip, Empty, EmailStatusChip, PageHead, Provenance, Skeleton, SourceLink, emailHelp, fmtDate, initials } from "./ui";
 
@@ -145,7 +145,7 @@ export function FounderProfile() {
                     <Provenance label={r.text}>
                       {r.userFacts.map((u) => (
                         <span key={u.id} className="block">
-                          You: {u.value} ({u.origin.type === "form" ? "added by you" : `CV line ${u.origin.line}`})
+                          You: {u.value} ({originLabel(u.origin)})
                         </span>
                       ))}
                       {r.theirFacts.map((t, i) => (

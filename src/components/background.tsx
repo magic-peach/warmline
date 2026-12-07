@@ -71,6 +71,7 @@ export function Background() {
   const [error, setError] = useState<string | null>(null);
   const [drag, setDrag] = useState(false);
   const fileInput = useRef<HTMLInputElement>(null);
+  const linkedInInput = useRef<HTMLInputElement>(null);
   const manualRef = useRef<HTMLDivElement>(null);
 
   const run = async (text: string, fileName: string | null, origin: "cv" | "demo") => {
@@ -98,6 +99,23 @@ export function Background() {
     } catch (e) {
       setStage(null);
       setError(`Couldn't read that file: ${e instanceof Error ? e.message : e}`);
+    }
+  };
+
+  const onLinkedIn = async (files: File[]) => {
+    setError(null);
+    setStage("Reading your LinkedIn export in this browser");
+    try {
+      const { importLinkedIn, mergeFacts } = await import("@/lib/cv/linkedin");
+      const incoming = (await Promise.all(files.map(importLinkedIn))).flat();
+      const added = mergeFacts(await db.facts.toArray(), incoming);
+      await db.facts.bulkPut(added);
+      setNote(`Added ${added.length} fact${added.length === 1 ? "" : "s"} from ${files.map((f) => f.name).join(", ")}${incoming.length > added.length ? `; ${incoming.length - added.length} were already in your list` : ""}.`);
+    } catch (e) {
+      setError(`Couldn't read that file: ${e instanceof Error ? e.message : e}`);
+    } finally {
+      setStage(null);
+      if (linkedInInput.current) linkedInInput.current.value = "";
     }
   };
 
@@ -146,8 +164,15 @@ export function Background() {
               Choose a file
             </Button>
             <input ref={fileInput} type="file" accept="application/pdf,.pdf,.txt,text/plain" className="hidden" onChange={(e) => e.target.files?.[0] && onFile(e.target.files[0])} />
+            <Button variant="quiet" onClick={() => linkedInInput.current?.click()} disabled={Boolean(stage)} title="Your profile PDF (More → Save to PDF) or your data export (ZIP, or Positions/Education/Skills CSV)">
+              Add from LinkedIn export
+            </Button>
+            <input ref={linkedInInput} type="file" multiple accept=".pdf,.zip,.csv,application/pdf,application/zip,text/csv" className="hidden" onChange={(e) => e.target.files?.length && onLinkedIn([...e.target.files])} data-testid="linkedin-input" />
             {profile?.cvFileName ? <span className="text-xs text-ink-3">Current: {profile.cvFileName}</span> : null}
           </div>
+          <p className="mt-3 text-xs text-ink-3">
+            LinkedIn: use your own profile PDF or your data export (ZIP or Positions, Education, Skills CSVs). Facts are added to the list without duplicates, each with its file and line. Nothing is fetched from LinkedIn.
+          </p>
         </div>
         <div className="flex flex-col gap-3 rounded-lg border border-rule bg-sheet p-6">
           <p className="font-serif text-lg text-ink">No CV to hand?</p>
