@@ -11,6 +11,7 @@ import { type DraftCheck, MAX_WORDS, checkDraft } from "@/lib/email/check";
 import { type FactBook, buildFactBook } from "@/lib/email/factbook";
 import type { Draft, Founder, Outreach, Profile, Startup, Tone, UserFact } from "@/lib/types";
 import { CoachPanel } from "./coach-panel";
+import { DeliverabilityPanel } from "./deliverability-panel";
 import { Button, ButtonLink, Chip, Empty, EmailStatusChip, PageHead, Skeleton, SourceLink } from "./ui";
 
 const DAY = 86_400_000;
@@ -421,6 +422,7 @@ function Letter(props: { draft: Draft; founder: Founder; startup: Startup; book:
       </div>
 
       <CoachPanel item={ranked} facts={facts} book={book} sentences={draft.sentences} names={names} onApply={(sentences) => save({ sentences })} />
+      <DeliverabilityPanel subject={draft.subject} sentences={draft.sentences} check={check} userEmail={profile.email} onChange={(sentences) => save({ sentences })} />
 
       {lastSend ? (
         <div role="status" className="mt-4 rounded-lg border border-accent bg-accent-soft p-4 text-sm text-ink">
