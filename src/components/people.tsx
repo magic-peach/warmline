@@ -1,4 +1,6 @@
 "use client";
+import { useNow } from "@/lib/clock";
+import { freshBadge } from "@/lib/hiring";
 import { originLabel } from "@/lib/types";
 import Link from "next/link";
 import { useRouter } from "next/navigation";
@@ -21,6 +23,7 @@ const TAG_FILTERS: { tag: string; label: string }[] = [
 
 export function People() {
   const data = useStartups();
+  const now = useNow();
   const facts = useFacts();
   const profile = useProfile();
   const dismissed = useDismissed();
@@ -46,8 +49,8 @@ export function People() {
 
   const ranked = useMemo(() => {
     if (!data || !facts || !profile || !dismissed) return null;
-    return rank({ facts, prefs: profile.preferences, startups: data.startups, semantic: semantic ?? undefined, dismissed });
-  }, [data, facts, profile, dismissed, semantic]);
+    return rank({ facts, prefs: profile.preferences, startups: data.startups, semantic: semantic ?? undefined, dismissed, baseline: data.hiring_baseline, now: now || undefined });
+  }, [data, facts, profile, dismissed, semantic, now]);
 
   const shown = useMemo(() => {
     if (!ranked) return [];
@@ -164,7 +167,7 @@ export function People() {
       ) : (
         <ol aria-label="Ranked founders" className="divide-y divide-rule rounded-lg border border-rule bg-sheet">
           {shown.slice(0, limit).map((r, i) => (
-            <PersonRow key={r.founder.id} r={r} n={i + 1} busy={busy === r.founder.id} onWrite={() => write(r)} />
+            <PersonRow baseline={data?.hiring_baseline} now={now} key={r.founder.id} r={r} n={i + 1} busy={busy === r.founder.id} onWrite={() => write(r)} />
           ))}
         </ol>
       )}
@@ -209,7 +212,7 @@ function ScoreBreakdown({ r }: { r: Ranked }) {
   );
 }
 
-function PersonRow({ r, n, busy, onWrite }: { r: Ranked; n: number; busy: boolean; onWrite: () => void }) {
+function PersonRow({ r, n, busy, onWrite, baseline, now }: { r: Ranked; n: number; busy: boolean; onWrite: () => void; baseline?: string; now: number }) {
   const s = r.startup;
   const f = r.founder;
   return (
@@ -227,6 +230,7 @@ function PersonRow({ r, n, busy, onWrite }: { r: Ranked; n: number; busy: boolea
             {f.role} at <span className="text-ink">{s.name}</span>
             {s.city ? `, ${s.city}` : ""}
           </span>
+          {freshBadge(s, baseline, now) ? <Chip tone="accent" title={`Hiring last checked ${fmtDate(s.hiring.checked_at)}`}>{freshBadge(s, baseline, now)}</Chip> : null}
           {s.hiring.signal === "engineering_roles" ? <Chip tone="good">Hiring engineers</Chip> : s.hiring.signal === "none" ? <Chip title={`No hiring signal found on ${fmtDate(s.hiring.checked_at)}`}>Watchlist</Chip> : null}
           <EmailStatusChip status={f.email.status} />
         </div>

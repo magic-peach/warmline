@@ -1,7 +1,8 @@
 "use client";
 import { useLiveQuery } from "dexie-react-hooks";
 import Link from "next/link";
-import { useMemo, useState, useSyncExternalStore } from "react";
+import { useMemo, useState } from "react";
+import { useNow } from "@/lib/clock";
 import { db } from "@/lib/db";
 import { findFounder, useStartups } from "@/lib/data";
 import type { Outreach, Stage } from "@/lib/types";
@@ -9,18 +10,6 @@ import { Button, ButtonLink, Empty, PageHead, Skeleton, fmtDate } from "./ui";
 
 const DAY = 86_400_000;
 
-// A minute-resolution clock for "overdue": read in the browser only, never at prerender.
-let tick = 0;
-const clock = {
-  get: () => (tick ||= Date.now()),
-  subscribe(cb: () => void) {
-    const id = setInterval(() => {
-      tick = Date.now();
-      cb();
-    }, 60_000);
-    return () => clearInterval(id);
-  },
-};
 export const STAGES: { id: Stage; label: string }[] = [
   { id: "drafted", label: "Drafted" },
   { id: "sent", label: "Sent (test)" },
@@ -69,7 +58,7 @@ export function Tracker() {
     });
     return { rows };
   }, [all, data]);
-  const now = useSyncExternalStore(clock.subscribe, clock.get, () => 0);
+  const now = useNow();
 
   if (!loaded)
     return (

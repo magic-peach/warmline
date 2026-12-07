@@ -3,14 +3,17 @@ import { useLiveQuery } from "dexie-react-hooks";
 import { useMemo, useState } from "react";
 import { aiStore } from "@/lib/ai";
 import { type Brief, briefClaims, briefWithModel, briefWithRules, summarisePaste } from "@/lib/brief";
+import { useNow } from "@/lib/clock";
 import { useStore } from "@/lib/data";
+import { freshness } from "@/lib/hiring";
 import { db } from "@/lib/db";
 import type { Founder, Startup } from "@/lib/types";
 import { SourceLink, fmtDate } from "./ui";
 
 /** Summary on top, numbered sources below. Every summary sentence links to the claims it rests on. */
-export function BriefCard({ s, f }: { s: Startup; f: Founder }) {
+export function BriefCard({ s, f, baseline }: { s: Startup; f: Founder; baseline?: string }) {
   const ai = useStore(aiStore);
+  const now = useNow();
   const claims = useMemo(() => briefClaims(s, f), [s, f]);
   const rules = useMemo(() => briefWithRules(s, f, claims), [s, f, claims]);
   const [model, setModel] = useState<{ key: string; brief: Brief | null; busy: boolean } | null>(null);
@@ -73,6 +76,23 @@ export function BriefCard({ s, f }: { s: Startup; f: Founder }) {
           </li>
         ))}
       </ol>
+      {s.hiring.roles.length ? (
+        <>
+          <h3 className="mt-4 mb-2 text-sm font-medium text-ink-2">Open roles</h3>
+          <ul className="space-y-1 text-sm">
+            {s.hiring.roles.slice(0, 8).map((r) => {
+              const fr = now ? freshness(r, baseline, now) : null;
+              return (
+                <li key={r.title}>
+                  {r.url ? <SourceLink url={r.url}>{r.title}</SourceLink> : r.title}
+                  {fr?.label ? <span className={`ml-2 text-xs ${fr.label === "new" ? "rounded-full bg-accent-soft px-1.5 text-accent" : "text-ink-3"}`}>{fr.label}</span> : null}
+                </li>
+              );
+            })}
+          </ul>
+          <p className="mt-1 text-xs text-ink-3">Hiring last checked {fmtDate(s.hiring.checked_at)}. Roles can close at any time.</p>
+        </>
+      ) : null}
       <p className="mt-4 text-xs text-ink-3">Public, ToS-allowed pages only: the YC company page and the company's own site. Nothing from LinkedIn or X is fetched.</p>
     </section>
   );

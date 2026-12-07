@@ -66,7 +66,16 @@ export type Startup = {
   team_size: number | null;
   hiring: {
     signal: "engineering_roles" | "hiring" | "none";
-    roles: { title: string; posted: string | null; url: string | null }[];
+    roles: {
+      title: string;
+      posted: string | null;
+      url: string | null;
+      /** YC's relative "posted N days ago", as a date (approximate). */
+      posted_approx?: string | null;
+      /** When the daily refresh first and last saw this role. */
+      first_seen?: string;
+      last_seen?: string;
+    }[];
     jobs_url: string | null;
     careers_url: string | null;
     checked_at: string;
@@ -78,6 +87,9 @@ export type Startup = {
 
 export type StartupDb = {
   generated_at: string;
+  /** Last run of the hiring refresh, and the day tracking began ("new" means after it). */
+  hiring_checked_at?: string;
+  hiring_baseline?: string;
   criteria: string;
   counts: { startups: number; founders: number };
   startups: Startup[];

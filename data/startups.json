@@ -20,10 +20,10 @@
    "rationale_tags": [
     "ai-native",
     "saas",
-    "watchlist",
     "technical-founder",
     "small-team",
-    "recent-batch"
+    "recent-batch",
+    "watchlist"
    ],
    "stage": "Early",
    "batch": "Summer 2022",
@@ -37,7 +37,7 @@
     "roles": [],
     "jobs_url": "https://bookface.ycombinator.com/workatastartup",
     "careers_url": null,
-    "checked_at": "2026-12-06T19:33:41.633Z"
+    "checked_at": "2026-12-07T06:40:30.868Z"
    },
    "tech_hints": [],
    "founders": [
@@ -125,10 +125,10 @@
    ],
    "rationale_tags": [
     "ai-native",
-    "hiring-engineers",
     "technical-founder",
     "recent-batch",
-    "remote-friendly"
+    "remote-friendly",
+    "hiring-engineers"
    ],
    "stage": "Early",
    "batch": "Fall 2026",
@@ -143,62 +143,95 @@
      {
       "title": "Senior Full Stack Engineer",
       "posted": "2 months",
-      "url": "https://www.ycombinator.com/companies/adalat-ai/jobs/1cL4JjJ-senior-full-stack-engineer"
+      "posted_approx": "2026-10-07",
+      "url": "https://www.ycombinator.com/companies/adalat-ai/jobs/1cL4JjJ-senior-full-stack-engineer",
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07"
      },
      {
       "title": "Full Stack Engineer",
       "posted": "2 months",
-      "url": "https://www.ycombinator.com/companies/adalat-ai/jobs/oFp8wr3-full-stack-engineer"
+      "posted_approx": "2026-10-07",
+      "url": "https://www.ycombinator.com/companies/adalat-ai/jobs/oFp8wr3-full-stack-engineer",
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07"
      },
      {
       "title": "User Researcher",
       "posted": "2 months",
-      "url": "https://www.ycombinator.com/companies/adalat-ai/jobs/awtR6GW-user-researcher"
+      "posted_approx": "2026-10-07",
+      "url": "https://www.ycombinator.com/companies/adalat-ai/jobs/awtR6GW-user-researcher",
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07"
      },
      {
       "title": "Lead Product Designer",
       "posted": "2 months",
-      "url": "https://www.ycombinator.com/companies/adalat-ai/jobs/O3ym5aw-lead-product-designer"
+      "posted_approx": "2026-10-07",
+      "url": "https://www.ycombinator.com/companies/adalat-ai/jobs/O3ym5aw-lead-product-designer",
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07"
      },
      {
       "title": "ML Researcher - NLP",
       "posted": "2 months",
-      "url": "https://www.ycombinator.com/companies/adalat-ai/jobs/c20wWTI-ml-researcher-nlp"
+      "posted_approx": "2026-10-07",
+      "url": "https://www.ycombinator.com/companies/adalat-ai/jobs/c20wWTI-ml-researcher-nlp",
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07"
      },
      {
       "title": "ML Engineer - Runtime",
       "posted": "2 months",
-      "url": "https://www.ycombinator.com/companies/adalat-ai/jobs/3rbmnL4-ml-engineer-runtime"
+      "posted_approx": "2026-10-07",
+      "url": "https://www.ycombinator.com/companies/adalat-ai/jobs/3rbmnL4-ml-engineer-runtime",
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07"
      },
      {
       "title": "ML Engineer - Product",
       "posted": "2 months",
-      "url": "https://www.ycombinator.com/companies/adalat-ai/jobs/9hDOHAz-ml-engineer-product"
+      "posted_approx": "2026-10-07",
+      "url": "https://www.ycombinator.com/companies/adalat-ai/jobs/9hDOHAz-ml-engineer-product",
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07"
      },
      {
-      "title": "Associate, CTO&#x27;s Office",
+      "title": "Associate, CTO's Office",
       "posted": "2 months",
-      "url": "https://www.ycombinator.com/companies/adalat-ai/jobs/BjSLF4N-associate-cto-s-office"
+      "posted_approx": "2026-10-07",
+      "url": "https://www.ycombinator.com/companies/adalat-ai/jobs/BjSLF4N-associate-cto-s-office",
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07"
      },
      {
       "title": "Head of Data and Analytics",
       "posted": "2 months",
-      "url": "https://www.ycombinator.com/companies/adalat-ai/jobs/zZ74trp-head-of-data-and-analytics"
+      "posted_approx": "2026-10-07",
+      "url": "https://www.ycombinator.com/companies/adalat-ai/jobs/zZ74trp-head-of-data-and-analytics",
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07"
      },
      {
       "title": "Product Analyst  - Data & Analytics",
       "posted": "2 months",
-      "url": "https://www.ycombinator.com/companies/adalat-ai/jobs/8AB20s3-product-analyst-data-analytics"
+      "posted_approx": "2026-10-07",
+      "url": "https://www.ycombinator.com/companies/adalat-ai/jobs/8AB20s3-product-analyst-data-analytics",
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07"
      },
      {
       "title": "Forward-Deployed Engineer (Africa)",
       "posted": "about 2 months",
-      "url": "https://www.ycombinator.com/companies/adalat-ai/jobs/ORkTs0n-forward-deployed-engineer-africa"
+      "posted_approx": "2026-10-07",
+      "url": "https://www.ycombinator.com/companies/adalat-ai/jobs/ORkTs0n-forward-deployed-engineer-africa",
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07"
      }
     ],
     "jobs_url": "https://bookface.ycombinator.com/workatastartup",
     "careers_url": "https://www.adalat.ai/careers",
-    "checked_at": "2026-12-06T19:34:59.173Z"
+    "checked_at": "2026-12-07T06:40:30.868Z"
    },
    "tech_hints": [
     {
@@ -386,9 +419,9 @@
     "No-code"
    ],
    "rationale_tags": [
-    "hiring",
     "technical-founder",
-    "recent-batch"
+    "recent-batch",
+    "hiring"
    ],
    "stage": "Early",
    "batch": "Summer 2022",
@@ -402,7 +435,7 @@
     "roles": [],
     "jobs_url": "https://bookface.ycombinator.com/workatastartup",
     "careers_url": "https://www.workatastartup.com/companies/algotest",
-    "checked_at": "2026-12-06T19:33:53.628Z"
+    "checked_at": "2026-12-07T06:40:30.868Z"
    },
    "tech_hints": [],
    "founders": [
@@ -513,8 +546,8 @@
    "rationale_tags": [
     "ai-native",
     "saas",
-    "watchlist",
-    "small-team"
+    "small-team",
+    "watchlist"
    ],
    "stage": "Early",
    "batch": "Winter 2020",
@@ -528,7 +561,7 @@
     "roles": [],
     "jobs_url": "https://bookface.ycombinator.com/workatastartup",
     "careers_url": null,
-    "checked_at": "2026-12-06T19:32:11.632Z"
+    "checked_at": "2026-12-07T06:40:30.868Z"
    },
    "tech_hints": [],
    "founders": [
@@ -583,10 +616,10 @@
     "Crypto / Web3"
    ],
    "rationale_tags": [
-    "hiring-engineers",
     "small-team",
     "recent-batch",
-    "remote-friendly"
+    "remote-friendly",
+    "hiring-engineers"
    ],
    "stage": "Early",
    "batch": "Winter 2022",
@@ -601,12 +634,15 @@
      {
       "title": "JS/Web3 Full Stack Engineer (YC backed Web3 + FinTech company)",
       "posted": "over 4 years",
-      "url": "https://www.ycombinator.com/companies/apollo-3/jobs/pU6LGTh-js-web3-full-stack-engineer-yc-backed-web3-fintech-company"
+      "posted_approx": "2022-12-07",
+      "url": "https://www.ycombinator.com/companies/apollo-3/jobs/pU6LGTh-js-web3-full-stack-engineer-yc-backed-web3-fintech-company",
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07"
      }
     ],
     "jobs_url": "https://bookface.ycombinator.com/workatastartup",
     "careers_url": "https://www.apollofirst.xyz/careers2",
-    "checked_at": "2026-12-06T19:33:05.366Z"
+    "checked_at": "2026-12-07T06:40:30.868Z"
    },
    "tech_hints": [],
    "founders": [
@@ -767,9 +803,9 @@
    ],
    "rationale_tags": [
     "saas",
-    "watchlist",
     "small-team",
-    "remote-friendly"
+    "remote-friendly",
+    "watchlist"
    ],
    "stage": "Early",
    "batch": "Summer 2021",
@@ -783,7 +819,7 @@
     "roles": [],
     "jobs_url": "https://bookface.ycombinator.com/workatastartup",
     "careers_url": null,
-    "checked_at": "2026-12-06T19:32:51.208Z"
+    "checked_at": "2026-12-07T06:40:30.868Z"
    },
    "tech_hints": [],
    "founders": [
@@ -840,10 +876,10 @@
    ],
    "rationale_tags": [
     "saas",
-    "watchlist",
     "small-team",
     "recent-batch",
-    "remote-friendly"
+    "remote-friendly",
+    "watchlist"
    ],
    "stage": "Early",
    "batch": "Winter 2022",
@@ -857,7 +893,7 @@
     "roles": [],
     "jobs_url": "https://bookface.ycombinator.com/workatastartup",
     "careers_url": null,
-    "checked_at": "2026-12-06T19:33:27.824Z"
+    "checked_at": "2026-12-07T06:40:30.868Z"
    },
    "tech_hints": [],
    "founders": [
@@ -963,10 +999,10 @@
     "Microinsurance"
    ],
    "rationale_tags": [
-    "watchlist",
     "technical-founder",
     "small-team",
-    "remote-friendly"
+    "remote-friendly",
+    "watchlist"
    ],
    "stage": "Early",
    "batch": "Winter 2021",
@@ -980,7 +1016,7 @@
     "roles": [],
     "jobs_url": "https://bookface.ycombinator.com/workatastartup",
     "careers_url": null,
-    "checked_at": "2026-12-06T19:32:20.052Z"
+    "checked_at": "2026-12-07T06:40:30.868Z"
    },
    "tech_hints": [],
    "founders": [
@@ -1050,11 +1086,11 @@
     "ai-native",
     "infra",
     "saas",
-    "hiring",
     "technical-founder",
     "small-team",
     "recent-batch",
-    "remote-friendly"
+    "remote-friendly",
+    "hiring"
    ],
    "stage": "Early",
    "batch": "Fall 2025",
@@ -1068,7 +1104,7 @@
     "roles": [],
     "jobs_url": "https://bookface.ycombinator.com/workatastartup",
     "careers_url": "https://jobs.ashbyhq.com/bolna",
-    "checked_at": "2026-12-06T19:34:39.065Z"
+    "checked_at": "2026-12-07T06:40:30.868Z"
    },
    "tech_hints": [],
    "founders": [
@@ -1252,9 +1288,9 @@
    "rationale_tags": [
     "ai-native",
     "saas",
-    "hiring-engineers",
     "small-team",
-    "remote-friendly"
+    "remote-friendly",
+    "hiring-engineers"
    ],
    "stage": "Early",
    "batch": "Winter 2021",
@@ -1269,32 +1305,47 @@
      {
       "title": "Lead Software Engineer",
       "posted": "almost 5 years",
-      "url": "https://www.ycombinator.com/companies/businessonbot/jobs/ZEJQDyH-lead-software-engineer"
+      "posted_approx": "2021-12-07",
+      "url": "https://www.ycombinator.com/companies/businessonbot/jobs/ZEJQDyH-lead-software-engineer",
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07"
      },
      {
       "title": "Frontend Engineer",
       "posted": "about 4 years",
-      "url": "https://www.ycombinator.com/companies/businessonbot/jobs/3JjjpvT-frontend-engineer"
+      "posted_approx": "2022-12-07",
+      "url": "https://www.ycombinator.com/companies/businessonbot/jobs/3JjjpvT-frontend-engineer",
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07"
      },
      {
       "title": "Product Manager",
       "posted": "over 2 years",
-      "url": "https://www.ycombinator.com/companies/businessonbot/jobs/njOWofM-product-manager"
+      "posted_approx": "2024-12-06",
+      "url": "https://www.ycombinator.com/companies/businessonbot/jobs/njOWofM-product-manager",
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07"
      },
      {
       "title": "Mobile App Developer",
       "posted": "about 2 years",
-      "url": "https://www.ycombinator.com/companies/businessonbot/jobs/9DyLiGP-mobile-app-developer"
+      "posted_approx": "2024-12-06",
+      "url": "https://www.ycombinator.com/companies/businessonbot/jobs/9DyLiGP-mobile-app-developer",
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07"
      },
      {
       "title": "Product Designer",
       "posted": "about 2 years",
-      "url": "https://www.ycombinator.com/companies/businessonbot/jobs/KlVzzvm-product-designer"
+      "posted_approx": "2024-12-06",
+      "url": "https://www.ycombinator.com/companies/businessonbot/jobs/KlVzzvm-product-designer",
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07"
      }
     ],
     "jobs_url": "https://bookface.ycombinator.com/workatastartup",
     "careers_url": null,
-    "checked_at": "2026-12-06T19:32:32.005Z"
+    "checked_at": "2026-12-07T06:40:30.868Z"
    },
    "tech_hints": [],
    "founders": [
@@ -1387,10 +1438,10 @@
    "sector_tags": [],
    "rationale_tags": [
     "saas",
-    "hiring-engineers",
     "technical-founder",
     "small-team",
-    "recent-batch"
+    "recent-batch",
+    "hiring-engineers"
    ],
    "stage": "Early",
    "batch": "Winter 2026",
@@ -1405,47 +1456,55 @@
      {
       "title": "Backend Engineer",
       "posted": "3 months",
-      "url": "https://www.ycombinator.com/companies/cardboard/jobs/O0iuUEB-backend-engineer"
+      "posted_approx": "2026-09-07",
+      "url": "https://www.ycombinator.com/companies/cardboard/jobs/O0iuUEB-backend-engineer",
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07"
      },
      {
       "title": "Senior Applied ML Engineer, Evals & Data",
       "posted": "3 months",
-      "url": "https://www.ycombinator.com/companies/cardboard/jobs/pw5Pk5E-senior-applied-ml-engineer-evals-data"
+      "posted_approx": "2026-09-07",
+      "url": "https://www.ycombinator.com/companies/cardboard/jobs/pw5Pk5E-senior-applied-ml-engineer-evals-data",
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07"
      },
      {
       "title": "Founding Designer",
       "posted": "3 months",
-      "url": "https://www.ycombinator.com/companies/cardboard/jobs/pZUQWeq-founding-designer"
+      "posted_approx": "2026-09-07",
+      "url": "https://www.ycombinator.com/companies/cardboard/jobs/pZUQWeq-founding-designer",
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07"
      },
      {
       "title": "Founding Design Engineer",
       "posted": "3 months",
-      "url": "https://www.ycombinator.com/companies/cardboard/jobs/CPnEG9f-founding-design-engineer"
+      "posted_approx": "2026-09-07",
+      "url": "https://www.ycombinator.com/companies/cardboard/jobs/CPnEG9f-founding-design-engineer",
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07"
      },
      {
       "title": "Fullstack Engineer",
       "posted": "3 months",
-      "url": "https://www.ycombinator.com/companies/cardboard/jobs/QHP87El-fullstack-engineer"
-     },
-     {
-      "title": "Backend Engineer",
-      "posted": null,
-      "url": "https://www.cardboard.ai/careers"
-     },
-     {
-      "title": "Senior Applied ML Engineer, Evals &amp; Data",
-      "posted": null,
-      "url": "https://www.cardboard.ai/careers"
+      "posted_approx": "2026-09-07",
+      "url": "https://www.ycombinator.com/companies/cardboard/jobs/QHP87El-fullstack-engineer",
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07"
      },
      {
       "title": "AI Engineering",
       "posted": null,
-      "url": "https://www.cardboard.ai/careers"
+      "posted_approx": null,
+      "url": "https://www.cardboard.ai/careers",
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07"
      }
     ],
     "jobs_url": "https://bookface.ycombinator.com/workatastartup",
     "careers_url": "https://www.cardboard.ai/careers",
-    "checked_at": "2026-12-06T19:34:51.037Z"
+    "checked_at": "2026-12-07T06:40:30.868Z"
    },
    "tech_hints": [
     {
@@ -1634,10 +1693,10 @@
    ],
    "rationale_tags": [
     "saas",
-    "watchlist",
     "technical-founder",
     "small-team",
-    "remote-friendly"
+    "remote-friendly",
+    "watchlist"
    ],
    "stage": "Early",
    "batch": "Winter 2021",
@@ -1651,7 +1710,7 @@
     "roles": [],
     "jobs_url": "https://bookface.ycombinator.com/workatastartup",
     "careers_url": null,
-    "checked_at": "2026-12-06T19:32:18.283Z"
+    "checked_at": "2026-12-07T06:40:30.868Z"
    },
    "tech_hints": [],
    "founders": [
@@ -1729,8 +1788,8 @@
     "Housing"
    ],
    "rationale_tags": [
-    "hiring-engineers",
-    "remote-friendly"
+    "remote-friendly",
+    "hiring-engineers"
    ],
    "stage": "Early",
    "batch": "Winter 2019",
@@ -1745,82 +1804,127 @@
      {
       "title": "Founder’s Office - Intern",
       "posted": "over 1 year",
-      "url": "https://www.ycombinator.com/companies/cityfurnish/jobs/J8bowpj-founder-s-office-intern"
+      "posted_approx": "2025-12-06",
+      "url": "https://www.ycombinator.com/companies/cityfurnish/jobs/J8bowpj-founder-s-office-intern",
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07"
      },
      {
       "title": "Data Analytics AI Specialist",
       "posted": "over 1 year",
-      "url": "https://www.ycombinator.com/companies/cityfurnish/jobs/HaXFFHt-data-analytics-ai-specialist"
+      "posted_approx": "2025-12-06",
+      "url": "https://www.ycombinator.com/companies/cityfurnish/jobs/HaXFFHt-data-analytics-ai-specialist",
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07"
      },
      {
       "title": "UI/UX Design Intern",
       "posted": "12 months",
-      "url": "https://www.ycombinator.com/companies/cityfurnish/jobs/Lv5ZJGE-ui-ux-design-intern"
+      "posted_approx": "2025-12-11",
+      "url": "https://www.ycombinator.com/companies/cityfurnish/jobs/Lv5ZJGE-ui-ux-design-intern",
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07"
      },
      {
       "title": "Brand Lead",
       "posted": "6 months",
-      "url": "https://www.ycombinator.com/companies/cityfurnish/jobs/ACTam6v-brand-lead"
+      "posted_approx": "2026-06-09",
+      "url": "https://www.ycombinator.com/companies/cityfurnish/jobs/ACTam6v-brand-lead",
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07"
      },
      {
       "title": "Video Editor",
       "posted": "6 months",
-      "url": "https://www.ycombinator.com/companies/cityfurnish/jobs/uvy8frH-video-editor"
+      "posted_approx": "2026-06-09",
+      "url": "https://www.ycombinator.com/companies/cityfurnish/jobs/uvy8frH-video-editor",
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07"
      },
      {
       "title": "Video Editor Intern",
       "posted": "5 months",
-      "url": "https://www.ycombinator.com/companies/cityfurnish/jobs/PPwgnH8-video-editor-intern"
+      "posted_approx": "2026-07-09",
+      "url": "https://www.ycombinator.com/companies/cityfurnish/jobs/PPwgnH8-video-editor-intern",
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07"
      },
      {
       "title": "Procurement Intern",
       "posted": "about 2 months",
-      "url": "https://www.ycombinator.com/companies/cityfurnish/jobs/XdCK1iS-procurement-intern"
+      "posted_approx": "2026-10-07",
+      "url": "https://www.ycombinator.com/companies/cityfurnish/jobs/XdCK1iS-procurement-intern",
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07"
      },
      {
       "title": "Social Media Executive (Marketing)",
       "posted": "about 2 months",
-      "url": "https://www.ycombinator.com/companies/cityfurnish/jobs/9EouXgC-social-media-executive-marketing"
+      "posted_approx": "2026-10-07",
+      "url": "https://www.ycombinator.com/companies/cityfurnish/jobs/9EouXgC-social-media-executive-marketing",
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07"
      },
      {
       "title": "Social Media & Influencer Marketing Intern",
       "posted": "about 2 months",
-      "url": "https://www.ycombinator.com/companies/cityfurnish/jobs/7gJTU0E-social-media-influencer-marketing-intern"
+      "posted_approx": "2026-10-07",
+      "url": "https://www.ycombinator.com/companies/cityfurnish/jobs/7gJTU0E-social-media-influencer-marketing-intern",
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07"
      },
      {
       "title": "AI-native Analytics Intern",
       "posted": "19 days",
-      "url": "https://www.ycombinator.com/companies/cityfurnish/jobs/cbwNzey-ai-native-analytics-intern"
+      "posted_approx": "2026-11-17",
+      "url": "https://www.ycombinator.com/companies/cityfurnish/jobs/cbwNzey-ai-native-analytics-intern",
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07"
      },
      {
       "title": "Graphic Design Intern",
       "posted": "17 days",
-      "url": "https://www.ycombinator.com/companies/cityfurnish/jobs/uxNeogK-graphic-design-intern"
+      "posted_approx": "2026-11-19",
+      "url": "https://www.ycombinator.com/companies/cityfurnish/jobs/uxNeogK-graphic-design-intern",
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07"
      },
      {
       "title": "Copywriting and Content Creation Intern",
       "posted": "10 days",
-      "url": "https://www.ycombinator.com/companies/cityfurnish/jobs/LgtpdoE-copywriting-and-content-creation-intern"
+      "posted_approx": "2026-11-26",
+      "url": "https://www.ycombinator.com/companies/cityfurnish/jobs/LgtpdoE-copywriting-and-content-creation-intern",
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07"
      },
      {
       "title": "Full Stack Engineer",
       "posted": "6 days",
-      "url": "https://www.ycombinator.com/companies/cityfurnish/jobs/m1NPlhu-full-stack-engineer"
+      "posted_approx": "2026-11-30",
+      "url": "https://www.ycombinator.com/companies/cityfurnish/jobs/m1NPlhu-full-stack-engineer",
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07"
      },
      {
       "title": "HR Manager",
       "posted": "6 days",
-      "url": "https://www.ycombinator.com/companies/cityfurnish/jobs/4h9rlSa-hr-manager"
+      "posted_approx": "2026-11-30",
+      "url": "https://www.ycombinator.com/companies/cityfurnish/jobs/4h9rlSa-hr-manager",
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07"
      },
      {
       "title": "Customer Support & Sales Intern",
       "posted": "3 days",
-      "url": "https://www.ycombinator.com/companies/cityfurnish/jobs/pZlmNhA-customer-support-sales-intern"
+      "posted_approx": "2026-12-03",
+      "url": "https://www.ycombinator.com/companies/cityfurnish/jobs/pZlmNhA-customer-support-sales-intern",
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07"
      }
     ],
     "jobs_url": "https://bookface.ycombinator.com/workatastartup",
     "careers_url": "https://cityfurnish.com/pages/careers",
-    "checked_at": "2026-12-06T19:30:50.782Z"
+    "checked_at": "2026-12-07T06:40:30.868Z"
    },
    "tech_hints": [],
    "founders": [
@@ -1987,10 +2091,10 @@
    ],
    "rationale_tags": [
     "saas",
-    "hiring-engineers",
     "small-team",
     "recent-batch",
-    "remote-friendly"
+    "remote-friendly",
+    "hiring-engineers"
    ],
    "stage": "Early",
    "batch": "Winter 2023",
@@ -2005,17 +2109,23 @@
      {
       "title": "Backend Intern (Python)",
       "posted": "over 3 years",
-      "url": "https://www.ycombinator.com/companies/clickpe/jobs/N3kIxQj-backend-intern-python"
+      "posted_approx": "2023-12-07",
+      "url": "https://www.ycombinator.com/companies/clickpe/jobs/N3kIxQj-backend-intern-python",
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07"
      },
      {
       "title": "Backend Engineer Full Time",
       "posted": "over 2 years",
-      "url": "https://www.ycombinator.com/companies/clickpe/jobs/cXo6jPK-backend-engineer-full-time"
+      "posted_approx": "2024-12-06",
+      "url": "https://www.ycombinator.com/companies/clickpe/jobs/cXo6jPK-backend-engineer-full-time",
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07"
      }
     ],
     "jobs_url": "https://bookface.ycombinator.com/workatastartup",
     "careers_url": null,
-    "checked_at": "2026-12-06T19:34:08.746Z"
+    "checked_at": "2026-12-07T06:40:30.868Z"
    },
    "tech_hints": [
     {
@@ -2198,10 +2308,10 @@
    "rationale_tags": [
     "ai-native",
     "saas",
-    "watchlist",
     "technical-founder",
     "small-team",
-    "recent-batch"
+    "recent-batch",
+    "watchlist"
    ],
    "stage": "Early",
    "batch": "Winter 2023",
@@ -2215,7 +2325,7 @@
     "roles": [],
     "jobs_url": "https://bookface.ycombinator.com/workatastartup",
     "careers_url": null,
-    "checked_at": "2026-12-06T19:34:13.245Z"
+    "checked_at": "2026-12-07T06:40:30.868Z"
    },
    "tech_hints": [],
    "founders": [
@@ -2338,9 +2448,9 @@
    ],
    "rationale_tags": [
     "saas",
-    "watchlist",
     "technical-founder",
-    "recent-batch"
+    "recent-batch",
+    "watchlist"
    ],
    "stage": "Early",
    "batch": "Summer 2022",
@@ -2354,7 +2464,7 @@
     "roles": [],
     "jobs_url": "https://bookface.ycombinator.com/workatastartup",
     "careers_url": null,
-    "checked_at": "2026-12-06T19:33:47.983Z"
+    "checked_at": "2026-12-07T06:40:30.868Z"
    },
    "tech_hints": [],
    "founders": [
@@ -2470,11 +2580,11 @@
    ],
    "rationale_tags": [
     "saas",
-    "watchlist",
     "technical-founder",
     "small-team",
     "recent-batch",
-    "remote-friendly"
+    "remote-friendly",
+    "watchlist"
    ],
    "stage": "Early",
    "batch": "Summer 2022",
@@ -2488,7 +2598,7 @@
     "roles": [],
     "jobs_url": "https://bookface.ycombinator.com/workatastartup",
     "careers_url": null,
-    "checked_at": "2026-12-06T19:33:58.778Z"
+    "checked_at": "2026-12-07T06:40:30.868Z"
    },
    "tech_hints": [],
    "founders": [
@@ -2577,10 +2687,10 @@
     "ai-native",
     "dev-tools",
     "saas",
-    "watchlist",
     "technical-founder",
     "small-team",
-    "recent-batch"
+    "recent-batch",
+    "watchlist"
    ],
    "stage": "Early",
    "batch": "Summer 2023",
@@ -2594,7 +2704,7 @@
     "roles": [],
     "jobs_url": "https://bookface.ycombinator.com/workatastartup",
     "careers_url": null,
-    "checked_at": "2026-12-06T19:34:22.873Z"
+    "checked_at": "2026-12-07T06:40:30.868Z"
    },
    "tech_hints": [],
    "founders": [
@@ -2681,9 +2791,9 @@
    "rationale_tags": [
     "ai-native",
     "saas",
-    "hiring-engineers",
     "technical-founder",
-    "small-team"
+    "small-team",
+    "hiring-engineers"
    ],
    "stage": "Early",
    "batch": "Summer 2021",
@@ -2698,67 +2808,103 @@
      {
       "title": "Senior Frontend Developer",
       "posted": "almost 5 years",
-      "url": "https://www.ycombinator.com/companies/coulomb-ai/jobs/exGBsfr-senior-frontend-developer"
+      "posted_approx": "2021-12-07",
+      "url": "https://www.ycombinator.com/companies/coulomb-ai/jobs/exGBsfr-senior-frontend-developer",
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07"
      },
      {
       "title": "Senior Full Stack Developer",
       "posted": "almost 4 years",
-      "url": "https://www.ycombinator.com/companies/coulomb-ai/jobs/Pe2R5Dz-senior-full-stack-developer"
+      "posted_approx": "2022-12-07",
+      "url": "https://www.ycombinator.com/companies/coulomb-ai/jobs/Pe2R5Dz-senior-full-stack-developer",
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07"
      },
      {
       "title": "Senior Backend Engineer",
       "posted": "about 3 years",
-      "url": "https://www.ycombinator.com/companies/coulomb-ai/jobs/uIDNDlU-senior-backend-engineer"
+      "posted_approx": "2023-12-07",
+      "url": "https://www.ycombinator.com/companies/coulomb-ai/jobs/uIDNDlU-senior-backend-engineer",
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07"
      },
      {
       "title": "Senior Data Scientist",
       "posted": "over 2 years",
-      "url": "https://www.ycombinator.com/companies/coulomb-ai/jobs/VaKwCEk-senior-data-scientist"
+      "posted_approx": "2024-12-06",
+      "url": "https://www.ycombinator.com/companies/coulomb-ai/jobs/VaKwCEk-senior-data-scientist",
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07"
      },
      {
       "title": "Battery Modelling Engineer",
       "posted": "over 2 years",
-      "url": "https://www.ycombinator.com/companies/coulomb-ai/jobs/CpMOIfa-battery-modelling-engineer"
+      "posted_approx": "2024-12-06",
+      "url": "https://www.ycombinator.com/companies/coulomb-ai/jobs/CpMOIfa-battery-modelling-engineer",
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07"
      },
      {
       "title": "UX Designer",
       "posted": "about 2 years",
-      "url": "https://www.ycombinator.com/companies/coulomb-ai/jobs/Qtbm3xO-ux-designer"
+      "posted_approx": "2024-12-06",
+      "url": "https://www.ycombinator.com/companies/coulomb-ai/jobs/Qtbm3xO-ux-designer",
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07"
      },
      {
       "title": "Battery Modelling Intern",
       "posted": "about 2 years",
-      "url": "https://www.ycombinator.com/companies/coulomb-ai/jobs/Y65PGEG-battery-modelling-intern"
+      "posted_approx": "2024-12-06",
+      "url": "https://www.ycombinator.com/companies/coulomb-ai/jobs/Y65PGEG-battery-modelling-intern",
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07"
      },
      {
       "title": "AI Engineer",
       "posted": "over 1 year",
-      "url": "https://www.ycombinator.com/companies/coulomb-ai/jobs/O2Daa8s-ai-engineer"
+      "posted_approx": "2025-12-06",
+      "url": "https://www.ycombinator.com/companies/coulomb-ai/jobs/O2Daa8s-ai-engineer",
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07"
      },
      {
       "title": "Senior Frontend Developer - Analytics Platform",
       "posted": "about 1 year",
-      "url": "https://www.ycombinator.com/companies/coulomb-ai/jobs/pDofAWl-senior-frontend-developer-analytics-platform"
+      "posted_approx": "2025-12-06",
+      "url": "https://www.ycombinator.com/companies/coulomb-ai/jobs/pDofAWl-senior-frontend-developer-analytics-platform",
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07"
      },
      {
       "title": "Data Engineer",
       "posted": null,
-      "url": "https://coulomb.ai/JoinUs"
+      "posted_approx": null,
+      "url": "https://coulomb.ai/JoinUs",
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07"
      },
      {
       "title": "Lead Platform Developer",
       "posted": null,
-      "url": "https://coulomb.ai/JoinUs"
+      "posted_approx": null,
+      "url": "https://coulomb.ai/JoinUs",
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07"
      },
      {
       "title": "Senior Software Engineer - Full Stack",
       "posted": null,
-      "url": "https://coulomb.ai/JoinUs"
+      "posted_approx": null,
+      "url": "https://coulomb.ai/JoinUs",
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07"
      }
     ],
     "jobs_url": "https://bookface.ycombinator.com/workatastartup",
     "careers_url": "https://coulomb.ai/JoinUs",
-    "checked_at": "2026-12-06T19:32:42.855Z"
+    "checked_at": "2026-12-07T06:40:30.868Z"
    },
    "tech_hints": [
     {
@@ -2935,11 +3081,11 @@
     "Consumer"
    ],
    "rationale_tags": [
-    "watchlist",
     "technical-founder",
     "small-team",
     "recent-batch",
-    "remote-friendly"
+    "remote-friendly",
+    "watchlist"
    ],
    "stage": "Early",
    "batch": "Summer 2022",
@@ -2953,7 +3099,7 @@
     "roles": [],
     "jobs_url": "https://bookface.ycombinator.com/workatastartup",
     "careers_url": null,
-    "checked_at": "2026-12-06T19:33:29.397Z"
+    "checked_at": "2026-12-07T06:40:30.868Z"
    },
    "tech_hints": [],
    "founders": [
@@ -3019,8 +3165,8 @@
    ],
    "rationale_tags": [
     "saas",
-    "watchlist",
-    "small-team"
+    "small-team",
+    "watchlist"
    ],
    "stage": "Early",
    "batch": "Summer 2020",
@@ -3034,7 +3180,7 @@
     "roles": [],
     "jobs_url": "https://bookface.ycombinator.com/workatastartup",
     "careers_url": null,
-    "checked_at": "2026-12-06T19:32:13.160Z"
+    "checked_at": "2026-12-07T06:40:30.868Z"
    },
    "tech_hints": [],
    "founders": [
@@ -3090,10 +3236,10 @@
    ],
    "rationale_tags": [
     "ai-native",
-    "watchlist",
     "technical-founder",
     "small-team",
-    "recent-batch"
+    "recent-batch",
+    "watchlist"
    ],
    "stage": "Early",
    "batch": "Summer 2022",
@@ -3107,7 +3253,7 @@
     "roles": [],
     "jobs_url": "https://bookface.ycombinator.com/workatastartup",
     "careers_url": null,
-    "checked_at": "2026-12-06T19:33:31.260Z"
+    "checked_at": "2026-12-07T06:40:30.868Z"
    },
    "tech_hints": [],
    "founders": [
@@ -3200,8 +3346,8 @@
    "rationale_tags": [
     "dev-tools",
     "saas",
-    "hiring",
-    "remote-friendly"
+    "remote-friendly",
+    "hiring"
    ],
    "stage": "Early",
    "batch": "Summer 2020",
@@ -3215,7 +3361,7 @@
     "roles": [],
     "jobs_url": "https://bookface.ycombinator.com/workatastartup",
     "careers_url": "https://decentro.tech/careers",
-    "checked_at": "2026-12-06T19:31:25.414Z"
+    "checked_at": "2026-12-07T06:40:30.868Z"
    },
    "tech_hints": [],
    "founders": [
@@ -3316,8 +3462,8 @@
    "rationale_tags": [
     "infra",
     "saas",
-    "watchlist",
-    "small-team"
+    "small-team",
+    "watchlist"
    ],
    "stage": "Early",
    "batch": "Winter 2019",
@@ -3331,7 +3477,7 @@
     "roles": [],
     "jobs_url": "https://bookface.ycombinator.com/workatastartup",
     "careers_url": null,
-    "checked_at": "2026-12-06T19:32:11.613Z"
+    "checked_at": "2026-12-07T06:40:30.868Z"
    },
    "tech_hints": [],
    "founders": [
@@ -3412,10 +3558,10 @@
    "rationale_tags": [
     "dev-tools",
     "saas",
-    "hiring",
     "technical-founder",
     "small-team",
-    "recent-batch"
+    "recent-batch",
+    "hiring"
    ],
    "stage": "Early",
    "batch": "Winter 2023",
@@ -3429,7 +3575,7 @@
     "roles": [],
     "jobs_url": "https://bookface.ycombinator.com/workatastartup",
     "careers_url": "https://www.ycombinator.com/companies/drdroid/jobs",
-    "checked_at": "2026-12-06T19:34:02.178Z"
+    "checked_at": "2026-12-07T06:40:30.868Z"
    },
    "tech_hints": [],
    "founders": [
@@ -3608,10 +3754,10 @@
    "rationale_tags": [
     "ai-native",
     "saas",
-    "watchlist",
     "small-team",
     "recent-batch",
-    "remote-friendly"
+    "remote-friendly",
+    "watchlist"
    ],
    "stage": "Early",
    "batch": "Fall 2025",
@@ -3625,7 +3771,7 @@
     "roles": [],
     "jobs_url": "https://bookface.ycombinator.com/workatastartup",
     "careers_url": null,
-    "checked_at": "2026-12-06T19:34:44.011Z"
+    "checked_at": "2026-12-07T06:40:30.868Z"
    },
    "tech_hints": [],
    "founders": [
@@ -3683,11 +3829,11 @@
    ],
    "rationale_tags": [
     "saas",
-    "watchlist",
     "technical-founder",
     "small-team",
     "recent-batch",
-    "remote-friendly"
+    "remote-friendly",
+    "watchlist"
    ],
    "stage": "Early",
    "batch": "Summer 2022",
@@ -3701,7 +3847,7 @@
     "roles": [],
     "jobs_url": "https://bookface.ycombinator.com/workatastartup",
     "careers_url": null,
-    "checked_at": "2026-12-06T19:33:33.037Z"
+    "checked_at": "2026-12-07T06:40:30.868Z"
    },
    "tech_hints": [],
    "founders": [
@@ -3806,8 +3952,8 @@
    ],
    "rationale_tags": [
     "saas",
-    "watchlist",
-    "remote-friendly"
+    "remote-friendly",
+    "watchlist"
    ],
    "stage": "Early",
    "batch": "Winter 2019",
@@ -3821,7 +3967,7 @@
     "roles": [],
     "jobs_url": "https://bookface.ycombinator.com/workatastartup",
     "careers_url": null,
-    "checked_at": "2026-12-06T19:32:11.603Z"
+    "checked_at": "2026-12-07T06:40:30.868Z"
    },
    "tech_hints": [],
    "founders": [
@@ -3899,9 +4045,9 @@
     "Payments"
    ],
    "rationale_tags": [
-    "hiring-engineers",
     "small-team",
-    "remote-friendly"
+    "remote-friendly",
+    "hiring-engineers"
    ],
    "stage": "Early",
    "batch": "Summer 2019",
@@ -3916,12 +4062,15 @@
      {
       "title": "[India] FamPay- Site Reliability Engineer",
       "posted": "almost 6 years",
-      "url": "https://www.ycombinator.com/companies/fampay/jobs/N4ojybAAB-india-fampay-site-reliability-engineer"
+      "posted_approx": "2020-12-07",
+      "url": "https://www.ycombinator.com/companies/fampay/jobs/N4ojybAAB-india-fampay-site-reliability-engineer",
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07"
      }
     ],
     "jobs_url": "https://bookface.ycombinator.com/workatastartup",
     "careers_url": "https://www.famapp.in/careers/",
-    "checked_at": "2026-12-06T19:30:55.792Z"
+    "checked_at": "2026-12-07T06:40:30.868Z"
    },
    "tech_hints": [],
    "founders": [
@@ -4095,7 +4244,7 @@
     "roles": [],
     "jobs_url": "https://bookface.ycombinator.com/workatastartup",
     "careers_url": null,
-    "checked_at": "2026-12-06T19:32:11.618Z"
+    "checked_at": "2026-12-07T06:40:30.868Z"
    },
    "tech_hints": [],
    "founders": [
@@ -4176,10 +4325,10 @@
    "rationale_tags": [
     "ai-native",
     "saas",
-    "hiring",
     "technical-founder",
     "small-team",
-    "recent-batch"
+    "recent-batch",
+    "hiring"
    ],
    "stage": "Early",
    "batch": "Winter 2022",
@@ -4193,7 +4342,7 @@
     "roles": [],
     "jobs_url": "https://bookface.ycombinator.com/workatastartup",
     "careers_url": "https://www.fieldproxy.ai/solutions/work-order-jobs",
-    "checked_at": "2026-12-06T19:33:11.813Z"
+    "checked_at": "2026-12-07T06:40:30.868Z"
    },
    "tech_hints": [],
    "founders": [
@@ -4363,11 +4512,11 @@
    "rationale_tags": [
     "ai-native",
     "saas",
-    "watchlist",
     "technical-founder",
     "small-team",
     "recent-batch",
-    "remote-friendly"
+    "remote-friendly",
+    "watchlist"
    ],
    "stage": "Early",
    "batch": "Winter 2023",
@@ -4381,7 +4530,7 @@
     "roles": [],
     "jobs_url": "https://bookface.ycombinator.com/workatastartup",
     "careers_url": null,
-    "checked_at": "2026-12-06T19:34:03.785Z"
+    "checked_at": "2026-12-07T06:40:30.868Z"
    },
    "tech_hints": [],
    "founders": [
@@ -4471,9 +4620,9 @@
     "Community"
    ],
    "rationale_tags": [
-    "hiring-engineers",
     "small-team",
-    "remote-friendly"
+    "remote-friendly",
+    "hiring-engineers"
    ],
    "stage": "Early",
    "batch": "Summer 2021",
@@ -4488,12 +4637,15 @@
      {
       "title": "Engineering Intern: Testing, Automation & Development",
       "posted": "23 days",
-      "url": "https://www.ycombinator.com/companies/frontpage/jobs/0vuyaqX-engineering-intern-testing-automation-development"
+      "posted_approx": "2026-11-13",
+      "url": "https://www.ycombinator.com/companies/frontpage/jobs/0vuyaqX-engineering-intern-testing-automation-development",
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07"
      }
     ],
     "jobs_url": "https://bookface.ycombinator.com/workatastartup",
     "careers_url": null,
-    "checked_at": "2026-12-06T19:32:37.333Z"
+    "checked_at": "2026-12-07T06:40:30.868Z"
    },
    "tech_hints": [],
    "founders": [
@@ -4596,9 +4748,9 @@
    ],
    "rationale_tags": [
     "saas",
-    "hiring",
     "small-team",
-    "remote-friendly"
+    "remote-friendly",
+    "hiring"
    ],
    "stage": "Early",
    "batch": "Winter 2021",
@@ -4612,7 +4764,7 @@
     "roles": [],
     "jobs_url": "https://bookface.ycombinator.com/workatastartup",
     "careers_url": "https://www.gimbooks.com/careers",
-    "checked_at": "2026-12-06T19:32:26.551Z"
+    "checked_at": "2026-12-07T06:40:30.868Z"
    },
    "tech_hints": [],
    "founders": [
@@ -4712,8 +4864,8 @@
     "Insurance"
    ],
    "rationale_tags": [
-    "hiring",
-    "technical-founder"
+    "technical-founder",
+    "hiring"
    ],
    "stage": "Early",
    "batch": "Winter 2021",
@@ -4728,22 +4880,31 @@
      {
       "title": "Growth Marketer",
       "posted": "6 months",
-      "url": "https://www.ycombinator.com/companies/gromo/jobs/UktpC4L-growth-marketer"
+      "posted_approx": "2026-06-09",
+      "url": "https://www.ycombinator.com/companies/gromo/jobs/UktpC4L-growth-marketer",
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07"
      },
      {
       "title": "Business Development Manager/ Enterprise Partnerships",
       "posted": "4 months",
-      "url": "https://www.ycombinator.com/companies/gromo/jobs/nT47LDg-business-development-manager-enterprise-partnerships"
+      "posted_approx": "2026-08-08",
+      "url": "https://www.ycombinator.com/companies/gromo/jobs/nT47LDg-business-development-manager-enterprise-partnerships",
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07"
      },
      {
       "title": "Marketing Manager",
       "posted": "4 months",
-      "url": "https://www.ycombinator.com/companies/gromo/jobs/MDX800O-marketing-manager"
+      "posted_approx": "2026-08-08",
+      "url": "https://www.ycombinator.com/companies/gromo/jobs/MDX800O-marketing-manager",
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07"
      }
     ],
     "jobs_url": "https://bookface.ycombinator.com/workatastartup",
     "careers_url": "https://play.google.com/store/apps/details?id=com.gromo.partner&amp;referrer=utm_source%3Dgromo_blog%26utm_medium%3Dorganic%26utm_campaign%3Donline-jobs-for-teachers_button",
-    "checked_at": "2026-12-06T19:31:32.207Z"
+    "checked_at": "2026-12-07T06:40:30.868Z"
    },
    "tech_hints": [],
    "founders": [
@@ -4925,9 +5086,9 @@
     "Consumer"
    ],
    "rationale_tags": [
-    "hiring",
     "small-team",
-    "recent-batch"
+    "recent-batch",
+    "hiring"
    ],
    "stage": "Early",
    "batch": "Summer 2022",
@@ -4941,7 +5102,7 @@
     "roles": [],
     "jobs_url": "https://bookface.ycombinator.com/workatastartup",
     "careers_url": "https://candid.hub.gullak.money/jobs/",
-    "checked_at": "2026-12-06T19:33:36.149Z"
+    "checked_at": "2026-12-07T06:40:30.868Z"
    },
    "tech_hints": [],
    "founders": [
@@ -5179,9 +5340,9 @@
    ],
    "rationale_tags": [
     "saas",
-    "hiring",
     "small-team",
-    "remote-friendly"
+    "remote-friendly",
+    "hiring"
    ],
    "stage": "Early",
    "batch": "Winter 2020",
@@ -5195,7 +5356,7 @@
     "roles": [],
     "jobs_url": "https://bookface.ycombinator.com/workatastartup",
     "careers_url": "https://www.hiration.com/app",
-    "checked_at": "2026-12-06T19:31:06.019Z"
+    "checked_at": "2026-12-07T06:40:30.868Z"
    },
    "tech_hints": [],
    "founders": [
@@ -5310,9 +5471,9 @@
    "sector_tags": [],
    "rationale_tags": [
     "saas",
-    "hiring-engineers",
     "technical-founder",
-    "small-team"
+    "small-team",
+    "hiring-engineers"
    ],
    "stage": "Early",
    "batch": "Summer 2021",
@@ -5327,27 +5488,39 @@
      {
       "title": "Senior backend Engineer",
       "posted": "about 5 years",
-      "url": "https://www.ycombinator.com/companies/infer/jobs/lqHNyyH-senior-backend-engineer"
+      "posted_approx": "2021-12-07",
+      "url": "https://www.ycombinator.com/companies/infer/jobs/lqHNyyH-senior-backend-engineer",
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07"
      },
      {
       "title": "Forward Deployed Engineer",
       "posted": "7 months",
-      "url": "https://www.ycombinator.com/companies/infer/jobs/zrZchOv-forward-deployed-engineer"
+      "posted_approx": "2026-05-10",
+      "url": "https://www.ycombinator.com/companies/infer/jobs/zrZchOv-forward-deployed-engineer",
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07"
      },
      {
       "title": "Engineering Lead",
       "posted": "7 months",
-      "url": "https://www.ycombinator.com/companies/infer/jobs/TYlsQbh-engineering-lead"
+      "posted_approx": "2026-05-10",
+      "url": "https://www.ycombinator.com/companies/infer/jobs/TYlsQbh-engineering-lead",
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07"
      },
      {
       "title": "Applied AI Engineer",
       "posted": "7 months",
-      "url": "https://www.ycombinator.com/companies/infer/jobs/1DhbYdF-applied-ai-engineer"
+      "posted_approx": "2026-05-10",
+      "url": "https://www.ycombinator.com/companies/infer/jobs/1DhbYdF-applied-ai-engineer",
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07"
      }
     ],
     "jobs_url": "https://bookface.ycombinator.com/workatastartup",
     "careers_url": null,
-    "checked_at": "2026-12-06T19:33:00.654Z"
+    "checked_at": "2026-12-07T06:40:30.868Z"
    },
    "tech_hints": [],
    "founders": [
@@ -5565,10 +5738,10 @@
    "rationale_tags": [
     "ai-native",
     "saas",
-    "hiring-engineers",
     "technical-founder",
     "small-team",
-    "recent-batch"
+    "recent-batch",
+    "hiring-engineers"
    ],
    "stage": "Early",
    "batch": "Winter 2022",
@@ -5583,17 +5756,15 @@
      {
       "title": "Software Engineer - AI Platform",
       "posted": "about 1 month",
-      "url": "https://www.ycombinator.com/companies/inferedge/jobs/cnf3ckF-software-engineer-ai-platform"
-     },
-     {
-      "title": "Software Engineer - AI Platform",
-      "posted": null,
-      "url": "https://www.ycombinator.com/companies/inferedge/jobs"
+      "posted_approx": "2026-11-06",
+      "url": "https://www.ycombinator.com/companies/inferedge/jobs/cnf3ckF-software-engineer-ai-platform",
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07"
      }
     ],
     "jobs_url": "https://bookface.ycombinator.com/workatastartup",
     "careers_url": "https://www.ycombinator.com/companies/inferedge/jobs",
-    "checked_at": "2026-12-06T19:33:08.272Z"
+    "checked_at": "2026-12-07T06:40:30.868Z"
    },
    "tech_hints": [],
    "founders": [
@@ -5851,10 +6022,10 @@
    ],
    "rationale_tags": [
     "saas",
-    "hiring-engineers",
     "technical-founder",
     "small-team",
-    "recent-batch"
+    "recent-batch",
+    "hiring-engineers"
    ],
    "stage": "Early",
    "batch": "Winter 2024",
@@ -5869,12 +6040,15 @@
      {
       "title": "Software Engineer - Backend",
       "posted": "over 1 year",
-      "url": "https://www.ycombinator.com/companies/infinity/jobs/OFwxm4z-software-engineer-backend"
+      "posted_approx": "2025-12-06",
+      "url": "https://www.ycombinator.com/companies/infinity/jobs/OFwxm4z-software-engineer-backend",
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07"
      }
     ],
     "jobs_url": "https://bookface.ycombinator.com/workatastartup",
     "careers_url": null,
-    "checked_at": "2026-12-06T19:34:26.080Z"
+    "checked_at": "2026-12-07T06:40:30.868Z"
    },
    "tech_hints": [],
    "founders": [
@@ -6068,10 +6242,10 @@
    ],
    "rationale_tags": [
     "saas",
-    "hiring",
     "technical-founder",
     "small-team",
-    "recent-batch"
+    "recent-batch",
+    "hiring"
    ],
    "stage": "Early",
    "batch": "Winter 2022",
@@ -6085,7 +6259,7 @@
     "roles": [],
     "jobs_url": "https://bookface.ycombinator.com/workatastartup",
     "careers_url": "https://kaagaz.app/joinus",
-    "checked_at": "2026-12-06T19:33:24.468Z"
+    "checked_at": "2026-12-07T06:40:30.868Z"
    },
    "tech_hints": [],
    "founders": [
@@ -6327,10 +6501,10 @@
    ],
    "rationale_tags": [
     "saas",
-    "watchlist",
     "technical-founder",
     "small-team",
-    "recent-batch"
+    "recent-batch",
+    "watchlist"
    ],
    "stage": "Early",
    "batch": "Fall 2026",
@@ -6344,7 +6518,7 @@
     "roles": [],
     "jobs_url": "https://bookface.ycombinator.com/workatastartup",
     "careers_url": null,
-    "checked_at": "2026-12-06T19:35:00.818Z"
+    "checked_at": "2026-12-07T06:40:30.868Z"
    },
    "tech_hints": [],
    "founders": [
@@ -6403,8 +6577,8 @@
     "Fintech"
    ],
    "rationale_tags": [
-    "hiring-engineers",
-    "remote-friendly"
+    "remote-friendly",
+    "hiring-engineers"
    ],
    "stage": "Early",
    "batch": "Winter 2021",
@@ -6419,27 +6593,39 @@
      {
       "title": "QA (SDET)",
       "posted": "about 3 years",
-      "url": "https://www.ycombinator.com/companies/kodo/jobs/6l4UsDe-qa-sdet"
+      "posted_approx": "2023-12-07",
+      "url": "https://www.ycombinator.com/companies/kodo/jobs/6l4UsDe-qa-sdet",
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07"
      },
      {
       "title": "DevOps Engineer",
       "posted": "over 1 year",
-      "url": "https://www.ycombinator.com/companies/kodo/jobs/99ApiVR-devops-engineer"
+      "posted_approx": "2025-12-06",
+      "url": "https://www.ycombinator.com/companies/kodo/jobs/99ApiVR-devops-engineer",
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07"
      },
      {
       "title": "Senior AI Engineer",
       "posted": "9 months",
-      "url": "https://www.ycombinator.com/companies/kodo/jobs/iJfJWnN-senior-ai-engineer"
+      "posted_approx": "2026-03-11",
+      "url": "https://www.ycombinator.com/companies/kodo/jobs/iJfJWnN-senior-ai-engineer",
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07"
      },
      {
       "title": "Legal & Compliance Manager",
       "posted": "5 months",
-      "url": "https://www.ycombinator.com/companies/kodo/jobs/eXzSZrX-legal-compliance-manager"
+      "posted_approx": "2026-07-09",
+      "url": "https://www.ycombinator.com/companies/kodo/jobs/eXzSZrX-legal-compliance-manager",
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07"
      }
     ],
     "jobs_url": "https://bookface.ycombinator.com/workatastartup",
     "careers_url": "https://www.kodo.com/careers",
-    "checked_at": "2026-12-06T19:32:23.160Z"
+    "checked_at": "2026-12-07T06:40:30.868Z"
    },
    "tech_hints": [],
    "founders": [
@@ -6539,8 +6725,8 @@
     "Diversity & Inclusion"
    ],
    "rationale_tags": [
-    "watchlist",
-    "remote-friendly"
+    "remote-friendly",
+    "watchlist"
    ],
    "stage": "Early",
    "batch": "Winter 2020",
@@ -6554,7 +6740,7 @@
     "roles": [],
     "jobs_url": "https://bookface.ycombinator.com/workatastartup",
     "careers_url": null,
-    "checked_at": "2026-12-06T19:32:11.617Z"
+    "checked_at": "2026-12-07T06:40:30.868Z"
    },
    "tech_hints": [],
    "founders": [
@@ -6655,8 +6841,8 @@
     "Fintech"
    ],
    "rationale_tags": [
-    "hiring",
-    "small-team"
+    "small-team",
+    "hiring"
    ],
    "stage": "Early",
    "batch": "Summer 2021",
@@ -6670,7 +6856,7 @@
     "roles": [],
     "jobs_url": "https://bookface.ycombinator.com/workatastartup",
     "careers_url": "https://www.ycombinator.com/companies/koshex/jobs",
-    "checked_at": "2026-12-06T19:32:39.778Z"
+    "checked_at": "2026-12-07T06:40:30.868Z"
    },
    "tech_hints": [],
    "founders": [
@@ -6845,10 +7031,10 @@
    "rationale_tags": [
     "ai-native",
     "saas",
-    "hiring-engineers",
     "technical-founder",
     "small-team",
-    "recent-batch"
+    "recent-batch",
+    "hiring-engineers"
    ],
    "stage": "Early",
    "batch": "Spring 2026",
@@ -6863,27 +7049,39 @@
      {
       "title": "Founding Product Marketer (AI-native)",
       "posted": "3 months",
-      "url": "https://www.ycombinator.com/companies/lab0/jobs/BEZKXau-founding-product-marketer-ai-native"
+      "posted_approx": "2026-09-07",
+      "url": "https://www.ycombinator.com/companies/lab0/jobs/BEZKXau-founding-product-marketer-ai-native",
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07"
      },
      {
       "title": "Founding GTM (AI-native)",
       "posted": "about 2 months",
-      "url": "https://www.ycombinator.com/companies/lab0/jobs/WODO2Yc-founding-gtm-ai-native"
+      "posted_approx": "2026-10-07",
+      "url": "https://www.ycombinator.com/companies/lab0/jobs/WODO2Yc-founding-gtm-ai-native",
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07"
      },
      {
       "title": "Member of Technical Staff (MTS): Agent Harness",
       "posted": "8 days",
-      "url": "https://www.ycombinator.com/companies/lab0/jobs/kXEBDal-member-of-technical-staff-mts-agent-harness"
+      "posted_approx": "2026-11-28",
+      "url": "https://www.ycombinator.com/companies/lab0/jobs/kXEBDal-member-of-technical-staff-mts-agent-harness",
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07"
      },
      {
       "title": "Forward Deployed Engineer (FDE): Enterprise Implementations",
       "posted": "8 days",
-      "url": "https://www.ycombinator.com/companies/lab0/jobs/cKpMEsc-forward-deployed-engineer-fde-enterprise-implementations"
+      "posted_approx": "2026-11-28",
+      "url": "https://www.ycombinator.com/companies/lab0/jobs/cKpMEsc-forward-deployed-engineer-fde-enterprise-implementations",
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07"
      }
     ],
     "jobs_url": "https://bookface.ycombinator.com/workatastartup",
     "careers_url": null,
-    "checked_at": "2026-12-06T19:34:54.242Z"
+    "checked_at": "2026-12-07T06:40:30.868Z"
    },
    "tech_hints": [],
    "founders": [
@@ -7130,10 +7328,10 @@
    ],
    "rationale_tags": [
     "ai-native",
-    "hiring-engineers",
     "technical-founder",
     "recent-batch",
-    "remote-friendly"
+    "remote-friendly",
+    "hiring-engineers"
    ],
    "stage": "Early",
    "batch": "Summer 2022",
@@ -7148,132 +7346,207 @@
      {
       "title": "Head of Corporate Affairs, Public Policy and Government Relations (CPG)",
       "posted": "about 4 years",
-      "url": "https://www.ycombinator.com/companies/landeed/jobs/DVY3BMa-head-of-corporate-affairs-public-policy-and-government-relations-cpg"
+      "posted_approx": "2022-12-07",
+      "url": "https://www.ycombinator.com/companies/landeed/jobs/DVY3BMa-head-of-corporate-affairs-public-policy-and-government-relations-cpg",
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07"
      },
      {
       "title": "Senior Legal Associate",
       "posted": "about 4 years",
-      "url": "https://www.ycombinator.com/companies/landeed/jobs/TuXBTBn-senior-legal-associate"
+      "posted_approx": "2022-12-07",
+      "url": "https://www.ycombinator.com/companies/landeed/jobs/TuXBTBn-senior-legal-associate",
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07"
      },
      {
       "title": "Product Owner",
       "posted": "almost 4 years",
-      "url": "https://www.ycombinator.com/companies/landeed/jobs/UYsLGSi-product-owner"
+      "posted_approx": "2022-12-07",
+      "url": "https://www.ycombinator.com/companies/landeed/jobs/UYsLGSi-product-owner",
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07"
      },
      {
       "title": "Growth and Marketing Lead",
       "posted": "over 3 years",
-      "url": "https://www.ycombinator.com/companies/landeed/jobs/DGgwOhw-growth-and-marketing-lead"
+      "posted_approx": "2023-12-07",
+      "url": "https://www.ycombinator.com/companies/landeed/jobs/DGgwOhw-growth-and-marketing-lead",
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07"
      },
      {
       "title": "EIR: Entrepreneur In Residence",
       "posted": "over 3 years",
-      "url": "https://www.ycombinator.com/companies/landeed/jobs/Xt8mnKh-eir-entrepreneur-in-residence"
+      "posted_approx": "2023-12-07",
+      "url": "https://www.ycombinator.com/companies/landeed/jobs/Xt8mnKh-eir-entrepreneur-in-residence",
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07"
      },
      {
       "title": "Business Development And Enterprise Sales (BDES)",
       "posted": "over 2 years",
-      "url": "https://www.ycombinator.com/companies/landeed/jobs/4l4knno-business-development-and-enterprise-sales-bdes"
+      "posted_approx": "2024-12-06",
+      "url": "https://www.ycombinator.com/companies/landeed/jobs/4l4knno-business-development-and-enterprise-sales-bdes",
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07"
      },
      {
       "title": "Operations Lead",
       "posted": "over 2 years",
-      "url": "https://www.ycombinator.com/companies/landeed/jobs/HYva7F4-operations-lead"
+      "posted_approx": "2024-12-06",
+      "url": "https://www.ycombinator.com/companies/landeed/jobs/HYva7F4-operations-lead",
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07"
      },
      {
       "title": "Support Executive",
       "posted": "over 2 years",
-      "url": "https://www.ycombinator.com/companies/landeed/jobs/SZyQjR3-support-executive"
+      "posted_approx": "2024-12-06",
+      "url": "https://www.ycombinator.com/companies/landeed/jobs/SZyQjR3-support-executive",
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07"
      },
      {
       "title": "Content and Community Lead",
       "posted": "over 2 years",
-      "url": "https://www.ycombinator.com/companies/landeed/jobs/v2Wfj2O-content-and-community-lead"
+      "posted_approx": "2024-12-06",
+      "url": "https://www.ycombinator.com/companies/landeed/jobs/v2Wfj2O-content-and-community-lead",
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07"
      },
      {
       "title": "Senior GIS Engineer",
       "posted": "over 1 year",
-      "url": "https://www.ycombinator.com/companies/landeed/jobs/YZ8WIvS-senior-gis-engineer"
+      "posted_approx": "2025-12-06",
+      "url": "https://www.ycombinator.com/companies/landeed/jobs/YZ8WIvS-senior-gis-engineer",
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07"
      },
      {
       "title": "Senior/Staff Frontend Engineer",
       "posted": "over 1 year",
-      "url": "https://www.ycombinator.com/companies/landeed/jobs/XdJRjFi-senior-staff-frontend-engineer"
+      "posted_approx": "2025-12-06",
+      "url": "https://www.ycombinator.com/companies/landeed/jobs/XdJRjFi-senior-staff-frontend-engineer",
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07"
      },
      {
       "title": "Senior/Staff Engineer: Backend (India)",
       "posted": "over 1 year",
-      "url": "https://www.ycombinator.com/companies/landeed/jobs/v9JBNfn-senior-staff-engineer-backend-india"
+      "posted_approx": "2025-12-06",
+      "url": "https://www.ycombinator.com/companies/landeed/jobs/v9JBNfn-senior-staff-engineer-backend-india",
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07"
      },
      {
       "title": "Legal Ops Lead",
       "posted": "about 1 year",
-      "url": "https://www.ycombinator.com/companies/landeed/jobs/MEoD32X-legal-ops-lead"
+      "posted_approx": "2025-12-06",
+      "url": "https://www.ycombinator.com/companies/landeed/jobs/MEoD32X-legal-ops-lead",
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07"
      },
      {
       "title": "Ex-founder - Technical, India",
       "posted": "about 1 year",
-      "url": "https://www.ycombinator.com/companies/landeed/jobs/fFYK3Hd-ex-founder-technical-india"
+      "posted_approx": "2025-12-06",
+      "url": "https://www.ycombinator.com/companies/landeed/jobs/fFYK3Hd-ex-founder-technical-india",
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07"
      },
      {
       "title": "Accountant",
       "posted": "11 months",
-      "url": "https://www.ycombinator.com/companies/landeed/jobs/tipcFfI-accountant"
+      "posted_approx": "2026-01-10",
+      "url": "https://www.ycombinator.com/companies/landeed/jobs/tipcFfI-accountant",
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07"
      },
      {
       "title": "Associate Solutions Engineer",
       "posted": "9 months",
-      "url": "https://www.ycombinator.com/companies/landeed/jobs/l7L0SeB-associate-solutions-engineer"
+      "posted_approx": "2026-03-11",
+      "url": "https://www.ycombinator.com/companies/landeed/jobs/l7L0SeB-associate-solutions-engineer",
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07"
      },
      {
       "title": "Customer Relationship Manager",
       "posted": "7 months",
-      "url": "https://www.ycombinator.com/companies/landeed/jobs/rwIYQSC-customer-relationship-manager"
+      "posted_approx": "2026-05-10",
+      "url": "https://www.ycombinator.com/companies/landeed/jobs/rwIYQSC-customer-relationship-manager",
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07"
      },
      {
       "title": "Senior Customer Relationship Manager",
       "posted": "7 months",
-      "url": "https://www.ycombinator.com/companies/landeed/jobs/WBenvVy-senior-customer-relationship-manager"
+      "posted_approx": "2026-05-10",
+      "url": "https://www.ycombinator.com/companies/landeed/jobs/WBenvVy-senior-customer-relationship-manager",
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07"
      },
      {
       "title": "Product Engineer",
       "posted": "6 months",
-      "url": "https://www.ycombinator.com/companies/landeed/jobs/5ER5jHm-product-engineer"
+      "posted_approx": "2026-06-09",
+      "url": "https://www.ycombinator.com/companies/landeed/jobs/5ER5jHm-product-engineer",
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07"
      },
      {
       "title": "Member of Technical Staff - Post-Training Engineer",
       "posted": "6 months",
-      "url": "https://www.ycombinator.com/companies/landeed/jobs/GL2b1aZ-member-of-technical-staff-post-training-engineer"
+      "posted_approx": "2026-06-09",
+      "url": "https://www.ycombinator.com/companies/landeed/jobs/GL2b1aZ-member-of-technical-staff-post-training-engineer",
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07"
      },
      {
       "title": "Property Advisor - II",
       "posted": "3 months",
-      "url": "https://www.ycombinator.com/companies/landeed/jobs/Ay1U4eN-property-advisor-ii"
+      "posted_approx": "2026-09-07",
+      "url": "https://www.ycombinator.com/companies/landeed/jobs/Ay1U4eN-property-advisor-ii",
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07"
      },
      {
       "title": "VIP Client Advisor",
       "posted": "3 months",
-      "url": "https://www.ycombinator.com/companies/landeed/jobs/NV3HYUX-vip-client-advisor"
+      "posted_approx": "2026-09-07",
+      "url": "https://www.ycombinator.com/companies/landeed/jobs/NV3HYUX-vip-client-advisor",
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07"
      },
      {
       "title": "Priority Case Manager",
       "posted": "3 months",
-      "url": "https://www.ycombinator.com/companies/landeed/jobs/MVVWBdh-priority-case-manager"
+      "posted_approx": "2026-09-07",
+      "url": "https://www.ycombinator.com/companies/landeed/jobs/MVVWBdh-priority-case-manager",
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07"
      },
      {
       "title": "People & Operations Associate (HR & Admin)",
       "posted": "3 months",
-      "url": "https://www.ycombinator.com/companies/landeed/jobs/SkrpiOU-people-operations-associate-hr-admin"
+      "posted_approx": "2026-09-07",
+      "url": "https://www.ycombinator.com/companies/landeed/jobs/SkrpiOU-people-operations-associate-hr-admin",
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07"
      },
      {
       "title": "Valuation Lead",
       "posted": "about 2 months",
-      "url": "https://www.ycombinator.com/companies/landeed/jobs/lCqOC1a-valuation-lead"
+      "posted_approx": "2026-10-07",
+      "url": "https://www.ycombinator.com/companies/landeed/jobs/lCqOC1a-valuation-lead",
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07"
      }
     ],
     "jobs_url": "https://bookface.ycombinator.com/workatastartup",
     "careers_url": "https://www.landeed.com/careers",
-    "checked_at": "2026-12-06T19:33:56.697Z"
+    "checked_at": "2026-12-07T06:40:30.868Z"
    },
    "tech_hints": [],
    "founders": [
@@ -7433,9 +7706,9 @@
     "Stocks"
    ],
    "rationale_tags": [
-    "hiring",
     "small-team",
-    "remote-friendly"
+    "remote-friendly",
+    "hiring"
    ],
    "stage": "Early",
    "batch": "Summer 2021",
@@ -7449,7 +7722,7 @@
     "roles": [],
     "jobs_url": "https://bookface.ycombinator.com/workatastartup",
     "careers_url": "https://www.marketfeed.com/careers",
-    "checked_at": "2026-12-06T19:32:35.712Z"
+    "checked_at": "2026-12-07T06:40:30.868Z"
    },
    "tech_hints": [],
    "founders": [
@@ -7618,10 +7891,10 @@
    "rationale_tags": [
     "ai-native",
     "saas",
-    "hiring",
     "technical-founder",
     "small-team",
-    "recent-batch"
+    "recent-batch",
+    "hiring"
    ],
    "stage": "Early",
    "batch": "Summer 2022",
@@ -7635,7 +7908,7 @@
     "roles": [],
     "jobs_url": "https://bookface.ycombinator.com/workatastartup",
     "careers_url": "mailto:founders@mayalabs.io",
-    "checked_at": "2026-12-06T19:33:46.349Z"
+    "checked_at": "2026-12-07T06:40:30.868Z"
    },
    "tech_hints": [],
    "founders": [
@@ -7806,8 +8079,8 @@
     "ai-native",
     "infra",
     "saas",
-    "watchlist",
-    "remote-friendly"
+    "remote-friendly",
+    "watchlist"
    ],
    "stage": "Early",
    "batch": "Summer 2020",
@@ -7821,7 +8094,7 @@
     "roles": [],
     "jobs_url": "https://bookface.ycombinator.com/workatastartup",
     "careers_url": null,
-    "checked_at": "2026-12-06T19:32:14.686Z"
+    "checked_at": "2026-12-07T06:40:30.868Z"
    },
    "tech_hints": [],
    "founders": [
@@ -7902,10 +8175,10 @@
    ],
    "rationale_tags": [
     "ai-native",
-    "watchlist",
     "technical-founder",
     "small-team",
-    "recent-batch"
+    "recent-batch",
+    "watchlist"
    ],
    "stage": "Early",
    "batch": "Winter 2022",
@@ -7919,7 +8192,7 @@
     "roles": [],
     "jobs_url": "https://bookface.ycombinator.com/workatastartup",
     "careers_url": null,
-    "checked_at": "2026-12-06T19:33:13.457Z"
+    "checked_at": "2026-12-07T06:40:30.868Z"
    },
    "tech_hints": [],
    "founders": [
@@ -8010,9 +8283,9 @@
    ],
    "rationale_tags": [
     "saas",
-    "watchlist",
     "small-team",
-    "remote-friendly"
+    "remote-friendly",
+    "watchlist"
    ],
    "stage": "Early",
    "batch": "Summer 2021",
@@ -8026,7 +8299,7 @@
     "roles": [],
     "jobs_url": "https://bookface.ycombinator.com/workatastartup",
     "careers_url": null,
-    "checked_at": "2026-12-06T19:32:44.445Z"
+    "checked_at": "2026-12-07T06:40:30.868Z"
    },
    "tech_hints": [],
    "founders": [
@@ -8082,9 +8355,9 @@
     "Emerging Markets"
    ],
    "rationale_tags": [
-    "watchlist",
     "small-team",
-    "recent-batch"
+    "recent-batch",
+    "watchlist"
    ],
    "stage": "Early",
    "batch": "Summer 2024",
@@ -8098,7 +8371,7 @@
     "roles": [],
     "jobs_url": "https://bookface.ycombinator.com/workatastartup",
     "careers_url": null,
-    "checked_at": "2026-12-06T19:34:31.715Z"
+    "checked_at": "2026-12-07T06:40:30.868Z"
    },
    "tech_hints": [],
    "founders": [
@@ -8183,10 +8456,10 @@
     "India"
    ],
    "rationale_tags": [
-    "watchlist",
     "small-team",
     "recent-batch",
-    "remote-friendly"
+    "remote-friendly",
+    "watchlist"
    ],
    "stage": "Early",
    "batch": "Winter 2022",
@@ -8200,7 +8473,7 @@
     "roles": [],
     "jobs_url": "https://bookface.ycombinator.com/workatastartup",
     "careers_url": null,
-    "checked_at": "2026-12-06T19:33:26.231Z"
+    "checked_at": "2026-12-07T06:40:30.868Z"
    },
    "tech_hints": [],
    "founders": [
@@ -8259,9 +8532,9 @@
    "rationale_tags": [
     "ai-native",
     "saas",
-    "hiring",
     "technical-founder",
-    "recent-batch"
+    "recent-batch",
+    "hiring"
    ],
    "stage": "Early",
    "batch": "Summer 2022",
@@ -8275,7 +8548,7 @@
     "roles": [],
     "jobs_url": "https://bookface.ycombinator.com/workatastartup",
     "careers_url": "https://www.peoplebox.ai/careers/",
-    "checked_at": "2026-12-06T19:33:44.718Z"
+    "checked_at": "2026-12-07T06:40:30.868Z"
    },
    "tech_hints": [],
    "founders": [
@@ -8462,9 +8735,9 @@
    "rationale_tags": [
     "ai-native",
     "saas",
-    "watchlist",
     "small-team",
-    "remote-friendly"
+    "remote-friendly",
+    "watchlist"
    ],
    "stage": "Early",
    "batch": "Winter 2021",
@@ -8478,7 +8751,7 @@
     "roles": [],
     "jobs_url": "https://bookface.ycombinator.com/workatastartup",
     "careers_url": null,
-    "checked_at": "2026-12-06T19:32:16.635Z"
+    "checked_at": "2026-12-07T06:40:30.868Z"
    },
    "tech_hints": [],
    "founders": [
@@ -8567,10 +8840,10 @@
    "rationale_tags": [
     "infra",
     "saas",
-    "hiring-engineers",
     "small-team",
     "recent-batch",
-    "remote-friendly"
+    "remote-friendly",
+    "hiring-engineers"
    ],
    "stage": "Early",
    "batch": "Summer 2022",
@@ -8585,17 +8858,23 @@
      {
       "title": "Full-time Backend Engineer",
       "posted": "over 2 years",
-      "url": "https://www.ycombinator.com/companies/primevault/jobs/zH4amoV-full-time-backend-engineer"
+      "posted_approx": "2024-12-06",
+      "url": "https://www.ycombinator.com/companies/primevault/jobs/zH4amoV-full-time-backend-engineer",
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07"
      },
      {
       "title": "Marketing & Growth Lead ",
       "posted": "over 1 year",
-      "url": "https://www.ycombinator.com/companies/primevault/jobs/3FXwQzR-marketing-growth-lead"
+      "posted_approx": "2025-12-06",
+      "url": "https://www.ycombinator.com/companies/primevault/jobs/3FXwQzR-marketing-growth-lead",
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07"
      }
     ],
     "jobs_url": "https://bookface.ycombinator.com/workatastartup",
     "careers_url": null,
-    "checked_at": "2026-12-06T19:33:49.512Z"
+    "checked_at": "2026-12-07T06:40:30.868Z"
    },
    "tech_hints": [],
    "founders": [
@@ -8752,11 +9031,11 @@
    "rationale_tags": [
     "ai-native",
     "saas",
-    "hiring-engineers",
     "technical-founder",
     "small-team",
     "recent-batch",
-    "remote-friendly"
+    "remote-friendly",
+    "hiring-engineers"
    ],
    "stage": "Early",
    "batch": "Winter 2026",
@@ -8771,17 +9050,23 @@
      {
       "title": "Founding AI/ML Research Engineer",
       "posted": "8 months",
-      "url": "https://www.ycombinator.com/companies/ramain/jobs/jezgwo5-founding-ai-ml-research-engineer"
+      "posted_approx": "2026-04-10",
+      "url": "https://www.ycombinator.com/companies/ramain/jobs/jezgwo5-founding-ai-ml-research-engineer",
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07"
      },
      {
       "title": "Founding GTM Engineer",
       "posted": "6 months",
-      "url": "https://www.ycombinator.com/companies/ramain/jobs/hqvmyKN-founding-gtm-engineer"
+      "posted_approx": "2026-06-09",
+      "url": "https://www.ycombinator.com/companies/ramain/jobs/hqvmyKN-founding-gtm-engineer",
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07"
      }
     ],
     "jobs_url": "https://bookface.ycombinator.com/workatastartup",
     "careers_url": "https://ramain.ai/careers/",
-    "checked_at": "2026-12-06T19:34:47.807Z"
+    "checked_at": "2026-12-07T06:40:30.868Z"
    },
    "tech_hints": [],
    "founders": [
@@ -8979,10 +9264,10 @@
    "rationale_tags": [
     "ai-native",
     "saas",
-    "watchlist",
     "small-team",
     "recent-batch",
-    "remote-friendly"
+    "remote-friendly",
+    "watchlist"
    ],
    "stage": "Early",
    "batch": "Summer 2022",
@@ -8996,7 +9281,7 @@
     "roles": [],
     "jobs_url": "https://bookface.ycombinator.com/workatastartup",
     "careers_url": null,
-    "checked_at": "2026-12-06T19:33:34.600Z"
+    "checked_at": "2026-12-07T06:40:30.868Z"
    },
    "tech_hints": [],
    "founders": [
@@ -9076,10 +9361,10 @@
    "rationale_tags": [
     "ai-native",
     "saas",
-    "hiring",
     "technical-founder",
     "small-team",
-    "remote-friendly"
+    "remote-friendly",
+    "hiring"
    ],
    "stage": "Early",
    "batch": "Winter 2021",
@@ -9093,7 +9378,7 @@
     "roles": [],
     "jobs_url": "https://bookface.ycombinator.com/workatastartup",
     "careers_url": "https://www.ycombinator.com/companies/reclaim-protocol/jobs",
-    "checked_at": "2026-12-06T19:32:30.379Z"
+    "checked_at": "2026-12-07T06:40:30.868Z"
    },
    "tech_hints": [],
    "founders": [
@@ -9256,10 +9541,10 @@
    "sector_tags": [],
    "rationale_tags": [
     "saas",
-    "watchlist",
     "small-team",
     "recent-batch",
-    "remote-friendly"
+    "remote-friendly",
+    "watchlist"
    ],
    "stage": "Early",
    "batch": "Winter 2022",
@@ -9273,7 +9558,7 @@
     "roles": [],
     "jobs_url": "https://bookface.ycombinator.com/workatastartup",
     "careers_url": null,
-    "checked_at": "2026-12-06T19:33:15.626Z"
+    "checked_at": "2026-12-07T06:40:30.868Z"
    },
    "tech_hints": [],
    "founders": [
@@ -9335,10 +9620,10 @@
    "rationale_tags": [
     "ai-native",
     "saas",
-    "hiring",
     "technical-founder",
     "small-team",
-    "recent-batch"
+    "recent-batch",
+    "hiring"
    ],
    "stage": "Early",
    "batch": "Fall 2025",
@@ -9352,7 +9637,7 @@
     "roles": [],
     "jobs_url": "https://bookface.ycombinator.com/workatastartup",
     "careers_url": "https://www.redapto.com/careers",
-    "checked_at": "2026-12-06T19:34:42.147Z"
+    "checked_at": "2026-12-07T06:40:30.868Z"
    },
    "tech_hints": [],
    "founders": [
@@ -9461,11 +9746,11 @@
    "rationale_tags": [
     "ai-native",
     "saas",
-    "watchlist",
     "technical-founder",
     "small-team",
     "recent-batch",
-    "remote-friendly"
+    "remote-friendly",
+    "watchlist"
    ],
    "stage": "Early",
    "batch": "Winter 2022",
@@ -9479,7 +9764,7 @@
     "roles": [],
     "jobs_url": "https://bookface.ycombinator.com/workatastartup",
     "careers_url": null,
-    "checked_at": "2026-12-06T19:33:15.367Z"
+    "checked_at": "2026-12-07T06:40:30.868Z"
    },
    "tech_hints": [],
    "founders": [
@@ -9542,10 +9827,10 @@
    "rationale_tags": [
     "ai-native",
     "saas",
-    "watchlist",
     "technical-founder",
     "small-team",
-    "recent-batch"
+    "recent-batch",
+    "watchlist"
    ],
    "stage": "Early",
    "batch": "Winter 2026",
@@ -9559,7 +9844,7 @@
     "roles": [],
     "jobs_url": "https://bookface.ycombinator.com/workatastartup",
     "careers_url": null,
-    "checked_at": "2026-12-06T19:34:52.605Z"
+    "checked_at": "2026-12-07T06:40:30.868Z"
    },
    "tech_hints": [],
    "founders": [
@@ -9653,11 +9938,11 @@
    "rationale_tags": [
     "ai-native",
     "saas",
-    "watchlist",
     "technical-founder",
     "small-team",
     "recent-batch",
-    "remote-friendly"
+    "remote-friendly",
+    "watchlist"
    ],
    "stage": "Early",
    "batch": "Winter 2023",
@@ -9671,7 +9956,7 @@
     "roles": [],
     "jobs_url": "https://bookface.ycombinator.com/workatastartup",
     "careers_url": null,
-    "checked_at": "2026-12-06T19:34:18.657Z"
+    "checked_at": "2026-12-07T06:40:30.868Z"
    },
    "tech_hints": [],
    "founders": [
@@ -9804,8 +10089,8 @@
    ],
    "rationale_tags": [
     "saas",
-    "hiring-engineers",
-    "small-team"
+    "small-team",
+    "hiring-engineers"
    ],
    "stage": "Early",
    "batch": "Summer 2021",
@@ -9820,12 +10105,15 @@
      {
       "title": "Backend Engineer - Python",
       "posted": "about 3 years",
-      "url": "https://www.ycombinator.com/companies/rivia-ai/jobs/34dtQyI-backend-engineer-python"
+      "posted_approx": "2023-12-07",
+      "url": "https://www.ycombinator.com/companies/rivia-ai/jobs/34dtQyI-backend-engineer-python",
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07"
      }
     ],
     "jobs_url": "https://bookface.ycombinator.com/workatastartup",
     "careers_url": null,
-    "checked_at": "2026-12-06T19:32:47.916Z"
+    "checked_at": "2026-12-07T06:40:30.868Z"
    },
    "tech_hints": [
     {
@@ -9925,10 +10213,10 @@
    "rationale_tags": [
     "ai-native",
     "saas",
-    "hiring-engineers",
     "technical-founder",
     "small-team",
-    "remote-friendly"
+    "remote-friendly",
+    "hiring-engineers"
    ],
    "stage": "Early",
    "batch": "Winter 2021",
@@ -9943,12 +10231,15 @@
      {
       "title": "Founding Engineer (Golang/ReactJS)",
       "posted": "over 1 year",
-      "url": "https://www.ycombinator.com/companies/rocketsdr/jobs/e06Hr8U-founding-engineer-golang-reactjs"
+      "posted_approx": "2025-12-06",
+      "url": "https://www.ycombinator.com/companies/rocketsdr/jobs/e06Hr8U-founding-engineer-golang-reactjs",
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07"
      }
     ],
     "jobs_url": "https://bookface.ycombinator.com/workatastartup",
     "careers_url": null,
-    "checked_at": "2026-12-06T19:32:14.691Z"
+    "checked_at": "2026-12-07T06:40:30.868Z"
    },
    "tech_hints": [
     {
@@ -10117,10 +10408,10 @@
    "rationale_tags": [
     "ai-native",
     "dev-tools",
-    "watchlist",
     "small-team",
     "recent-batch",
-    "remote-friendly"
+    "remote-friendly",
+    "watchlist"
    ],
    "stage": "Early",
    "batch": "Summer 2024",
@@ -10134,7 +10425,7 @@
     "roles": [],
     "jobs_url": "https://bookface.ycombinator.com/workatastartup",
     "careers_url": null,
-    "checked_at": "2026-12-06T19:34:35.618Z"
+    "checked_at": "2026-12-07T06:40:30.868Z"
    },
    "tech_hints": [],
    "founders": [
@@ -10225,8 +10516,8 @@
    ],
    "rationale_tags": [
     "saas",
-    "watchlist",
-    "small-team"
+    "small-team",
+    "watchlist"
    ],
    "stage": "Early",
    "batch": "Summer 2021",
@@ -10240,7 +10531,7 @@
     "roles": [],
     "jobs_url": "https://bookface.ycombinator.com/workatastartup",
     "careers_url": null,
-    "checked_at": "2026-12-06T19:32:46.050Z"
+    "checked_at": "2026-12-07T06:40:30.868Z"
    },
    "tech_hints": [],
    "founders": [
@@ -10335,7 +10626,7 @@
     "roles": [],
     "jobs_url": "https://bookface.ycombinator.com/workatastartup",
     "careers_url": "https://salarybox.in/careers/",
-    "checked_at": "2026-12-06T19:32:54.262Z"
+    "checked_at": "2026-12-07T06:40:30.868Z"
    },
    "tech_hints": [],
    "founders": [
@@ -10502,11 +10793,11 @@
    ],
    "rationale_tags": [
     "saas",
-    "hiring",
     "technical-founder",
     "small-team",
     "recent-batch",
-    "remote-friendly"
+    "remote-friendly",
+    "hiring"
    ],
    "stage": "Early",
    "batch": "Winter 2022",
@@ -10520,7 +10811,7 @@
     "roles": [],
     "jobs_url": "https://bookface.ycombinator.com/workatastartup",
     "careers_url": "https://www.salt.pe/careers",
-    "checked_at": "2026-12-06T19:33:19.914Z"
+    "checked_at": "2026-12-07T06:40:30.868Z"
    },
    "tech_hints": [],
    "founders": [
@@ -10699,10 +10990,10 @@
    ],
    "rationale_tags": [
     "saas",
-    "watchlist",
     "technical-founder",
     "small-team",
-    "recent-batch"
+    "recent-batch",
+    "watchlist"
    ],
    "stage": "Early",
    "batch": "Summer 2022",
@@ -10716,7 +11007,7 @@
     "roles": [],
     "jobs_url": "https://bookface.ycombinator.com/workatastartup",
     "careers_url": null,
-    "checked_at": "2026-12-06T19:29:15.051Z"
+    "checked_at": "2026-12-07T06:40:30.868Z"
    },
    "tech_hints": [],
    "founders": [
@@ -10780,11 +11071,11 @@
    "rationale_tags": [
     "ai-native",
     "saas",
-    "hiring",
     "technical-founder",
     "small-team",
     "recent-batch",
-    "remote-friendly"
+    "remote-friendly",
+    "hiring"
    ],
    "stage": "Early",
    "batch": "Winter 2023",
@@ -10797,14 +11088,17 @@
     "signal": "hiring",
     "roles": [
      {
-      "title": "Founder&#x27;s Office – GTM & Partnerships",
+      "title": "Founder's Office – GTM & Partnerships",
       "posted": "about 1 month",
-      "url": "https://www.ycombinator.com/companies/shortloop/jobs/auaDPwt-founder-s-office-gtm-partnerships"
+      "posted_approx": "2026-11-06",
+      "url": "https://www.ycombinator.com/companies/shortloop/jobs/auaDPwt-founder-s-office-gtm-partnerships",
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07"
      }
     ],
     "jobs_url": "https://bookface.ycombinator.com/workatastartup",
     "careers_url": null,
-    "checked_at": "2026-12-06T19:34:07.076Z"
+    "checked_at": "2026-12-07T06:40:30.868Z"
    },
    "tech_hints": [],
    "founders": [
@@ -11027,10 +11321,10 @@
    "sector_tags": [],
    "rationale_tags": [
     "saas",
-    "watchlist",
     "technical-founder",
     "small-team",
-    "recent-batch"
+    "recent-batch",
+    "watchlist"
    ],
    "stage": "Early",
    "batch": "Summer 2022",
@@ -11044,7 +11338,7 @@
     "roles": [],
     "jobs_url": "https://bookface.ycombinator.com/workatastartup",
     "careers_url": null,
-    "checked_at": "2026-12-06T19:33:39.338Z"
+    "checked_at": "2026-12-07T06:40:30.868Z"
    },
    "tech_hints": [],
    "founders": [
@@ -11150,9 +11444,9 @@
    "rationale_tags": [
     "ai-native",
     "saas",
-    "watchlist",
     "small-team",
-    "recent-batch"
+    "recent-batch",
+    "watchlist"
    ],
    "stage": "Early",
    "batch": "Winter 2024",
@@ -11166,7 +11460,7 @@
     "roles": [],
     "jobs_url": "https://bookface.ycombinator.com/workatastartup",
     "careers_url": null,
-    "checked_at": "2026-12-06T19:34:28.331Z"
+    "checked_at": "2026-12-07T06:40:30.868Z"
    },
    "tech_hints": [],
    "founders": [
@@ -11221,11 +11515,11 @@
    ],
    "rationale_tags": [
     "saas",
-    "watchlist",
     "technical-founder",
     "small-team",
     "recent-batch",
-    "remote-friendly"
+    "remote-friendly",
+    "watchlist"
    ],
    "stage": "Early",
    "batch": "Winter 2022",
@@ -11239,7 +11533,7 @@
     "roles": [],
     "jobs_url": "https://bookface.ycombinator.com/workatastartup",
     "careers_url": null,
-    "checked_at": "2026-12-06T19:33:21.427Z"
+    "checked_at": "2026-12-07T06:40:30.868Z"
    },
    "tech_hints": [],
    "founders": [
@@ -11297,10 +11591,10 @@
    ],
    "rationale_tags": [
     "ai-native",
-    "watchlist",
     "technical-founder",
     "small-team",
-    "remote-friendly"
+    "remote-friendly",
+    "watchlist"
    ],
    "stage": "Early",
    "batch": "Summer 2021",
@@ -11314,7 +11608,7 @@
     "roles": [],
     "jobs_url": "https://bookface.ycombinator.com/workatastartup",
     "careers_url": null,
-    "checked_at": "2026-12-06T19:32:55.875Z"
+    "checked_at": "2026-12-07T06:40:30.868Z"
    },
    "tech_hints": [],
    "founders": [
@@ -11465,8 +11759,8 @@
     "Investing"
    ],
    "rationale_tags": [
-    "hiring-engineers",
-    "small-team"
+    "small-team",
+    "hiring-engineers"
    ],
    "stage": "Early",
    "batch": "Winter 2020",
@@ -11481,37 +11775,55 @@
      {
       "title": "Senior Software Engineer - Platform Services",
       "posted": null,
-      "url": "https://angel.co/company/spenny"
+      "posted_approx": null,
+      "url": "https://angel.co/company/spenny",
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07"
      },
      {
       "title": "Junior Software Engineer Jobs",
       "posted": null,
-      "url": "https://angel.co/company/spenny"
+      "posted_approx": null,
+      "url": "https://angel.co/company/spenny",
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07"
      },
      {
       "title": "Remote Software Engineer Jobs",
       "posted": null,
-      "url": "https://angel.co/company/spenny"
+      "posted_approx": null,
+      "url": "https://angel.co/company/spenny",
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07"
      },
      {
       "title": "Software Engineer Jobs",
       "posted": null,
-      "url": "https://angel.co/company/spenny"
+      "posted_approx": null,
+      "url": "https://angel.co/company/spenny",
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07"
      },
      {
       "title": "Software Engineer Jobs in San Francisco",
       "posted": null,
-      "url": "https://angel.co/company/spenny"
+      "posted_approx": null,
+      "url": "https://angel.co/company/spenny",
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07"
      },
      {
       "title": "Software Engineer Jobs in New York City",
       "posted": null,
-      "url": "https://angel.co/company/spenny"
+      "posted_approx": null,
+      "url": "https://angel.co/company/spenny",
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07"
      }
     ],
     "jobs_url": "https://bookface.ycombinator.com/workatastartup",
     "careers_url": "https://angel.co/company/spenny",
-    "checked_at": "2026-12-06T19:31:11.750Z"
+    "checked_at": "2026-12-07T06:40:30.868Z"
    },
    "tech_hints": [],
    "founders": [
@@ -11609,8 +11921,8 @@
    ],
    "rationale_tags": [
     "saas",
-    "watchlist",
-    "technical-founder"
+    "technical-founder",
+    "watchlist"
    ],
    "stage": "Early",
    "batch": "Summer 2021",
@@ -11624,7 +11936,7 @@
     "roles": [],
     "jobs_url": "https://bookface.ycombinator.com/workatastartup",
     "careers_url": null,
-    "checked_at": "2026-12-06T19:33:02.216Z"
+    "checked_at": "2026-12-07T06:40:30.868Z"
    },
    "tech_hints": [],
    "founders": [
@@ -11752,9 +12064,9 @@
    "rationale_tags": [
     "dev-tools",
     "saas",
-    "watchlist",
     "small-team",
-    "recent-batch"
+    "recent-batch",
+    "watchlist"
    ],
    "stage": "Early",
    "batch": "Winter 2023",
@@ -11768,7 +12080,7 @@
     "roles": [],
     "jobs_url": "https://bookface.ycombinator.com/workatastartup",
     "careers_url": null,
-    "checked_at": "2026-12-06T19:34:20.416Z"
+    "checked_at": "2026-12-07T06:40:30.868Z"
    },
    "tech_hints": [],
    "founders": [
@@ -11825,10 +12137,10 @@
    ],
    "rationale_tags": [
     "ai-native",
-    "hiring-engineers",
     "technical-founder",
     "small-team",
-    "recent-batch"
+    "recent-batch",
+    "hiring-engineers"
    ],
    "stage": "Early",
    "batch": "Winter 2023",
@@ -11843,82 +12155,103 @@
      {
       "title": "Product Designer (Internship)",
       "posted": "over 2 years",
-      "url": "https://www.ycombinator.com/companies/superkalam/jobs/MW7xgR6-product-designer-internship"
+      "posted_approx": "2024-12-06",
+      "url": "https://www.ycombinator.com/companies/superkalam/jobs/MW7xgR6-product-designer-internship",
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07"
      },
      {
       "title": "Senior Backend Engineer (Fullstack)",
       "posted": "over 2 years",
-      "url": "https://www.ycombinator.com/companies/superkalam/jobs/PGq5QF7-senior-backend-engineer-fullstack"
+      "posted_approx": "2024-12-06",
+      "url": "https://www.ycombinator.com/companies/superkalam/jobs/PGq5QF7-senior-backend-engineer-fullstack",
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07"
      },
      {
       "title": "Mobile Engineer - React Native (Internship)",
       "posted": "over 2 years",
-      "url": "https://www.ycombinator.com/companies/superkalam/jobs/Umo6XZ4-mobile-engineer-react-native-internship"
+      "posted_approx": "2024-12-06",
+      "url": "https://www.ycombinator.com/companies/superkalam/jobs/Umo6XZ4-mobile-engineer-react-native-internship",
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07"
      },
      {
       "title": "Growth (& Marketing) - Full Time - Bangalore",
       "posted": "almost 2 years",
-      "url": "https://www.ycombinator.com/companies/superkalam/jobs/TnD8stj-growth-marketing-full-time-bangalore"
+      "posted_approx": "2024-12-06",
+      "url": "https://www.ycombinator.com/companies/superkalam/jobs/TnD8stj-growth-marketing-full-time-bangalore",
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07"
      },
      {
       "title": "Product Designer (2 - 4yrs experience)",
       "posted": "about 1 year",
-      "url": "https://www.ycombinator.com/companies/superkalam/jobs/gvVQ5BQ-product-designer-2-4yrs-experience"
+      "posted_approx": "2025-12-06",
+      "url": "https://www.ycombinator.com/companies/superkalam/jobs/gvVQ5BQ-product-designer-2-4yrs-experience",
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07"
      },
      {
       "title": "Growth (& Marketing) - Internship (to PPO) - Bangalore",
       "posted": "11 months",
-      "url": "https://www.ycombinator.com/companies/superkalam/jobs/2ue7xrO-growth-marketing-internship-to-ppo-bangalore"
+      "posted_approx": "2026-01-10",
+      "url": "https://www.ycombinator.com/companies/superkalam/jobs/2ue7xrO-growth-marketing-internship-to-ppo-bangalore",
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07"
      },
      {
       "title": "Creative Strategist - Script (Performance Marketing) - SuperKalam (Bangalore)",
       "posted": "10 months",
-      "url": "https://www.ycombinator.com/companies/superkalam/jobs/BrZT6CO-creative-strategist-script-performance-marketing-superkalam-bangalore"
+      "posted_approx": "2026-02-09",
+      "url": "https://www.ycombinator.com/companies/superkalam/jobs/BrZT6CO-creative-strategist-script-performance-marketing-superkalam-bangalore",
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07"
      },
      {
       "title": "Aptitude Educator for CSAT UPSC (JEE, CAT, BITSAT cleared students can apply)",
       "posted": "10 months",
-      "url": "https://www.ycombinator.com/companies/superkalam/jobs/DNKFJaJ-aptitude-educator-for-csat-upsc-jee-cat-bitsat-cleared-students-can-apply"
+      "posted_approx": "2026-02-09",
+      "url": "https://www.ycombinator.com/companies/superkalam/jobs/DNKFJaJ-aptitude-educator-for-csat-upsc-jee-cat-bitsat-cleared-students-can-apply",
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07"
      },
      {
       "title": "Mobile Engineer (React Native + Fullstack)",
       "posted": "9 months",
-      "url": "https://www.ycombinator.com/companies/superkalam/jobs/2gkQmXq-mobile-engineer-react-native-fullstack"
+      "posted_approx": "2026-03-11",
+      "url": "https://www.ycombinator.com/companies/superkalam/jobs/2gkQmXq-mobile-engineer-react-native-fullstack",
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07"
      },
      {
       "title": "Content Editor & Visual Storyteller",
       "posted": "9 months",
-      "url": "https://www.ycombinator.com/companies/superkalam/jobs/RiljovE-content-editor-visual-storyteller"
+      "posted_approx": "2026-03-11",
+      "url": "https://www.ycombinator.com/companies/superkalam/jobs/RiljovE-content-editor-visual-storyteller",
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07"
      },
      {
       "title": "UPSC Research & Content Associate (Full Time, Bangalore, India)",
       "posted": "9 months",
-      "url": "https://www.ycombinator.com/companies/superkalam/jobs/bITeWtf-upsc-research-content-associate-full-time-bangalore-india"
+      "posted_approx": "2026-03-11",
+      "url": "https://www.ycombinator.com/companies/superkalam/jobs/bITeWtf-upsc-research-content-associate-full-time-bangalore-india",
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07"
      },
      {
       "title": "Founding Product Manager",
       "posted": "8 months",
-      "url": "https://www.ycombinator.com/companies/superkalam/jobs/W6Eoh7m-founding-product-manager"
-     },
-     {
-      "title": "Mobile Engineer (React Native + Fullstack)",
-      "posted": null,
-      "url": "https://www.ycombinator.com/companies/superkalam/jobs"
-     },
-     {
-      "title": "Mobile Engineer - React Native (Internship)",
-      "posted": null,
-      "url": "https://www.ycombinator.com/companies/superkalam/jobs"
-     },
-     {
-      "title": "Senior Backend Engineer (Fullstack)",
-      "posted": null,
-      "url": "https://www.ycombinator.com/companies/superkalam/jobs"
+      "posted_approx": "2026-04-10",
+      "url": "https://www.ycombinator.com/companies/superkalam/jobs/W6Eoh7m-founding-product-manager",
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07"
      }
     ],
     "jobs_url": "https://bookface.ycombinator.com/workatastartup",
     "careers_url": "https://www.ycombinator.com/companies/superkalam/jobs",
-    "checked_at": "2026-12-06T19:34:11.624Z"
+    "checked_at": "2026-12-07T06:40:30.868Z"
    },
    "tech_hints": [
     {
@@ -12110,10 +12443,10 @@
    "rationale_tags": [
     "ai-native",
     "saas",
-    "hiring-engineers",
     "technical-founder",
     "recent-batch",
-    "remote-friendly"
+    "remote-friendly",
+    "hiring-engineers"
    ],
    "stage": "Early",
    "batch": "Summer 2024",
@@ -12128,12 +12461,15 @@
      {
       "title": "Software Engineer, Founder’s Office",
       "posted": "7 months",
-      "url": "https://www.ycombinator.com/companies/surebright/jobs/F4YIgxx-software-engineer-founder-s-office"
+      "posted_approx": "2026-05-10",
+      "url": "https://www.ycombinator.com/companies/surebright/jobs/F4YIgxx-software-engineer-founder-s-office",
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07"
      }
     ],
     "jobs_url": "https://bookface.ycombinator.com/workatastartup",
     "careers_url": null,
-    "checked_at": "2026-12-06T19:34:34.061Z"
+    "checked_at": "2026-12-07T06:40:30.868Z"
    },
    "tech_hints": [
     {
@@ -12336,7 +12672,7 @@
     "roles": [],
     "jobs_url": "https://bookface.ycombinator.com/workatastartup",
     "careers_url": null,
-    "checked_at": "2026-12-06T19:32:49.515Z"
+    "checked_at": "2026-12-07T06:40:30.868Z"
    },
    "tech_hints": [],
    "founders": [
@@ -12416,10 +12752,10 @@
    ],
    "rationale_tags": [
     "saas",
-    "hiring",
     "technical-founder",
     "small-team",
-    "remote-friendly"
+    "remote-friendly",
+    "hiring"
    ],
    "stage": "Early",
    "batch": "Summer 2020",
@@ -12433,7 +12769,7 @@
     "roles": [],
     "jobs_url": "https://bookface.ycombinator.com/workatastartup",
     "careers_url": "https://app.dover.io/dover/careers/ebed3959-fa8a-4719-b143-0730e1223ec8",
-    "checked_at": "2026-12-06T19:31:15.733Z"
+    "checked_at": "2026-12-07T06:40:30.868Z"
    },
    "tech_hints": [],
    "founders": [
@@ -12600,9 +12936,9 @@
    ],
    "rationale_tags": [
     "saas",
-    "hiring-engineers",
     "technical-founder",
-    "remote-friendly"
+    "remote-friendly",
+    "hiring-engineers"
    ],
    "stage": "Early",
    "batch": "Summer 2020",
@@ -12617,12 +12953,15 @@
      {
       "title": "Senior Software Engineer",
       "posted": null,
-      "url": "https://wareiq.com/careers"
+      "posted_approx": null,
+      "url": "https://wareiq.com/careers",
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07"
      }
     ],
     "jobs_url": "https://bookface.ycombinator.com/workatastartup",
     "careers_url": "https://wareiq.com/careers",
-    "checked_at": "2026-12-06T19:31:22.350Z"
+    "checked_at": "2026-12-07T06:40:30.868Z"
    },
    "tech_hints": [],
    "founders": [
@@ -12802,10 +13141,10 @@
    "rationale_tags": [
     "ai-native",
     "saas",
-    "watchlist",
     "technical-founder",
     "small-team",
-    "recent-batch"
+    "recent-batch",
+    "watchlist"
    ],
    "stage": "Early",
    "batch": "Summer 2026",
@@ -12819,7 +13158,7 @@
     "roles": [],
     "jobs_url": "https://bookface.ycombinator.com/workatastartup",
     "careers_url": null,
-    "checked_at": "2026-12-06T19:34:55.839Z"
+    "checked_at": "2026-12-07T06:40:30.868Z"
    },
    "tech_hints": [],
    "founders": [
@@ -12904,9 +13243,9 @@
    ],
    "rationale_tags": [
     "saas",
-    "hiring-engineers",
     "technical-founder",
-    "remote-friendly"
+    "remote-friendly",
+    "hiring-engineers"
    ],
    "stage": "Early",
    "batch": "Winter 2021",
@@ -12919,59 +13258,81 @@
     "signal": "engineering_roles",
     "roles": [
      {
-      "title": "Founder&#x27;s Office",
+      "title": "Founder's Office",
       "posted": "over 2 years",
-      "url": "https://www.ycombinator.com/companies/weekday/jobs/cQZdv5Q-founder-s-office"
+      "posted_approx": "2024-12-06",
+      "url": "https://www.ycombinator.com/companies/weekday/jobs/cQZdv5Q-founder-s-office",
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07"
      },
      {
       "title": "Account Manager",
       "posted": "over 2 years",
-      "url": "https://www.ycombinator.com/companies/weekday/jobs/SYoylJ4-account-manager"
+      "posted_approx": "2024-12-06",
+      "url": "https://www.ycombinator.com/companies/weekday/jobs/SYoylJ4-account-manager",
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07"
      },
      {
       "title": "Account Manager Intern",
       "posted": "5 months",
-      "url": "https://www.ycombinator.com/companies/weekday/jobs/qoGbDMP-account-manager-intern"
-     },
-     {
-      "title": "Account Manager",
-      "posted": "5 months",
-      "url": "https://www.ycombinator.com/companies/weekday/jobs/MMp3Ee2-account-manager"
+      "posted_approx": "2026-07-09",
+      "url": "https://www.ycombinator.com/companies/weekday/jobs/qoGbDMP-account-manager-intern",
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07"
      },
      {
       "title": "Top Backend Developer remote jobs",
       "posted": null,
-      "url": "https://www.weekday.works/candidates"
+      "posted_approx": null,
+      "url": "https://www.weekday.works/candidates",
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07"
      },
      {
       "title": "Top Frontend Developer remote jobs",
       "posted": null,
-      "url": "https://www.weekday.works/candidates"
+      "posted_approx": null,
+      "url": "https://www.weekday.works/candidates",
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07"
      },
      {
       "title": "Top Backend Developer jobs in Bangalore",
       "posted": null,
-      "url": "https://www.weekday.works/candidates"
+      "posted_approx": null,
+      "url": "https://www.weekday.works/candidates",
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07"
      },
      {
       "title": "Top Frontend Developer jobs in Bangalore",
       "posted": null,
-      "url": "https://www.weekday.works/candidates"
+      "posted_approx": null,
+      "url": "https://www.weekday.works/candidates",
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07"
      },
      {
       "title": "Jr. Front-end Engineer",
       "posted": null,
-      "url": "https://www.weekday.works/candidates"
+      "posted_approx": null,
+      "url": "https://www.weekday.works/candidates",
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07"
      },
      {
       "title": "Web Designer / Graphic Designer / Frontend Developer",
       "posted": null,
-      "url": "https://www.weekday.works/candidates"
+      "posted_approx": null,
+      "url": "https://www.weekday.works/candidates",
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07"
      }
     ],
     "jobs_url": "https://bookface.ycombinator.com/workatastartup",
     "careers_url": "https://www.weekday.works/candidates",
-    "checked_at": "2026-12-06T19:31:36.150Z"
+    "checked_at": "2026-12-07T06:40:30.868Z"
    },
    "tech_hints": [],
    "founders": [
@@ -13232,9 +13593,9 @@
    "rationale_tags": [
     "ai-native",
     "saas",
-    "hiring",
     "technical-founder",
-    "remote-friendly"
+    "remote-friendly",
+    "hiring"
    ],
    "stage": "Early",
    "batch": "Summer 2021",
@@ -13248,7 +13609,7 @@
     "roles": [],
     "jobs_url": "https://bookface.ycombinator.com/workatastartup",
     "careers_url": "https://writesonic.com/careers",
-    "checked_at": "2026-12-06T19:32:59.092Z"
+    "checked_at": "2026-12-07T06:40:30.868Z"
    },
    "tech_hints": [],
    "founders": [
@@ -13345,10 +13706,10 @@
    "description": "We're building a commerce solution for SaaS companies globally that have overseas customers. We especially help them with streamlining billing operations like invoicing and reconciliation, managing foreign sales tax and accepting payments.  We abstract out the complexities of compliance, remittance and integration for these merchants by running all that machinery in the background. ",
    "sector_tags": [],
    "rationale_tags": [
-    "hiring",
     "small-team",
     "recent-batch",
-    "remote-friendly"
+    "remote-friendly",
+    "hiring"
    ],
    "stage": "Early",
    "batch": "Winter 2024",
@@ -13363,12 +13724,15 @@
      {
       "title": "Founding Sales lead",
       "posted": "7 months",
-      "url": "https://www.ycombinator.com/companies/xpay/jobs/B5hAmRi-founding-sales-lead"
+      "posted_approx": "2026-05-10",
+      "url": "https://www.ycombinator.com/companies/xpay/jobs/B5hAmRi-founding-sales-lead",
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07"
      }
     ],
     "jobs_url": "https://bookface.ycombinator.com/workatastartup",
     "careers_url": null,
-    "checked_at": "2026-12-06T19:34:30.062Z"
+    "checked_at": "2026-12-07T06:40:30.868Z"
    },
    "tech_hints": [],
    "founders": [
@@ -13535,9 +13899,9 @@
     "Consumer Finance"
    ],
    "rationale_tags": [
-    "watchlist",
     "small-team",
-    "recent-batch"
+    "recent-batch",
+    "watchlist"
    ],
    "stage": "Early",
    "batch": "Winter 2024",
@@ -13551,7 +13915,7 @@
     "roles": [],
     "jobs_url": "https://bookface.ycombinator.com/workatastartup",
     "careers_url": null,
-    "checked_at": "2026-12-06T19:34:24.427Z"
+    "checked_at": "2026-12-07T06:40:30.868Z"
    },
    "tech_hints": [],
    "founders": [
@@ -13645,9 +14009,9 @@
    ],
    "rationale_tags": [
     "saas",
-    "hiring",
     "small-team",
-    "remote-friendly"
+    "remote-friendly",
+    "hiring"
    ],
    "stage": "Early",
    "batch": "Winter 2020",
@@ -13661,7 +14025,7 @@
     "roles": [],
     "jobs_url": "https://bookface.ycombinator.com/workatastartup",
     "careers_url": "https://zeorouteplanner.com/category/job-career-opportunities-in-delivery/",
-    "checked_at": "2026-12-06T19:31:02.753Z"
+    "checked_at": "2026-12-07T06:40:30.868Z"
    },
    "tech_hints": [],
    "founders": [
@@ -13761,9 +14125,9 @@
    "rationale_tags": [
     "ai-native",
     "saas",
-    "watchlist",
     "small-team",
-    "remote-friendly"
+    "remote-friendly",
+    "watchlist"
    ],
    "stage": "Early",
    "batch": "Winter 2021",
@@ -13777,7 +14141,7 @@
     "roles": [],
     "jobs_url": "https://bookface.ycombinator.com/workatastartup",
     "careers_url": null,
-    "checked_at": "2026-12-06T19:32:28.116Z"
+    "checked_at": "2026-12-07T06:40:30.868Z"
    },
    "tech_hints": [],
    "founders": [
@@ -13819,5 +14183,7 @@
     }
    ]
   }
- ]
+ ],
+ "hiring_checked_at": "2026-12-07T06:40:30.868Z",
+ "hiring_baseline": "2026-12-07"
 }

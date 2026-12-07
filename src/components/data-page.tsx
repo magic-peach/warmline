@@ -48,7 +48,7 @@ export function DataPage() {
   return (
     <div>
       <PageHead title="The data and how it's checked">
-        {data.counts.startups} early-stage Indian software startups and {data.counts.founders} founders, chosen by a written rule and a script, from public pages only. Built {fmtDate(data.generated_at)}.
+        {data.counts.startups} early-stage Indian software startups and {data.counts.founders} founders, chosen by a written rule and a script, from public pages only. Built {fmtDate(data.generated_at)}.{data.hiring_checked_at ? ` Hiring last checked ${fmtDate(data.hiring_checked_at)} by the daily refresh; the hosted copy shows the data from its last deploy.` : ""}
       </PageHead>
 
       <div className="grid gap-6 lg:grid-cols-2">

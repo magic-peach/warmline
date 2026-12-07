@@ -1,6 +1,7 @@
 // Ranking: a transparent weighted sum of signals. Each signal is 0..1; the weights add up
 // to 1, so the score is 0..100. Reasons are only generated from signals backed by a fact
 // on BOTH sides (the user's CV or form, and the founder's or startup's public record).
+import { freshMatch } from "../hiring";
 import { SECTORS } from "../knowledge";
 import type { Founder, Preferences, SourcedFact, Startup, UserFact } from "../types";
 
@@ -78,6 +79,9 @@ export type MatchInput = {
   /** Startup ids the user marked "not interested". */
   dismissed?: Set<string>;
   startups: Startup[];
+  /** Day hiring tracking began (roles first seen after it are "new"), and the clock. */
+  baseline?: string;
+  now?: number;
 };
 
 /** Lexical fallback for similarity when embeddings aren't loaded: token overlap. */
@@ -185,7 +189,16 @@ export function rank(input: MatchInput): Ranked[] {
       else if (prefs.openToRelocate) sig.location = 0.5;
 
       sig.stage = prefs.stages.length === 0 || prefs.stages.includes(s.stage) ? 1 : 0;
-      sig.hiring = s.hiring.signal === "engineering_roles" ? 1 : s.hiring.signal === "hiring" ? 0.5 : 0;
+      // A fresh role (last 30 days) that names one of your skills gets the full hiring points.
+      const fresh = freshMatch(s, skills, input.baseline, input.now ?? Date.now());
+      sig.hiring = fresh ? 1 : s.hiring.signal === "engineering_roles" ? 0.7 : s.hiring.signal === "hiring" ? 0.35 : 0;
+      if (fresh)
+        reasons.push({
+          signal: "hiring",
+          text: `${s.name} has a ${fresh.role.title} role (${fresh.label}), and ${fresh.skill.value} is on your CV.`,
+          userFacts: [fresh.skill],
+          theirFacts: [{ value: fresh.role.title, source_url: fresh.role.url ?? s.hiring.jobs_url ?? s.sources[0]?.url ?? "", evidence: fresh.label }],
+        });
       sig.technical_founder = f.technical ? 1 : 0;
 
       const parts = Object.fromEntries(

@@ -210,7 +210,7 @@ export function FounderProfile() {
           {facts ? <IdeasCard s={s} facts={facts} /> : null}
         </div>
         <div className="space-y-6">
-          <BriefCard s={s} f={f} />
+          <BriefCard s={s} f={f} baseline={data?.hiring_baseline} />
           <PasteCard f={f} />
           <EmailAudit founder={f} />
         </div>
