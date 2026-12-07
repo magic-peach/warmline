@@ -1,0 +1,11 @@
+# Keep CLI deploys identical to git deploys: never upload local caches or private data.
+# (Tailwind scans the project; scraped HTML in data/cache once broke a build.)
+data/cache/
+data/private/
+.cache/
+models/
+test-results/
+playwright-report/
+.env
+.env.*
+!.env.example
