@@ -45,6 +45,14 @@ export function coachTips(item: Ranked, facts: UserFact[], book: FactBook, draft
     }
   }
 
+  // 1b. A school or company found in a profile the user pasted.
+  for (const pf of themFacts(book, "them:paste:")) {
+    const kind = /school/.test(pf.label) ? "education" : /company/.test(pf.label) ? "company" : null;
+    const mine = kind && facts.find((f) => f.kind === kind && norm(f.value) === norm(pf.value));
+    if (mine)
+      add(`paste-${pf.id}`, `Mention ${pf.value}`, `It's in the profile you pasted and on your CV.`, you(mine), pf, kind === "education" ? `I noticed you studied at ${pf.value}; so did I.` : `I noticed you worked at ${pf.value}; I did too.`);
+  }
+
   // 2. The project closest to what they build.
   const bp = bestProject(facts, item);
   if (bp && bp.overlap >= 3 && bp.blurb)

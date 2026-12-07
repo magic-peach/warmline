@@ -182,8 +182,13 @@ export type FollowUpPlan = {
   stopReason?: string;
 };
 
-/** Text the user pasted from a founder's public profile (LinkedIn, X…). Browser only. */
-export type PastedProfile = { id: string; founderId: string; text: string; source: string; at: number };
+/**
+ * What Warmline kept from text the user pasted from a founder's public profile (LinkedIn,
+ * X…): only schools, companies and skills, each with its line. The pasted text itself is
+ * not stored. Browser only; deletable.
+ */
+export type PastedItem = { label: "School" | "Company" | "Skill" | "Headline"; value: string; line: number; text: string };
+export type PastedProfile = { id: string; founderId: string; source: string; at: number; items: PastedItem[] };
 
 /** Someone the user knows, from a pasted list or CSV. Browser only. */
 export type Contact = { id: string; name: string; company: string; school: string; note: string; origin: string };

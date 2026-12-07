@@ -2,7 +2,7 @@
 // record. Every sentence of a draft cites ids from this book; the checker uses it to
 // decide what is supported.
 import { originLabel } from "../types";
-import type { Founder, Profile, Startup, UserFact } from "../types";
+import type { Founder, PastedItem, Profile, Startup, UserFact } from "../types";
 
 export type BookFact = {
   id: string;
@@ -17,7 +17,7 @@ export type BookFact = {
 
 export type FactBook = Map<string, BookFact>;
 
-export function buildFactBook(profile: Profile, facts: UserFact[], founder: Founder, startup: Startup): FactBook {
+export function buildFactBook(profile: Profile, facts: UserFact[], founder: Founder, startup: Startup, pasted: PastedItem[] = []): FactBook {
   const book: FactBook = new Map();
   const put = (f: BookFact) => book.set(f.id, f);
   const ycPage = founder.source_url;
@@ -52,6 +52,10 @@ export function buildFactBook(profile: Profile, facts: UserFact[], founder: Foun
   startup.tech_hints.forEach((e, i) => put({ id: `them:tech:${i}`, side: "them", label: "Tech they use", value: e.value, origin: e.source_url, url: e.source_url, evidence: e.evidence }));
   startup.hiring.roles.slice(0, 6).forEach((r, i) =>
     put({ id: `them:role:${i}`, side: "them", label: "Open role", value: r.title, origin: r.url ?? startup.hiring.jobs_url ?? ycPage, url: r.url ?? startup.hiring.jobs_url ?? ycPage }),
+  );
+  // Facts from a profile the user pasted (browser only): labelled as such, never as public record.
+  pasted.forEach((p, i) =>
+    put({ id: `them:paste:${i}`, side: "them", label: `From the profile you pasted (${p.label.toLowerCase()})`, value: p.value, origin: `your paste, line ${p.line}`, evidence: p.text }),
   );
   return book;
 }

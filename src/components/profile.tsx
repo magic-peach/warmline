@@ -6,7 +6,8 @@ import { createDraft, rankedFor } from "@/lib/drafts";
 import { db } from "@/lib/db";
 import { findFounder, useFacts, useProfile, useStartups } from "@/lib/data";
 import { SIGNAL_LABELS, type Signal, WEIGHTS } from "@/lib/match/score";
-import type { EmailStep, Founder, Startup } from "@/lib/types";
+import type { EmailStep, Founder } from "@/lib/types";
+import { BriefCard, PasteCard } from "./brief-card";
 import { Button, ButtonLink, Chip, Empty, EmailStatusChip, PageHead, Provenance, Skeleton, SourceLink, emailHelp, fmtDate, initials } from "./ui";
 
 const STEP_LABEL: Record<EmailStep["step"], string> = {
@@ -61,45 +62,6 @@ export function EmailAudit({ founder }: { founder: Founder }) {
         </ol>
       ) : null}
       {e.checked_at ? <p className="mt-3 text-xs text-ink-3">Checked {fmtDate(e.checked_at)}</p> : null}
-    </section>
-  );
-}
-
-function ResearchCard({ s, f }: { s: Startup; f: Founder }) {
-  const notes: { text: string; url: string; when?: string }[] = [];
-  notes.push({ text: s.one_liner, url: s.sources[0]?.url ?? f.source_url, when: s.sources[0]?.retrieved_at });
-  if (s.batch) notes.push({ text: `Y Combinator ${s.batch}${s.founded_year ? `, founded ${s.founded_year}` : ""}${s.team_size ? `, team of ${s.team_size}` : ""}`, url: f.source_url, when: f.retrieved_at });
-  if (s.hiring.roles.length)
-    notes.push({
-      text: `Hiring: ${s.hiring.roles.slice(0, 3).map((r) => r.title).join("; ")}${s.hiring.roles.length > 3 ? ` and ${s.hiring.roles.length - 3} more` : ""}`,
-      url: s.hiring.jobs_url ?? s.hiring.careers_url ?? f.source_url,
-      when: s.hiring.checked_at,
-    });
-  else notes.push({ text: `No open engineering role found when checked`, url: s.hiring.careers_url ?? s.website ?? f.source_url, when: s.hiring.checked_at });
-  for (const t of s.tech_hints.slice(0, 3)) notes.push({ text: `Uses ${t.value}${t.evidence ? `: “${t.evidence}”` : ""}`, url: t.source_url });
-  for (const e of f.education) notes.push({ text: `${f.name.split(" ")[0]} studied at ${e.value}`, url: e.source_url });
-  for (const c of f.companies) notes.push({ text: `${f.name.split(" ")[0]} worked at ${c.value}`, url: c.source_url });
-
-  return (
-    <section aria-labelledby="research-h" className="rounded-lg border border-rule bg-sheet p-5">
-      <h2 id="research-h" className="mb-3 text-base font-semibold">
-        Research notes
-      </h2>
-      <ol className="space-y-2.5">
-        {notes.map((n, i) => (
-          <li key={i} className="grid grid-cols-[1.5rem_1fr] text-sm leading-relaxed">
-            <span className="text-ink-3 tabular-nums">{i + 1}</span>
-            <span>
-              {n.text}{" "}
-              <span className="text-xs text-ink-3">
-                [<SourceLink url={n.url} />
-                {n.when ? `, ${fmtDate(n.when)}` : ""}]
-              </span>
-            </span>
-          </li>
-        ))}
-      </ol>
-      <p className="mt-4 text-xs text-ink-3">Every line links to the public page it was read from. Nothing here is inferred.</p>
     </section>
   );
 }
@@ -244,7 +206,8 @@ export function FounderProfile() {
           </section>
         </div>
         <div className="space-y-6">
-          <ResearchCard s={s} f={f} />
+          <BriefCard s={s} f={f} />
+          <PasteCard f={f} />
           <EmailAudit founder={f} />
         </div>
       </div>

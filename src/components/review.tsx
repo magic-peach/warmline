@@ -25,6 +25,7 @@ export function Review() {
   const facts = useFacts();
   const profile = useProfile();
   const drafts = useLiveQuery(() => db.drafts.orderBy("updatedAt").reverse().toArray(), [], undefined);
+  const pasted = useLiveQuery(() => db.pasted.toArray(), [], []);
   const outreach = useLiveQuery(() => db.outreach.toArray(), [], undefined);
   const params = useSearchParams();
   const router = useRouter();
@@ -36,12 +37,12 @@ export function Review() {
       .map((d) => {
         const hit = findFounder(data, d.founderId);
         if (!hit) return null;
-        const book = buildFactBook(profile, facts, hit.founder, hit.startup);
+        const book = buildFactBook(profile, facts, hit.founder, hit.startup, pasted?.find((p) => p.founderId === d.founderId)?.items);
         const check = checkDraft(d.sentences, book, { founderName: hit.founder.name, startupName: hit.startup.name, userName: profile.name });
         return { draft: d, ...hit, book, check };
       })
       .filter((x): x is NonNullable<typeof x> => Boolean(x));
-  }, [data, drafts, facts, profile]);
+  }, [data, drafts, facts, profile, pasted]);
 
   const current = items?.find((i) => i.draft.id === selectedId) ?? items?.[0] ?? null;
   const go = useCallback((id: string) => router.replace(`/review?f=${encodeURIComponent(id)}`, { scroll: false }), [router]);

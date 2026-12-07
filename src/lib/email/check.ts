@@ -75,7 +75,7 @@ export function claimTokens(text: string): string[] {
 }
 
 const SENTENCE_STARTERS = new Set(
-  ("i i'm i've i'd i'll we we're your you you're my our the this that these those would could can may might do does did are is was were " +
+  ("i i'm i've i'd i'll we we're your you you're my our the this that these those they they're their its it's he she his her would could can may might do does did are is was were " +
     "as like since while thanks thank hi hello hey dear most one it it's if when what how why after before happy glad congrats congratulations " +
     "following just also having being given recently lately currently any quick last hope looking mid there here so but and or " +
     "both because though although either neither each every all some many much more great good really very not no yes please let " +
