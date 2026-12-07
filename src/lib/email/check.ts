@@ -27,9 +27,9 @@ const ALWAYS_OK = new Set(
 );
 
 const FIRST_PERSON_CLAIM =
-  /\b(I|I've|I have|I'm|I am)\s+(?:also\s+|recently\s+|just\s+)?(built|build|building|worked|working|interned|studied|study|studying|led|shipped|won|published|created|founded|graduated|contributed|wrote|maintain|maintained|ran|run|developed|designed|deployed|scaled)\b/i;
+  /\b(I|I've|I have|I'm|I am)\s+(?:also\s+|recently\s+|just\s+)?(built|build|building|worked|working|interned|studied|study|studying|led|shipped|won|published|created|founded|graduated|contributed|wrote|maintain|maintained|ran|run|developed|designed|deployed|scaled)\b(?!['’]t)/i;
 const THEM_CLAIM =
-  /\b(you|your team|you've|you're)\s+(?:just\s+|recently\s+)?(raised|grew|launched|built|are hiring|hired|scaled|shipped|announced|won|closed)\b/i;
+  /\b(you|your team|you've|you're)\s+(?:just\s+|recently\s+)?(raised|grew|launched|built|are hiring|hired|scaled|shipped|announced|won|closed)\b(?!['’]t)/i;
 
 export type SentenceCheck = {
   index: number;

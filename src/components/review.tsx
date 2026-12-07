@@ -12,6 +12,9 @@ import { type FactBook, buildFactBook } from "@/lib/email/factbook";
 import type { Draft, Founder, Outreach, Profile, Startup, Tone, UserFact } from "@/lib/types";
 import { CoachPanel } from "./coach-panel";
 import { DeliverabilityPanel } from "./deliverability-panel";
+import { ReplyPanel } from "./reply-panel";
+import { useNow } from "@/lib/clock";
+import { makePlan, nextDue, nextSendTime, sendWindow } from "@/lib/plan";
 import { Button, ButtonLink, Chip, Empty, EmailStatusChip, PageHead, Skeleton, SourceLink } from "./ui";
 
 const DAY = 86_400_000;
@@ -162,6 +165,8 @@ function Letter(props: { draft: Draft; founder: Founder; startup: Startup; book:
 
   const save = (patch: Partial<Draft>) => db.drafts.put({ ...draft, ...patch, approved: patch.approved ?? false, updatedAt: Date.now() });
   const bySentence = new Map(check.sentences.map((s) => [s.index, s]));
+  const now = useNow();
+  const win = useMemo(() => sendWindow(startup), [startup]);
   const names = useMemo(() => [founder.name, startup.name, profile.name].filter(Boolean), [founder.name, startup.name, profile.name]);
 
   const send = useCallback(async () => {
@@ -188,14 +193,17 @@ function Letter(props: { draft: Draft; founder: Founder; startup: Startup; book:
     setSent({ ...body, at });
     setSendState({ status: "idle" });
     const cur = (await db.outreach.get(founder.id)) ?? { id: founder.id, founderId: founder.id, startupId: startup.id, stage: "drafted", events: [], notes: "", followUpDue: null };
+    // The follow-up plan starts at the first send; later test sends keep it.
+    const plan = cur.plan ?? makePlan(draft.followUps, at, sendWindow(startup));
     await db.outreach.put({
       ...cur,
+      plan,
       stage: cur.stage === "drafted" ? "sent" : cur.stage,
       events: [...cur.events, { at, stage: "sent", note: `Test send to ${body.deliveredTo} via ${body.transport}` }],
-      followUpDue: at + 4 * DAY,
+      followUpDue: nextDue(plan) ?? at + 4 * DAY,
       lastSend: { at, deliveredTo: body.deliveredTo, transport: body.transport, previewUrl: body.previewUrl, messageId: body.messageId },
     });
-  }, [draft, founder, startup.id, profile]);
+  }, [draft, founder, startup, profile]);
 
   useEffect(() => {
     const onKey = (e: KeyboardEvent) => {
@@ -419,6 +427,11 @@ function Letter(props: { draft: Draft; founder: Founder; startup: Startup; book:
           <p className="max-w-xs text-right text-xs text-ink-3" aria-live="polite">
             {sendState.status === "error" ? <span className="text-flag">{sendState.error}</span> : blocked ? "Fix the marked sentences to enable sending." : `Goes to ${profile.email || "your address"}, never to ${founder.name.split(" ")[0]}.`}
           </p>
+          {now ? (
+            <p className="max-w-xs text-right text-xs text-ink-3" title={win.why}>
+              Best time for the real send: {win.label}. Next: {new Date(nextSendTime(win, now)).toLocaleString("en-IN", { weekday: "short", day: "numeric", month: "short", hour: "2-digit", minute: "2-digit", timeZone: win.timezone })}.
+            </p>
+          ) : null}
         </div>
       </div>
 
@@ -450,14 +463,20 @@ function Letter(props: { draft: Draft; founder: Founder; startup: Startup; book:
           Follow-ups, if there's no reply
         </h2>
         <div className="grid gap-3 md:grid-cols-2">
-          {draft.followUps.map((f) => (
+          {draft.followUps.map((f, i) => (
             <div key={f.day} className="rounded-lg border border-rule bg-sheet p-4">
-              <p className="text-xs text-ink-3">Day {f.day}</p>
+              <p className="text-xs text-ink-3">
+                Day {f.day}
+                {outreach?.plan?.steps[i] ? `, due ${new Date(outreach.plan.steps[i].due).toLocaleString("en-IN", { weekday: "short", day: "numeric", month: "short", hour: "2-digit", minute: "2-digit", timeZone: outreach.plan.timezone })}` : ", planned from the first send"}
+                {outreach?.plan?.stoppedAt ? ` (stopped: ${outreach.plan.stopReason})` : ""}
+              </p>
               <p className="mt-1 font-serif text-[0.95rem] leading-relaxed text-ink">{f.body}</p>
             </div>
           ))}
         </div>
       </section>
+
+      <ReplyPanel founder={founder} startup={startup} book={book} userName={profile.name} outreach={outreach} />
     </article>
   );
 }

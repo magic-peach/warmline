@@ -3,6 +3,7 @@ import { useLiveQuery } from "dexie-react-hooks";
 import Link from "next/link";
 import { useMemo, useState } from "react";
 import { useNow } from "@/lib/clock";
+import { nextDue, stopPlan, toIcs } from "@/lib/plan";
 import { db } from "@/lib/db";
 import { findFounder, useStartups } from "@/lib/data";
 import type { Outreach, Stage } from "@/lib/types";
@@ -42,7 +43,27 @@ async function moveTo(o: Outreach, stage: Stage) {
   const at = Date.now();
   // Waiting on a reply after a send: remind in 4 days, then 5 more after the first nudge.
   const followUpDue = stage === "sent" ? at + 4 * DAY : stage === "replied" || stage === "call" || stage === "interviewing" || stage === "closed" ? null : o.followUpDue;
-  await db.outreach.put({ ...o, stage, followUpDue, events: [...o.events, { at, stage }] });
+  const done = stage === "replied" || stage === "call" || stage === "interviewing" || stage === "closed";
+  const plan = done ? stopPlan(o.plan, `moved to ${label(stage)}`, at) : o.plan;
+  await db.outreach.put({ ...o, stage, plan, followUpDue: done ? null : (nextDue(plan) ?? followUpDue), events: [...o.events, { at, stage }] });
+}
+
+/** Reminders for planned follow-ups that aren't done or stopped. */
+function exportIcs(rows: Row[], only?: string) {
+  const events = rows
+    .filter((r) => r.plan && !r.plan.stoppedAt && (!only || r.id === only))
+    .flatMap((r) =>
+      r.plan!.steps
+        .filter((s) => !s.done)
+        .map((s) => ({ uid: `${r.id}-day${s.day}`, at: s.due, title: `Follow up with ${r.name}, ${r.startup} (day ${s.day})`, body: `Send window: ${r.plan!.window}.\n\nDraft:\n${s.body}\n\nWarmline doesn't send this; you do.` })),
+    );
+  download(`warmline-follow-ups${only ? `-${only}` : ""}.ics`, toIcs(events, Date.now()), "text/calendar");
+}
+
+async function markStep(r: Outreach, day: number) {
+  if (!r.plan) return;
+  const plan = { ...r.plan, steps: r.plan.steps.map((s) => (s.day === day ? { ...s, done: !s.done } : s)) };
+  await db.outreach.put({ ...r, plan, followUpDue: nextDue(plan) });
 }
 
 export function Tracker() {
@@ -106,6 +127,9 @@ export function Tracker() {
             </Button>
             <Button variant="quiet" onClick={() => download(`warmline-outreach-${new Date().toISOString().slice(0, 10)}.json`, JSON.stringify(rows, null, 2), "application/json")}>
               Export JSON
+            </Button>
+            <Button variant="quiet" onClick={() => exportIcs(rows)} title="Calendar reminders for every planned follow-up that's still open. Nothing is sent automatically.">
+              Reminders (.ics)
             </Button>
           </>
         }
@@ -191,6 +215,23 @@ export function Tracker() {
                   <td className="px-4 py-2.5 text-ink-2">{fmtDate(r.events.at(-1)?.at)}</td>
                   <td className="px-4 py-2.5">
                     <Notes r={r} />
+          {r.plan && !r.plan.stoppedAt ? (
+            <ul className="space-y-1 text-xs">
+              {r.plan.steps.map((s) => (
+                <li key={s.day} className="flex items-center gap-2">
+                  <label className="flex items-center gap-1">
+                    <input type="checkbox" checked={s.done} onChange={() => markStep(r, s.day)} />
+                    Day {s.day}, {fmtDate(s.due)}
+                  </label>
+                </li>
+              ))}
+              <li>
+                <button type="button" className="underline" onClick={() => exportIcs([r], r.id)}>
+                  Add to calendar (.ics)
+                </button>
+              </li>
+            </ul>
+          ) : null}
                   </td>
                 </tr>
               ))}
@@ -238,6 +279,11 @@ function Card({ r, now }: { r: Row; now: number }) {
       </Link>
       <p className="text-xs text-ink-3">{r.startup}</p>
       {r.followUpDue ? <p className={`mt-1.5 text-xs ${late ? "font-medium text-accent" : "text-ink-2"}`}>{late ? "Follow-up overdue since" : "Follow up"} {fmtDate(r.followUpDue)}</p> : null}
+      {r.plan ? (
+        <p className="mt-1 text-xs text-ink-3">
+          {r.plan.stoppedAt ? `Follow-ups stopped: ${r.plan.stopReason}` : `Follow-ups: ${r.plan.steps.map((s) => `day ${s.day}${s.done ? " ✓" : ""}`).join(", ")}`}
+        </p>
+      ) : null}
       {r.notes ? <p className="mt-1.5 line-clamp-2 text-xs text-ink-2">{r.notes}</p> : null}
       <div className="mt-2 flex items-center gap-2">
         <StageSelect r={r} />
@@ -248,6 +294,23 @@ function Card({ r, now }: { r: Row; now: number }) {
       {open ? (
         <div className="mt-2 space-y-2">
           <Notes r={r} />
+          {r.plan && !r.plan.stoppedAt ? (
+            <ul className="space-y-1 text-xs">
+              {r.plan.steps.map((s) => (
+                <li key={s.day} className="flex items-center gap-2">
+                  <label className="flex items-center gap-1">
+                    <input type="checkbox" checked={s.done} onChange={() => markStep(r, s.day)} />
+                    Day {s.day}, {fmtDate(s.due)}
+                  </label>
+                </li>
+              ))}
+              <li>
+                <button type="button" className="underline" onClick={() => exportIcs([r], r.id)}>
+                  Add to calendar (.ics)
+                </button>
+              </li>
+            </ul>
+          ) : null}
           <ol className="space-y-0.5 text-xs text-ink-3">
             {r.events.map((e, i) => (
               <li key={i}>
