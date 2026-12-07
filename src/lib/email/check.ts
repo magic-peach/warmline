@@ -129,7 +129,21 @@ export function checkSentence(s: DraftSentence, index: number, book: FactBook, n
   if (THEM_CLAIM.test(s.text) && !support.some((f) => f.side === "them"))
     problems.push("says something about them without citing a public fact");
 
+  // "I built X for you": only allowed when the user ticked "I built this" and added a link,
+  // which puts a you:built:* fact in the book. Citing a CV project isn't enough.
+  if (builtForThem(s.text, names) && !support.some((f) => f.id.startsWith("you:built:")))
+    problems.push("says you built something for them; tick 'I built this' and add a link first");
+
   return { index, ok: problems.length === 0, unsupported, problems, autoCited };
+}
+
+const BUILD_VERB = /\b(built|build|made|created|prototyped|put together|hacked together|shipped|wrote|coded|mocked up)\b/i;
+export function builtForThem(text: string, names: string[]): boolean {
+  if (!BUILD_VERB.test(text)) return false;
+  const after = text.slice(text.search(BUILD_VERB));
+  const them = names.map((n) => n.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")).join("|");
+  const re = new RegExp(`\\b(for (you|your)|of your|around your|against your|on top of|using your|with your|to your${them ? `|for (${them})|(${them})['’]s` : ""})\\b`, "i");
+  return re.test(after);
 }
 
 export function wordCount(text: string): number {

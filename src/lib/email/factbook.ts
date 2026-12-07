@@ -2,7 +2,7 @@
 // record. Every sentence of a draft cites ids from this book; the checker uses it to
 // decide what is supported.
 import { originLabel } from "../types";
-import type { Founder, PastedItem, Profile, Startup, UserFact } from "../types";
+import type { BuiltIdea, Founder, PastedItem, Profile, Startup, UserFact } from "../types";
 
 export type BookFact = {
   id: string;
@@ -17,7 +17,8 @@ export type BookFact = {
 
 export type FactBook = Map<string, BookFact>;
 
-export function buildFactBook(profile: Profile, facts: UserFact[], founder: Founder, startup: Startup, pasted: PastedItem[] = []): FactBook {
+export function buildFactBook(profile: Profile, facts: UserFact[], founder: Founder, startup: Startup, extra: { pasted?: PastedItem[]; built?: BuiltIdea[] } = {}): FactBook {
+  const pasted = extra.pasted ?? [];
   const book: FactBook = new Map();
   const put = (f: BookFact) => book.set(f.id, f);
   const ycPage = founder.source_url;
@@ -57,6 +58,9 @@ export function buildFactBook(profile: Profile, facts: UserFact[], founder: Foun
   pasted.forEach((p, i) =>
     put({ id: `them:paste:${i}`, side: "them", label: `From the profile you pasted (${p.label.toLowerCase()})`, value: p.value, origin: `your paste, line ${p.line}`, evidence: p.text }),
   );
+  // Things the user ticked "I built this" for, with a link: the only way an email may say so.
+  for (const b of (extra.built ?? []).filter((x) => x.startupId === startup.id && x.link))
+    put({ id: `you:built:${b.id}`, side: "you", label: "You built this for them", value: `${b.title} (${b.link})`, origin: "you ticked 'I built this'", url: b.link });
   return book;
 }
 

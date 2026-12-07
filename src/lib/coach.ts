@@ -45,6 +45,13 @@ export function coachTips(item: Ranked, facts: UserFact[], book: FactBook, draft
     }
   }
 
+  // 0. Something the user built for them (ticked, with a link): the strongest tip there is.
+  for (const b of [...book.values()].filter((f) => f.id.startsWith("you:built:"))) {
+    const link = b.url ?? "";
+    const hook = b.value.replace(/\s*\(https?:\/\/[^)]+\)$/, "");
+    add(`built-${b.id}`, "Show what you built for them", "You marked it built and added a link; this is the most concrete thing you can send.", b, book.get("them:oneliner"), `${hook}; here it is: ${link}`);
+  }
+
   // 1b. A school or company found in a profile the user pasted.
   for (const pf of themFacts(book, "them:paste:")) {
     const kind = /school/.test(pf.label) ? "education" : /company/.test(pf.label) ? "company" : null;

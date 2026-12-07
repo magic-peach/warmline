@@ -8,6 +8,7 @@ import { findFounder, useFacts, useProfile, useStartups } from "@/lib/data";
 import { SIGNAL_LABELS, type Signal, WEIGHTS } from "@/lib/match/score";
 import { type EmailStep, type Founder, originLabel } from "@/lib/types";
 import { BriefCard, PasteCard } from "./brief-card";
+import { IdeasCard } from "./ideas-card";
 import { Button, ButtonLink, Chip, Empty, EmailStatusChip, PageHead, Provenance, Skeleton, SourceLink, emailHelp, fmtDate, initials } from "./ui";
 
 const STEP_LABEL: Record<EmailStep["step"], string> = {
@@ -204,6 +205,7 @@ export function FounderProfile() {
               </p>
             ) : null}
           </section>
+          {facts ? <IdeasCard s={s} facts={facts} /> : null}
         </div>
         <div className="space-y-6">
           <BriefCard s={s} f={f} />
