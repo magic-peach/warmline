@@ -177,7 +177,7 @@ There is no code path that takes a recipient from the request. Unit tests cover 
 
 **Quality.**
 
-- 72 unit tests: scoring, extraction, the truthfulness checker in both directions, every template draft for every founder, the send guard, email patterns, the coach, briefs, paste and LinkedIn parsing, intros, deliverability and DNS verdicts, hiring merges, reply tags and the planner.
+- 73 unit tests: scoring, extraction, the truthfulness checker in both directions, every template draft for every founder, the send guard, email patterns, the coach, briefs, paste and LinkedIn parsing, intros, deliverability and DNS verdicts, hiring merges, reply tags and the planner.
 - Two Playwright tests: the full demo flow (a made-up claim is blocked), and the founder tools (paste, coach tip applied, a "built for you" claim blocked, a test send, a reply logged and the follow-ups stopped).
 - CI on GitHub Actions with a Mailpit service.
 - Keyboard shortcuts (⌘K, J/K/E/A/S), visible focus, reduced-motion support, and light and dark themes.

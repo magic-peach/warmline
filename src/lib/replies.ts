@@ -16,7 +16,8 @@ const RULES: Record<ReplyIntent, RegExp[]> = {
   no: [/not interested/, /not (a|the right) fit/, /please (remove|don'?t (contact|email))/, /unsubscribe/, /no thanks?\b/, /we('ll| will) pass/, /stop (emailing|contacting)/],
   not_now: [/not hiring (right now|at the moment|currently)/, /no (open(ings)?|roles?|positions?) (right now|at the moment|currently)/, /(don'?t|do not) have (any )?(open(ings)?|roles?|positions?)/, /hiring (is )?(frozen|paused|on hold)/, /keep (you|your (resume|cv|profile)) (in mind|on file)/, /not at the moment/],
   later: [/(next|in a few|in a couple of|in two|in 2|in three|in 3) (week|month)s?/, /circle back/, /(reach|check) (out|back|in) (again )?(after|later|in|next)/, /after (the|our) (launch|fundraise|raise|release|holidays|quarter)/, /(swamped|slammed|busy) (right now|this week|at the moment)/, /early next year|in (january|february|march|the new year)/],
-  referral: [/(cc'?ing|cc'?d|looping in|loop in|copying)\b/, /(reach out|talk|speak|write) to\s+[A-Z]/, /best person/, /introduce you/, /(he|she|they)'?(ll| will) (be able to )?help/, /handles? (hiring|recruiting)/],
+  // Only the "talk to <Name>" rule is case-sensitive: the capital is what marks a name.
+  referral: [/(cc'?ing|cc'?d|looping in|loop in|copying)\b/i, /(reach out|talk|speak|write) to\s+[A-Z]/, /best person/i, /introduce you/i, /(he|she|they)'?(ll| will) (be able to )?help/i, /handles? (hiring|recruiting)/i],
   interested: [/(happy|glad|keen|would love) to (chat|talk|connect|speak|hop on)/, /let'?s (chat|talk|connect|set up|find a time|do)/, /sounds (good|great|interesting)/, /(send|share) (me )?(your|over your) (resume|cv|portfolio|github)/, /(free|available) (on|this|next|tomorrow)/, /calendly|cal\.com|book a (time|slot)/, /(when|what time) (are you|works)/, /interested in (chatting|talking|your)/],
 };
 // When several intents match, the more decisive one wins.
@@ -28,7 +29,7 @@ export function classifyWithRules(text: string): Classification {
   const hits = new Map<ReplyIntent, string[]>();
   for (const intent of PRIORITY)
     for (const re of RULES[intent]) {
-      const m = text.match(new RegExp(re.source, intent === "referral" ? "" : "i"));
+      const m = text.match(intent === "referral" ? re : new RegExp(re.source, "i"));
       if (m) hits.set(intent, [...(hits.get(intent) ?? []), m[0]]);
     }
   // "Not hiring right now, but happy to chat": a concrete yes to talking beats a soft no.

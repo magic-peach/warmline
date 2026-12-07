@@ -21,6 +21,10 @@ describe("reply classifier", () => {
     expect(c.intent).toBe(intent);
     expect(c.why.length).toBeGreaterThan(0);
   });
+  it("matches referral phrases in any case, but names only when capitalised", () => {
+    expect(classifyWithRules("Looping in Priya, who handles hiring.").why).toEqual(["Looping in", "handles hiring"]);
+    expect(classifyWithRules("You should talk to our team about it.").intent).not.toBe("referral");
+  });
   it("updates the tracker: closes on no / not now, schedules a check-back for later", () => {
     const now = Date.parse("2026-12-07T00:00:00Z");
     expect(nextStep(classifyWithRules("No thanks."), "No thanks.", now)).toMatchObject({ stage: "closed", followUpDue: null });

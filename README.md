@@ -151,7 +151,7 @@ echo "MAILPIT_SMTP=127.0.0.1:1025" >> .env.local
 **Checks:**
 
 ```sh
-npm test               # 72 unit tests
+npm test               # 73 unit tests
 npm run e2e            # Playwright: the demo flow, and the founder tools + reply flow
 npm run typecheck && npm run lint
 ```
