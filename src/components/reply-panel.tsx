@@ -48,7 +48,7 @@ export function ReplyPanel({ founder, startup, book, userName, outreach }: { fou
       ) : null}
       <label className="mt-3 block">
         <span className="sr-only">Their reply</span>
-        <textarea value={text} onChange={(e) => (setText(e.target.value), setResult(null))} rows={3} placeholder={`Paste ${first}'s reply`} className="w-full rounded border border-rule bg-paper p-2 text-sm" />
+        <textarea name="reply" autoComplete="off" value={text} onChange={(e) => (setText(e.target.value), setResult(null))} rows={3} placeholder={`Paste ${first}'s reply…`} className="w-full rounded border border-rule bg-paper p-2 text-sm" />
       </label>
       <button
         type="button"

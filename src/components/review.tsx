@@ -340,7 +340,7 @@ function DraftLetter() {
             id="subject"
             value={draft.subject}
             onChange={(e) => save({ subject: e.target.value })}
-            className="min-w-0 flex-1 border-b border-rule bg-transparent py-1 font-serif text-lg text-ink outline-none focus:border-ink-3"
+            className="min-w-0 flex-1 border-b border-rule bg-transparent py-1 font-serif text-lg text-ink outline-none focus-visible:border-ink focus-visible:border-b-2"
           />
         </div>
         <div className="mt-2 flex flex-wrap gap-1.5 font-sans">

@@ -72,7 +72,7 @@ export function CommandPalette() {
           }}
           placeholder="Go to…"
           aria-label="Search commands"
-          className="w-full border-b border-rule bg-transparent px-4 py-3 text-base text-ink outline-none placeholder:text-ink-3"
+          className="w-full border-b border-rule bg-transparent px-4 py-3 text-base text-ink outline-none placeholder:text-ink-3 focus-visible:border-ink-3 focus-visible:bg-sheet-2"
         />
         <ul role="listbox" className="max-h-72 overflow-auto py-1">
           {shown.map((c, i) => (

@@ -147,7 +147,7 @@ export function PasteCard({ f }: { f: Founder }) {
           </label>
           <label className="block">
             <span className="sr-only">Pasted profile text</span>
-            <textarea value={text} onChange={(e) => setText(e.target.value)} rows={5} placeholder="Paste their About, Experience and Education here" className="w-full rounded border border-rule bg-paper p-2 text-sm" />
+            <textarea name="pasted-profile" autoComplete="off" value={text} onChange={(e) => setText(e.target.value)} rows={5} placeholder="Paste their About, Experience and Education here…" className="w-full rounded border border-rule bg-paper p-2 text-sm" />
           </label>
           {text ? (
             <p className="text-xs text-ink-2">

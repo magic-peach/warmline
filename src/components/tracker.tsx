@@ -262,7 +262,7 @@ function Notes({ r }: { r: Outreach }) {
       value={v}
       onChange={(e) => setV(e.target.value)}
       onBlur={() => v !== r.notes && db.outreach.put({ ...r, notes: v })}
-      placeholder="Add a note"
+      placeholder="Add a note…"
       className="w-full min-w-40 rounded border border-transparent bg-transparent px-1.5 py-1 hover:border-rule focus:border-rule"
     />
   );
@@ -272,7 +272,7 @@ function Card({ r, now }: { r: Row; now: number }) {
   const [open, setOpen] = useState(false);
   const late = isOverdue(r, now);
   return (
-    <li draggable onDragStart={(e) => e.dataTransfer.setData("text/plain", r.id)} className={`rounded-md border bg-sheet p-3 text-sm shadow-sm ${late ? "border-accent" : "border-rule"}`}>
+    <li draggable onDragStart={(e) => e.dataTransfer.setData("text/plain", r.id)} className={`rounded-md border bg-sheet p-3 text-sm ${late ? "border-warn" : "border-rule"}`}>
       <Link href={`/compose?f=${encodeURIComponent(r.founderId)}`} className="font-medium text-ink hover:underline">
         {r.name}
       </Link>

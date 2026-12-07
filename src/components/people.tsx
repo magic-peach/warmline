@@ -170,9 +170,10 @@ export function People() {
         Founders of {data!.counts.startups} early-stage Indian startups, ranked for you. Each match shows the thread between a fact on your side and a public fact on theirs.
       </PageHead>
 
-      <div className="mb-4 flex flex-wrap items-center gap-2" role="group" aria-label="Filters">
-        <label className="sr-only" htmlFor="people-q">Search</label>
-        <input id="people-q" name="q" type="search" autoComplete="off" spellCheck={false} defaultValue={q} onChange={(e) => filters.set("q", e.target.value)} placeholder="Search names, startups, cities…" className="w-full rounded-xl border border-rule bg-sheet px-3 py-1.5 text-sm placeholder:text-ink-3 sm:w-60" />
+      <label className="sr-only" htmlFor="people-q">Search</label>
+      <input id="people-q" name="q" type="search" autoComplete="off" spellCheck={false} defaultValue={q} onChange={(e) => filters.set("q", e.target.value)} placeholder="Search names, startups, cities…" className="mb-2 w-full rounded-lg border border-rule bg-sheet px-3 py-1.5 text-sm placeholder:text-ink-3 sm:w-72" />
+      {/* One scrolling row on phones, wrapped on wider screens. */}
+      <div className="-mx-5 mb-4 flex items-center gap-2 overflow-x-auto overscroll-x-contain px-5 pb-1 sm:mx-0 sm:flex-wrap sm:overflow-visible sm:px-0 [&>*]:shrink-0" role="group" aria-label="Filters">
         <label className="sr-only" htmlFor="f-sector">Sector</label>
         <select id="f-sector" value={filters.get("sector")} onChange={(e) => filters.set("sector", e.target.value)} className={select}>
           <option value="">Any sector</option>

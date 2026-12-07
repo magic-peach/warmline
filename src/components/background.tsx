@@ -314,7 +314,7 @@ function AddFact() {
       <label className="sr-only" htmlFor="fact-value">
         Value
       </label>
-      <input id="fact-value" value={value} onChange={(e) => setValue(e.target.value)} placeholder="e.g. IIT Madras, Razorpay, Rust" className="min-w-0 flex-1 rounded-md border border-rule bg-sheet px-3 py-2 text-sm placeholder:text-ink-3" />
+      <input id="fact-value" name="fact" autoComplete="off" value={value} onChange={(e) => setValue(e.target.value)} placeholder="e.g. IIT Madras, Razorpay, Rust…" className="min-w-0 flex-1 rounded-md border border-rule bg-sheet px-3 py-2 text-sm placeholder:text-ink-3" />
       <Button type="submit">Add fact</Button>
     </form>
   );
@@ -335,20 +335,20 @@ function ProfileForm({ initial }: { initial: Profile }) {
       <div className="grid gap-3 sm:grid-cols-2">
         <label className="block text-sm">
           <span className="mb-1 block text-ink-2">Your name</span>
-          <input className={field} value={profile.name} onChange={(e) => saveProfile({ name: e.target.value })} autoComplete="name" />
+          <input className={field} name="name" value={profile.name} onChange={(e) => saveProfile({ name: e.target.value })} autoComplete="name" />
         </label>
         <label className="block text-sm">
           <span className="mb-1 block text-ink-2">Your email (test sends go here)</span>
-          <input className={field} type="email" value={profile.email} onChange={(e) => saveProfile({ email: e.target.value })} autoComplete="email" placeholder="you@example.com" />
+          <input className={field} name="email" type="email" spellCheck={false} value={profile.email} onChange={(e) => saveProfile({ email: e.target.value })} autoComplete="email" placeholder="you@example.com…" />
         </label>
       </div>
       <label className="block text-sm">
         <span className="mb-1 block text-ink-2">One line about you</span>
-        <input className={field} value={profile.headline} onChange={(e) => saveProfile({ headline: e.target.value })} placeholder="Final-year CS student who likes backend systems" />
+        <input className={field} name="headline" autoComplete="off" value={profile.headline} onChange={(e) => saveProfile({ headline: e.target.value })} placeholder="Final-year CS student who likes backend systems…" />
       </label>
       <label className="block text-sm">
         <span className="mb-1 block text-ink-2">What you're looking for</span>
-        <input className={field} value={p.lookingFor} onChange={(e) => saveProfile({ preferences: { ...p, lookingFor: e.target.value } })} placeholder="A backend role at an early-stage startup" />
+        <input className={field} name="looking-for" autoComplete="off" value={p.lookingFor} onChange={(e) => saveProfile({ preferences: { ...p, lookingFor: e.target.value } })} placeholder="A backend role at an early-stage startup…" />
       </label>
       <fieldset>
         <legend className="mb-2 text-sm text-ink-2">Sectors you want</legend>

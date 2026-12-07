@@ -120,7 +120,7 @@ export function DataPage() {
           <h3 id="all-h" className="text-lg font-semibold">
             Every startup, with its sources
           </h3>
-          <input value={q} onChange={(e) => setQ(e.target.value)} aria-label="Filter startups" placeholder="Filter" className="rounded-md border border-rule bg-sheet px-3 py-1.5 text-sm" />
+          <input name="filter" type="search" autoComplete="off" spellCheck={false} value={q} onChange={(e) => setQ(e.target.value)} aria-label="Filter startups" placeholder="Filter by name, city or founder…" className="rounded-md border border-rule bg-sheet px-3 py-1.5 text-sm" />
         </div>
         <div className="overflow-x-auto rounded-lg border border-rule">
           <table className="w-full min-w-[48rem] bg-sheet text-sm">

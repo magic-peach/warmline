@@ -73,7 +73,7 @@ export function IdeasCard({ s, facts }: { s: Startup; facts: UserFact[] }) {
                 <div className="mt-2 flex flex-wrap items-center gap-2">
                   <label className="flex-1">
                     <span className="sr-only">Link to what you built</span>
-                    <input value={link} onChange={(e) => setLinks({ ...links, [i.id]: e.target.value })} placeholder="https://github.com/you/repo" className="w-full min-w-48 rounded border border-rule bg-paper px-2 py-1 text-sm" />
+                    <input name="built-link" type="url" inputMode="url" autoComplete="off" spellCheck={false} value={link} onChange={(e) => setLinks({ ...links, [i.id]: e.target.value })} placeholder="https://github.com/you/repo…" className="w-full min-w-48 rounded border border-rule bg-paper px-2 py-1 text-sm" />
                   </label>
                   <button
                     type="button"

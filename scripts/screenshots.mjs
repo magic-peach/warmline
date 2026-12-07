@@ -16,7 +16,7 @@ for (const theme of ["light", "dark"]) {
   await page.getByRole("button", { name: "IIT Delhi", exact: true }).click();
   await shot("1-background");
   await page.keyboard.press("Escape");
-  await page.goto(base + "/people");
+  await page.goto(base + "/matches");
   await page.getByText("semantic (MiniLM").waitFor({ timeout: 60_000 });
   const first = page.getByRole("list", { name: "Ranked founders" }).locator("> li").first();
   await first.locator(".cited").first().click();
@@ -24,8 +24,10 @@ for (const theme of ["light", "dark"]) {
   await page.keyboard.press("Escape");
   await page.getByRole("button", { name: "Draft the top 5" }).click();
   await page.waitForURL(/\/review/);
+  await page.getByRole("link", { name: "Open in Compose" }).click();
+  await page.waitForURL(/\/compose/);
   await page.getByRole("button", { name: "Send test to me" }).click();
-  await page.getByText("Test mode: delivered to").waitFor({ timeout: 30_000 });
+  await page.getByText("Test mode: delivered to").first().waitFor({ timeout: 30_000 });
   await page.waitForTimeout(600);
   await shot("3-review");
   // Pitch coach and deliverability, below the letter.
@@ -46,12 +48,18 @@ for (const theme of ["light", "dark"]) {
   await page.locator("#intros-h").scrollIntoViewIfNeeded();
   await page.evaluate(() => window.scrollBy(0, -80));
   await shot("8-founder-tools");
-  await page.goto(base + "/track");
+  await page.goto(base + "/outreach");
   await page.getByText("Follow-ups overdue").waitFor();
   await shot("5-track");
-  await page.goto(base + "/data");
+  await page.goto(base + "/tools");
+  await page.locator("#data-h").scrollIntoViewIfNeeded();
   await page.getByText("Email finder audit").waitFor();
   await shot("6-data");
+  // Phone-sized matches with the tab bar.
+  await page.setViewportSize({ width: 390, height: 844 });
+  await page.goto(base + "/matches");
+  await page.getByText("semantic (MiniLM").waitFor({ timeout: 60_000 });
+  await shot("10-mobile");
   await ctx.close();
 }
 await browser.close();

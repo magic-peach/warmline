@@ -80,7 +80,7 @@ export function IntrosCard(props: { s: Startup; f: Founder; startups: Startup[];
       <details className="mt-4 text-sm">
         <summary className="cursor-pointer text-ink-2">Your contacts ({contacts?.length ?? 0}), stored only in this browser</summary>
         <p className="mt-2 text-xs text-ink-3">Paste lines as “name, company, school”, or choose your LinkedIn Connections.csv. Only name, company, school and position are kept.</p>
-        <textarea value={text} onChange={(e) => setText(e.target.value)} rows={3} placeholder={"Priya Nair, Flipkart, IIT Bombay"} className="mt-2 w-full rounded border border-rule bg-paper p-2 text-sm" aria-label="Contacts to add" />
+        <textarea name="contacts" autoComplete="off" value={text} onChange={(e) => setText(e.target.value)} rows={3} placeholder="Priya Nair, Flipkart, IIT Bombay…" className="mt-2 w-full rounded border border-rule bg-paper p-2 text-sm" aria-label="Contacts to add" />
         <div className="mt-1 flex flex-wrap gap-3 text-xs">
           <button type="button" disabled={!text.trim()} className="underline disabled:opacity-40" onClick={() => addContacts(text, `pasted ${new Date().toLocaleDateString("en-IN")}`)}>
             Add

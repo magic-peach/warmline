@@ -52,6 +52,7 @@ Also see **The data and how it's checked** (selection rule, sources, the full em
 | ![Profile](docs/screenshots/4-profile-light.png) | ![Track](docs/screenshots/5-track-dark.png) |
 | ![Pitch coach and deliverability](docs/screenshots/7-coach-light.png) | ![Warm intros, brief and paste box](docs/screenshots/8-founder-tools-dark.png) |
 | ![A reply, classified, with an answer draft](docs/screenshots/9-reply-light.png) | ![Data](docs/screenshots/6-data-dark.png) |
+| ![Matches on a phone, with the tab bar](docs/screenshots/10-mobile-light.png) | ![Matches on a phone, dark](docs/screenshots/10-mobile-dark.png) |
 
 ## How it works
 
