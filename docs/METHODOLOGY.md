@@ -8,11 +8,11 @@ I started from the failure mode of cold email tools: they're good at volume and 
 
 That rule shaped the product:
 
-1. **Background.** The CV is read in the browser. Each extracted fact keeps the CV line it came from, so the user can check it, edit it or delete it before anything is written.
-2. **Find people.** Ranking is a sum of named parts (same college, same company, shared stack, sector, city, stage, hiring, technical founder, semantic similarity). Each part is visible on hover. Every "why relevant" reason links a fact of yours to a fact of theirs.
-3. **Profile.** A short brief whose every sentence cites numbered public sources, an audit of how the email address was found, warm-intro paths, and small "build something for them" project ideas.
-4. **Review and send.** The draft is shown as a letter. A checker marks any sentence whose specific claims aren't backed by a fact ("unsupported, edit or remove") and blocks the test send until it's fixed. A pitch coach suggests fact-backed improvements, and a deliverability check scores what spam filters react to. Sends go only to the user.
-5. **Track.** A manual board. Day-4 and day-9 follow-ups are planned in the founder's send window and stop when a reply is logged. Pasted replies are classified, and each comes with a next step and an answer draft.
+1. **Start (your background).** The CV is read in the browser. Each extracted fact keeps the CV line it came from, so the user can check it, edit it or delete it before anything is written.
+2. **Matches.** Ranking is a sum of named parts (same college, same company, shared stack, sector, city, stage, hiring, technical founder, semantic similarity). Each part is visible on hover. Every "why relevant" reason links a fact of yours to a fact of theirs.
+3. **Founder page.** A short brief whose every sentence cites numbered public sources, an audit of how the email address was found, warm-intro paths, and small "build something for them" project ideas.
+4. **Compose and the review queue.** The draft is shown as a letter. A checker marks any sentence whose specific claims aren't backed by a fact ("unsupported, edit or remove") and blocks the test send until it's fixed. A pitch coach suggests fact-backed improvements, and a deliverability check scores what spam filters react to. Sends go only to the user.
+5. **Outreach.** A manual board. Day-4 and day-9 follow-ups are planned in the founder's send window and stop when a reply is logged. Pasted replies are classified on the same screen, and each comes with a next step and an answer draft.
 
 I kept the scope to what a student would really use in a week of outreach: 5 to 20 thoughtful emails, not 500.
 

@@ -6,15 +6,17 @@ Cold emails to founders of early-stage Indian startups, built only from facts yo
 
 Add your CV. Warmline pulls out your schools, companies, skills and interests, each linked to the CV line it came from. It ranks founders of 106 early-stage Indian software startups by what you have in common, and drafts a short email for each. A checker marks any sentence that isn't backed by a fact, and test sends go only to you.
 
-![Review and send: the draft as a letter, checks, and the test-mode postmark](docs/screenshots/3-review-light.png)
+![Compose: the draft as a letter, its checks, and the test-mode postmark](docs/screenshots/3-review-light.png)
 
 ## Try the demo in two minutes
 
 1. Open the hosted site and choose **Use the demo profile** (a fictional final-year student). Click any fact, such as *IIT Delhi*, to see the CV line it came from. Add any email address for test sends, for example `you@example.com`.
-2. **Find people.** Founders are ranked for you. Click a reason ("You and Siddarth both studied at IIT Delhi") to see both sources, and hover the score for its breakdown. Click *Not interested* on one startup and watch similar ones move down.
-3. **Draft the top 5**, then review them one by one (<kbd>J</kbd>/<kbd>K</kbd>). Click a sentence to see the facts behind it. Edit one to add something untrue, such as "I won ICPC in 2024": it's marked *Unsupported* and sending is blocked.
+2. **Matches.** Founders are ranked for you. Each match draws a thread from your fact to theirs; click a reason ("You and Siddarth both studied at IIT Delhi") to see both sources, and hover or focus the score for its breakdown. Filter by sector, stage, city, hiring, YC or not, and email status, and switch between list and gallery. Click *Hide* on one startup and watch similar ones move down.
+3. **Draft the top 5**, then go through them in the **Review queue** (<kbd>J</kbd>/<kbd>K</kbd>), or open one in **Compose**. Click a sentence to see the facts behind it. Edit one to add something untrue, such as "I won ICPC in 2024": it's marked *Unsupported* and sending is blocked.
 4. **Send test to me.** The message goes to a throwaway Ethereal inbox (there's a link to open it), never to the founder. The letter gets a postmark.
-5. **Track outreach.** The send is logged, with a follow-up due in 4 days. Export as CSV or JSON.
+5. **Outreach.** The send is logged, with a follow-up due in 4 days. Export as CSV or JSON.
+
+The app has one screen per job: Start, Matches, Compose, Review queue, Outreach and Tools, with founder pages under Matches. <kbd>⌘</kbd>&nbsp;<kbd>K</kbd> works on every screen. The design notes are in [`docs/DESIGN.md`](docs/DESIGN.md).
 
 Then try the newer tools (all in the demo):
 
@@ -48,10 +50,10 @@ Also see **The data and how it's checked** (selection rule, sources, the full em
 
 | | |
 |---|---|
-| ![Background](docs/screenshots/1-background-light.png) | ![People](docs/screenshots/2-people-dark.png) |
-| ![Profile](docs/screenshots/4-profile-light.png) | ![Track](docs/screenshots/5-track-dark.png) |
+| ![Start: your background](docs/screenshots/1-background-light.png) | ![Matches](docs/screenshots/2-people-dark.png) |
+| ![Founder page](docs/screenshots/4-profile-light.png) | ![Outreach](docs/screenshots/5-track-dark.png) |
 | ![Pitch coach and deliverability](docs/screenshots/7-coach-light.png) | ![Warm intros, brief and paste box](docs/screenshots/8-founder-tools-dark.png) |
-| ![A reply, classified, with an answer draft](docs/screenshots/9-reply-light.png) | ![Data](docs/screenshots/6-data-dark.png) |
+| ![A reply, classified, with an answer draft](docs/screenshots/9-reply-light.png) | ![Tools: data and sources](docs/screenshots/6-data-dark.png) |
 | ![Matches on a phone, with the tab bar](docs/screenshots/10-mobile-light.png) | ![Matches on a phone, dark](docs/screenshots/10-mobile-dark.png) |
 
 ## How it works
