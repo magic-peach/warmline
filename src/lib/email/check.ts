@@ -18,6 +18,11 @@ const ALWAYS_OK = new Set(
     "in", "on", "at", "for", "as", "like", "with", "after", "before", "when", "what", "how", "why",
     "sorry", "great", "good", "glad", "keen", "excited", "curious", "one", "two", "three", "15", "20",
     "minutes", "minute", "call", "chat", "coffee", "remote", "india", "engineering", "engineer",
+    // Generic role and startup vocabulary: capitalised in emails, but not claims about anyone.
+    "founder", "founders", "co-founder", "cofounder", "ceo", "cto", "team", "teams", "startup", "startups",
+    "intern", "internship", "role", "roles", "position", "product", "products", "backend", "frontend",
+    "full-stack", "software", "developer", "developers", "sde", "opportunity", "opportunities", "founding",
+    "hiring", "work", "building", "projects", "project", "love", "hope", "best,", "kind", "warm", "regards,",
   ].map((w) => w.toLowerCase()),
 );
 
@@ -48,19 +53,35 @@ export type DraftCheck = {
 
 /** Tokens that make a specific claim: capitalised words (not sentence-initial), acronyms, numbers. */
 export function claimTokens(text: string): string[] {
-  const words = text.match(/[A-Za-z0-9][A-Za-z0-9.+#'’&-]*/g) ?? [];
+  // Words right after ":", ";", a dash, "(" or a quote start a clause, so their capital isn't a claim.
+  const clauseStarts = new Set<number>();
+  for (const m of text.matchAll(/(?:^|[:;—–(“"]\s*|\s[-–]\s+)([A-Za-z])/g)) clauseStarts.add(m.index! + m[0].length - 1);
+  const words = [...text.matchAll(/[A-Za-z0-9][A-Za-z0-9.+#'’&-]*/g)];
   const out: string[] = [];
-  words.forEach((w, i) => {
+  words.forEach((m, i) => {
+    const w = m[0];
+    const startsClause = clauseStarts.has(m.index!);
     // "DrDroid's" is a claim about DrDroid.
     const clean = w.replace(/[.'’]+$/, "").replace(/’/g, "'").replace(/'s$/i, "");
     if (!clean) return;
     const isNumber = /\d/.test(clean);
     const isAcronym = /^[A-Z]{2,}[A-Za-z]*$/.test(clean);
-    const isCapital = /^[A-Z]/.test(clean) && i > 0;
+    // The first word is a claim too ("Rahul suggested I write") unless it's an ordinary opener.
+    const opener = (i === 0 || startsClause) && (SENTENCE_STARTERS.has(clean.toLowerCase()) || /^[A-Z][a-z]+(ing|ly|ed)$/.test(clean));
+    const isCapital = /^[A-Z]/.test(clean) && !opener && !(i === 0 && ALWAYS_OK.has(clean.toLowerCase()));
     if (isNumber || isAcronym || isCapital) out.push(clean);
   });
   return out;
 }
+
+const SENTENCE_STARTERS = new Set(
+  ("i i'm i've i'd i'll we we're your you you're my our the this that these those would could can may might do does did are is was were " +
+    "as like since while thanks thank hi hello hey dear most one it it's if when what how why after before happy glad congrats congratulations " +
+    "following just also having being given recently lately currently any quick last hope looking mid there here so but and or " +
+    "both because though although either neither each every all some many much more great good really very not no yes please let " +
+    "would've i'm, closest my, interested keen excited curious especially particularly finally first second next then still once over")
+    .split(/\s+/),
+);
 
 const lc = (s: string) => s.toLowerCase().replace(/’/g, "'");
 
@@ -80,7 +101,9 @@ export function checkSentence(s: DraftSentence, index: number, book: FactBook, n
     const w = lc(t);
     if (ALWAYS_OK.has(w) || /^\d{1,2}-minute$/.test(w)) return false;
     if (nameOk.some((n) => n === w || n.split(/\s+/).includes(w))) return false;
-    if (haystack.includes(w)) return false;
+    // Restating a cited fact in another form counts: "LLMs" for "LLM", "Kubernetes-based" for "Kubernetes".
+    const stem = w.replace(/-(based|powered|driven|native|first)$/, "").replace(/(?<=[a-z]{3})(es|s)$/, "");
+    if (haystack.includes(w) || haystack.includes(stem)) return false;
     const word = new RegExp(`(^|[^a-z0-9])${w.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")}($|[^a-z0-9])`);
     // Only short canonical values (a school, a company, a tag, a skill), never whole CV lines,
     // so a word like "series" in "time-series workloads" can't vouch for "Series B".

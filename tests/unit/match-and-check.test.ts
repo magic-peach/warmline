@@ -177,3 +177,24 @@ describe("checker: numbers", async () => {
     expect(checkSentence({ text: "I shipped three products in 2024.", factIds: [] }, 1, book, []).unsupported).toContain("2024");
   });
 });
+
+describe("checker: model-style phrasing", async () => {
+  const { checkSentence } = await import("@/lib/email/check");
+  const book = new Map([
+    ["them:oneliner", { id: "them:oneliner", side: "them" as const, label: "What they build", value: "Observability for LLM apps on Kubernetes", origin: "YC" }],
+    ["you:skill:go", { id: "you:skill:go", side: "you" as const, label: "skill", value: "Go", origin: "CV line 3" }],
+    ["you:company:swiggy", { id: "you:company:swiggy", side: "you" as const, label: "company", value: "Swiggy", origin: "CV line 9" }],
+  ]);
+  const ok = (text: string, factIds: string[]) => checkSentence({ text, factIds }, 1, book, ["Acme", "Meera Iyer"]);
+  it("accepts restatements, role words and clause starts", () => {
+    expect(ok("Your work on LLMs at Acme is exciting: I'd love to help the Founding Team.", ["them:oneliner"]).unsupported).toEqual([]);
+    expect(ok("Kubernetes-based Observability is a space I care about; Backend work in Go is my focus.", ["them:oneliner", "you:skill:go"]).unsupported).toEqual([]);
+    expect(ok("As a Backend Engineer intern at Swiggy, I worked on Go services.", ["you:company:swiggy", "you:skill:go"]).ok).toBe(true);
+  });
+  it("still flags invented companies, people, numbers, acronyms and funding", () => {
+    expect(ok("I interned at Google and Stripe.", ["you:company:swiggy"]).unsupported).toEqual(expect.arrayContaining(["Google", "Stripe"]));
+    expect(ok("Congrats on the $2M Series A led by Sequoia.", ["them:oneliner"]).unsupported).toEqual(expect.arrayContaining(["2M", "Series", "Sequoia"]));
+    expect(ok("I was an ACM ICPC finalist.", ["you:company:swiggy"]).unsupported).toEqual(expect.arrayContaining(["ACM", "ICPC"]));
+    expect(ok("Rahul from your team suggested I write.", ["them:oneliner"]).unsupported).toContain("Rahul");
+  });
+});
