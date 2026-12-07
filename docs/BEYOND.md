@@ -9,17 +9,26 @@ Notes on what I'd do next and what building this taught me about the problem, as
 - **Models are best at wording, not at facts.** Rules find the facts, a model rephrases, and a checker holds the line. Letting a 7B model "personalise" freely produced confident sentences about things that weren't in any source.
 - **"Verified" is a strong word.** Most email tools blur verified, likely and accept-all. Without port 25 I could verify nothing, and saying so plainly felt more useful than a green tick.
 
+## Built since the first version
+
+These were ideas in the first version of this note; they're now in the product:
+
+- **Warm paths:** the intro finder (shared school or company, co-founders, other founders, your contacts), and "build something for them" project ideas, guarded by the checker.
+- **Hiring refresh:** daily, with first-seen dates and "new role" badges.
+- **Reply-aware follow-ups:** paste a reply to get a tag, a next step and an answer draft, and the follow-ups stop.
+
 ## What I'd build next
 
-1. **Warm paths before cold email.** Show the routes in: an alumni group, an open-source repo the startup maintains where a good first issue would earn a real introduction, a talk the founder gave. A contribution is a better first message than any email.
-2. **Weekly hiring refresh.** Re-check careers pages on a schedule (same politeness rules) and move watchlist companies up the day they post an engineering role.
-3. **Reply-aware follow-ups.** Let the user paste a reply and have the tracker suggest the next step (send a portfolio link, propose times), still drawn only from facts.
-4. **Better CV parsing without a model.** Layout-aware PDF parsing (columns, section headers by font size) would make the rules tier much stronger on modern CV templates.
-5. **More sources, same standard.** Startup India listings, accelerator cohorts and company engineering blogs, added only where founders and facts can be cited and the terms allow it.
-6. **Founder consent.** A simple page where founders say "I'm happy to hear from students about X", with a preferred channel. That would turn cold email into an invitation.
+1. **Open-source paths.** For startups with public repos, find good first issues that match the user's skills. A merged PR is a better introduction than any email.
+2. **Better CV parsing without a model.** Layout-aware PDF parsing (columns, section headers by font size) would make the rules tier much stronger on modern CV templates.
+3. **More sources, same standard.** Startup India listings, accelerator cohorts and company engineering blogs, added only where founders and facts can be cited and the terms allow it.
+4. **Founder consent.** A simple page where founders say "I'm happy to hear from students about X", with a preferred channel. That would turn cold email into an invitation.
+5. **Auto-deploy on data change.** Connect the Vercel project to git, so the daily hiring refresh reaches the hosted site without a manual deploy.
 
 ## What I'd measure
 
 - Reply rate by first-contact channel (team inbox vs personal guess), and by the strongest shared fact.
 - How often users edit or remove flagged sentences, which shows how well the checker matches their judgement.
 - Time from CV to first sent email. The target is under 10 minutes for 5 good drafts.
+- Which coach tips people apply, and whether drafts with a "built for you" link get more replies.
+- How often the reply classifier's tag is changed by hand.

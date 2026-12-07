@@ -1,12 +1,14 @@
 # Form note
 
-Warmline turns a CV into short, true cold emails to founders of 92 early-stage Indian startups (170 founders, public YC and company pages only, every fact cited). It ranks founders by what you really share: same college, same past company, stack, sector. Every "why relevant" reason links your CV line to their public source.
+Warmline turns a CV (or your LinkedIn export) into short, true cold emails to 170 founders of 92 early-stage Indian startups, from public YC and company pages only. It ranks founders by what you really share, and every reason cites both sources.
 
-Drafts are at most 120 words. A checker blocks any sentence whose names, numbers or acronyms aren't backed by a fact. Test sends go only to you; a server-side guard makes any other recipient impossible.
+A checker blocks any sentence whose names, numbers or acronyms no fact backs, including "I built this for you" without a link. Test sends go only to you.
 
-The founder-email pipeline is honest: public pages, then pattern, then MX. Port 25 was blocked, so nothing is called verified. 2 public, 1 likely, 86 masked guesses, and 68 published team inboxes.
+Also built: a pitch coach with one-click tips, cited founder briefs, a paste-a-profile box (kept in your browser), warm-intro paths, project ideas, daily hiring refresh, deliverability and SPF/DKIM/DMARC checks, a reply classifier, and follow-up plans with .ics.
 
-It runs free, with no keys: Ollama, in-browser Qwen or rules, plus MiniLM matching.
+Emails: 2 public, 1 likely, 86 masked guesses (port 25 blocked), and 68 team inboxes.
+
+Free, no keys: Ollama, an experimental in-browser model, or rules.
 
 Hosted: https://warmline-eta.vercel.app
 Code: https://github.com/magic-peach/warmline

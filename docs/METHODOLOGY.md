@@ -2,8 +2,6 @@
 
 Warmline helps a student or early-career engineer write to founders of early-stage Indian startups. It finds the people with whom they share something real, then writes a short email built only from facts both sides can check. This note explains the choices I made, what I measured, and where it falls short.
 
-Items marked `[CONFIRM: …]` are ones I want to double-check before relying on them.
-
 ## Approach
 
 I started from the failure mode of cold email tools: they're good at volume and bad at truth. A founder can tell in one line whether a student read anything about them. A model asked to "personalise" will invent a shared interest if it has to. So I made one rule and built around it: **every sentence in a draft must point at a fact, and every fact must point at its source.** For the user that's a line of their CV; for the founder it's a public page and the date it was read.
@@ -12,9 +10,9 @@ That rule shaped the product:
 
 1. **Background.** The CV is read in the browser. Each extracted fact keeps the CV line it came from, so the user can check it, edit it or delete it before anything is written.
 2. **Find people.** Ranking is a sum of named parts (same college, same company, shared stack, sector, city, stage, hiring, technical founder, semantic similarity). Each part is visible on hover. Every "why relevant" reason links a fact of yours to a fact of theirs.
-3. **Profile.** Research notes where every line has a citation, plus an audit of how the email address was found.
-4. **Review and send.** The draft is shown as a letter. A checker marks any sentence whose specific claims aren't backed by a fact ("unsupported, edit or remove") and blocks the test send until it's fixed. Sends go only to the user.
-5. **Track.** A manual board, with follow-ups due on day 4 and day 9.
+3. **Profile.** A short brief whose every sentence cites numbered public sources, an audit of how the email address was found, warm-intro paths, and small "build something for them" project ideas.
+4. **Review and send.** The draft is shown as a letter. A checker marks any sentence whose specific claims aren't backed by a fact ("unsupported, edit or remove") and blocks the test send until it's fixed. A pitch coach suggests fact-backed improvements, and a deliverability check scores what spam filters react to. Sends go only to the user.
+5. **Track.** A manual board. Day-4 and day-9 follow-ups are planned in the founder's send window and stop when a reply is logged. Pasted replies are classified, and each comes with a next step and an answer draft.
 
 I kept the scope to what a student would really use in a week of outreach: 5 to 20 thoughtful emails, not 500.
 
@@ -24,9 +22,10 @@ The pool is 92 startups and 170 founders, rebuilt by scripts from public pages (
 
 - **Candidates.** I used the open [yc-oss](https://github.com/yc-oss/api) dataset of YC's public directory (6,414 companies) and filtered it by a written rule in `data/criteria.json`: India, active, early stage, 2019 batch or later, at most 150 people, a software tag, no hardware/health/food/real-estate tags, at least one founder listed.
 - **Founders.** I read them from each company's public YC page: name, title, bio, links. robots.txt there allows `/companies/<slug>` and disallows only the search URLs, which I didn't use. No logins anywhere.
-- **Hiring.** I read the company homepage, followed it to a careers page or a known applicant-tracking page, and looked for engineering roles. 24 startups have an engineering role posted, 23 have a weaker signal, and 45 have none found. I kept the last group as a labelled **watchlist** rather than loosen the definition of "hiring", because a student may still want to write to them, and the UI says plainly that no signal was found on the date checked.
+- **Hiring.** I read the company homepage, followed it to a careers page or a known applicant-tracking page, and looked for engineering roles. 24 startups have an engineering role posted, 23 have a weaker signal, and 45 have none found. I kept the last group as a labelled **watchlist** rather than loosen the definition of "hiring", because a student may still want to write to them, and the UI says plainly that no signal was found on the date checked. A daily job (below) keeps the hiring fields fresh.
 - **Founder facts.** School and past companies come from the founder's own bio and keep the exact sentence as evidence. 52 founders have a school and 49 have past companies. The rest have bios too thin to say.
-- **Politeness.** Every request checks robots.txt, waits 2 s per host, is cached on disk, and says who it is in its user agent. The whole build made 712 requests over roughly 20 minutes of wall time on my laptop `[CONFIRM: timing read from cache file timestamps]`.
+- **Politeness.** Every request checks robots.txt, waits 2 s per host, is cached on disk, and says who it is in its user agent. The first build fetched and cached 712 responses between 00:57 and 01:16 IST on 7 Dec 2026, according to the cache files' own timestamps.
+- **Hiring refresh.** `scripts/data/refresh-hiring.mjs` re-reads each startup's public YC page (job postings) and its careers page through the same polite fetcher, and records when each role was first and last seen (`data/hiring-history.json`). A GitHub Action runs it daily at 08:00 IST and commits the data if it changed; it needs no secrets. Its first run in CI read all 92 YC pages and 33 careers pages, and found 1 role that hadn't been there in the morning. The hosted site picks the data up on its next deploy.
 
 Things I chose not to use: LinkedIn (its terms forbid scraping), Crunchbase and Tracxn (logins and paywalls), and other VC portfolio pages. The portfolio pages are mostly JavaScript-rendered and rarely name founders, so they'd have added companies without the founder facts matching depends on. That's the main reason the pool is 92 rather than 120.
 
@@ -63,7 +62,7 @@ The pipeline is in `scripts/emails/`. I ran it on the 89 founders of the 47 star
 - **Coverage:** 232 company pages were read and none were blocked by robots.txt.
 - **Team inboxes:** 68 of the 89 founders' companies publish one (hello@, founders@, careers@…). The profile shows it, because it's often the more polite first contact.
 
-This is an honest result, not a good-looking one. Founders of small Indian startups rarely publish their own address, and without port 25 a pattern guess can't be verified. That's why Warmline **masks guessed addresses**, never sends to them, and shows a confidence number with every status. On a host with port 25 open, the SMTP step would move some guesses to verified or invalid. Catch-all domains, which Google Workspace domains often are `[CONFIRM: share of catch-all among these domains, unmeasured]`, would stay unknown.
+This is an honest result, not a good-looking one. Founders of small Indian startups rarely publish their own address, and without port 25 a pattern guess can't be verified. That's why Warmline **masks guessed addresses**, never sends to them, and shows a confidence number with every status. On a host with port 25 open, the SMTP step would move some guesses to verified or invalid. Catch-all domains would stay unknown even then. I didn't measure how many of these domains are catch-all, because that also needs port 25.
 
 **What I deliberately didn't do:**
 
@@ -95,13 +94,29 @@ This is an honest result, not a good-looking one. Founders of small Indian start
 
 **Reasons.** Each person gets 2 or 3 "why relevant" reasons, generated only from a part that scored. Each carries the user fact (with its CV line) and the founder fact (with its URL and quote), and opens on click.
 
-**Drafts.** Drafts are at most 120 words, with one ask. There are three tones (warm, direct, formal), three subject lines, single-sentence rewording, and follow-ups for day 4 and day 9.
+**Drafts.** Drafts are at most 120 words, with one ask. There are three tones (warm, direct, formal), three subject lines, single-sentence rewording, and follow-ups for day 4 and day 9. The template tier opens with what you share, then ties your closest CV project to what the startup builds in one sentence ("I built Askdocs, a RAG assistant over college notes…, which is close to the AI work RocketSDR does"). It uses the CV's own words and picks phrasing per founder by a stable hash, so drafts vary but are reproducible. A unit test drafts for all 170 founders in 3 tones and 3 variants and requires every draft to pass the checker.
+
+**Other tools, all held to the same rule:**
+
+- **Pitch coach.** Up to five tips per draft. Each tip pairs one fact about you with one about them: a shared school or company, your closest project, a skill an open role or their description names, a posted role next to what you're looking for, a sector, the city, or something you marked as built. It shows both sources and a ready sentence that has already passed the checker. One click inserts the sentence before the ask, and the checks run again. When the draft already uses everything you share, the coach says so rather than padding.
+- **Founder and product brief.** Claims come only from stored public facts (the YC page, the company site), numbered with their URLs. Rules write a three-sentence summary. With a model, each summary sentence must cite claim numbers and pass the truthfulness checker against those claims; anything else is dropped.
+- **Paste a founder's profile.** The user copies a founder's public LinkedIn or X text themselves. Warmline keeps only the schools, companies, skills and a headline it recognises, each with its line number, in IndexedDB. The pasted text isn't stored, lines containing an email address or phone number are skipped, and one click deletes what was kept. Kept facts are labelled "from the profile you pasted", never as public record.
+- **LinkedIn import (your own data).** The profile's "Save to PDF" file, or the account data export: the ZIP, of which only Positions.csv, Education.csv and Skills.csv are read, or those CSVs on their own. The facts merge into your list without duplicates (schools are compared by canonical name), each keeping its file and line.
+- **Build something for them.** Two or three project ideas per startup, each 1–2 days of work: an evaluation set for AI products, an example on their public docs for developer tools, an onboarding teardown with one prototype fix, or a tiny version of the core idea. Each cites the public fact it rests on and comes with a README outline and an email hook. They're marked as suggestions. **An email can't say you built something for them** until you tick "I built this" and add a link: the checker flags "I built/made/prototyped … for you / your … / <startup>'s …" without that.
+- **Warm intros.** Paths through a shared school or company: directly, via a co-founder, via another founder in the database who shares something with both of you, or via someone in your contacts list (pasted lines or LinkedIn's Connections.csv; only name, company, school and position are kept, in the browser). Every path lists its sources and says what is actually known. A shared school is not a friendship. With no path, it says so. Paths through a person come with a draft intro request for you to send yourself.
+- **Hiring freshness.** Roles show "New role" (first seen after tracking began) or "Posted N days ago" (YC's own relative date, within 14 days), and every founder page says when hiring was last checked. A role from the last 30 days whose title names one of your skills earns the full hiring points and its own reason. Otherwise an engineering role gives 70% of them and a weaker signal 35%.
+- **Deliverability.** This is separate from truthfulness. It scores spam-trigger words, link count, length (40–120 words), personalisation depth (at least two facts about them, and one sentence linking you and them), subject length, all caps (known acronyms such as IIT and SaaS allowed) and exclamation marks, and checks for an ask. Each failing item says how to fix it. **Check my sending domain** looks up SPF, DKIM at 16 common selectors and DMARC over Cloudflare DNS-over-HTTPS, from the browser, sending only the domain name. It explains them in plain English. For gmail.com and other provider domains, it explains that the provider handles them.
+- **Replies.** A pasted reply is tagged interested, later, referral, not now or no. Rules decide on the hosted site. With Ollama, the model's label counts only if the phrase it quotes is really in the reply. The UI shows the deciding words, updates the tracker (a check-back in 14–45 days for "later", closed for "no" or "not now"), and offers a short answer draft that passes the checker. Replies stay in the browser and can be deleted.
+- **Send time and follow-ups.** The send window comes from the startup's location: Tue–Thu 10:00–11:30 IST for India, or US morning for US-based startups. The day-4 and day-9 follow-ups are planned at the first test send, each on the next weekday in that window. They stop when a reply is logged or the card moves past "sent", and can be exported as .ics reminders (no attendees, so importing them emails no one). **Nothing is sent automatically.**
 
 **Truthfulness check.** This lives in `src/lib/email/check.ts` and is unit-tested:
 
 - every capitalised word, acronym or number in a sentence must appear in a fact the sentence cites;
 - a word the model forgot to cite is accepted if a short canonical fact (a school, company, tag or skill) contains it, and the UI shows it as "not cited, but backs a word here";
-- numbers must always be cited;
+- numbers must always be cited, and only from the side the sentence is about (your year from your facts, never their YC batch year);
+- the first word counts too ("Rahul from your team suggested…" is flagged), unless it's an ordinary opener;
+- restating a cited fact in another form is fine ("LLMs" for "LLM", "Kubernetes-based"), as are generic role words such as founder, team and backend;
+- saying you built something for them needs a ticked "I built this" with a link;
 - a long CV line can't vouch for a single word, so "time-series" can't support "Series B";
 - a first-person claim needs a fact about you, and a claim about them needs a public fact;
 - anything else is flagged "Unsupported, edit or remove" and blocks sending.
@@ -110,15 +125,23 @@ The same check also scores length, spam phrases, personalisation and having exac
 
 ## Tools and AI used
 
-I built Warmline with **Claude Code** (Anthropic's coding agent) as a pair programmer: scaffolding, writing and refactoring code, running the scrapers and tests, and checking the UI in a browser. I made the product and data decisions and reviewed the output `[CONFIRM: wording of my role]`.
+I built Warmline with **Claude Code** (Anthropic's coding agent). I set the requirements and made the product, data and privacy decisions. Claude Code wrote most of the code, ran the scrapers and tests, and checked the UI in a browser, and I reviewed what it produced.
 
 At runtime, Warmline uses **only open-source models and free tools. No API keys.** It picks the best tier available and shows which one is in use:
 
 | Tier | When | Used for |
 |---|---|---|
 | **Ollama, qwen2.5:7b** | Ollama is running on the user's machine | CV extraction (second pass), drafts, rewording |
-| **WebLLM, Qwen2.5-1.5B-Instruct** (q4f16) | The browser has WebGPU and the user opts in (about 1 GB, downloaded once, then cached) | The same tasks, in the browser |
-| **Rules and templates** | Always available; the default on the hosted site | Extraction, drafts, rewording |
+| **WebLLM, Qwen2.5-1.5B-Instruct** (q4f16), *experimental* | The browser has WebGPU and the user opts in | Rewording single sentences, brief summaries, CV extraction second pass. Not full drafts (see below). |
+| **Rules and templates** | Always available; the default on the hosted site | Extraction, drafts, rewording, briefs, coach tips, reply tags |
+
+**The in-browser model, tested once end to end** in Chrome on my Mac (Apple Silicon, WebGPU) on 7 Dec 2026:
+
+- **Download:** about 933 MB of browser cache (measured with the Cache Storage API), finished within 275 s of clicking.
+- **Warm start:** 4.5–5 s to load from cache on later visits.
+- **Bugs found and fixed:** WebLLM 0.2.89 threw "Cannot pass non-string to std::string" when asked for `json_object` output, and the 1.5B model cited facts by number. I dropped the JSON mode and accept numbered citations.
+- **Results:** a full draft took 10–17 s, but the drafts were generic ("Js, TypeScript, Redis… SuperKalam uses these tools as well!") and dropped the ask. So that tier now only rewords single sentences: about 8 s each, checked as usual.
+- **Status:** opt-in and labelled experimental.
 
 Every tier's output goes through the same checks. For CV extraction, a model must cite the line number of each fact, and a fact that isn't on its line is dropped. For drafts, the truthfulness checker runs as above. Rules run first and instantly, so the app never waits on a model.
 
@@ -129,14 +152,16 @@ Other tools:
 - **zod:** schemas for model output.
 - **Dexie/IndexedDB:** user data stays in the browser, with JSON export and import.
 - **nodemailer** with **Ethereal**, **Mailpit**, or optionally the user's own SMTP: test sends.
-- **Cloudflare DNS-over-HTTPS:** MX lookups.
+- **Cloudflare DNS-over-HTTPS:** MX lookups, and SPF/DKIM/DMARC for the sending-domain check.
+- **fflate:** reading the LinkedIn data-export ZIP in the browser.
+- **GitHub Actions:** CI, and the daily hiring refresh.
 
 ## Tech stack and architecture
 
 Next.js 16 (App Router) with TypeScript and Tailwind 4, deployed on Vercel's free tier.
 
 - **The database** is a static JSON file built by scripts, fetched once per visit and cached.
-- **Everything personal stays in the browser:** the CV, facts, drafts and tracker live in IndexedDB.
+- **Everything personal stays in the browser:** the CV, facts, drafts, tracker, pasted founder profiles (only what was kept), contacts and replies live in IndexedDB.
 - **The server has two routes:** `/api/send` (test sends) and `/api/ollama` (a proxy to a local Ollama, which only does anything when run locally).
 
 **The send guard** (`src/lib/send/guard.ts`) is the piece I cared most about:
@@ -152,8 +177,8 @@ There is no code path that takes a recipient from the request. Unit tests cover 
 
 **Quality.**
 
-- 28 unit tests: scoring, rules extraction, the truthfulness checker, the send guard, and email pattern and status logic.
-- One Playwright test of the full demo flow, including a made-up claim being blocked.
+- 72 unit tests: scoring, extraction, the truthfulness checker in both directions, every template draft for every founder, the send guard, email patterns, the coach, briefs, paste and LinkedIn parsing, intros, deliverability and DNS verdicts, hiring merges, reply tags and the planner.
+- Two Playwright tests: the full demo flow (a made-up claim is blocked), and the founder tools (paste, coach tip applied, a "built for you" claim blocked, a test send, a reply logged and the follow-ups stopped).
 - CI on GitHub Actions with a Mailpit service.
 - Keyboard shortcuts (⌘K, J/K/E/A/S), visible focus, reduced-motion support, and light and dark themes.
 
@@ -178,8 +203,8 @@ There is no code path that takes a recipient from the request. Unit tests cover 
 **Hit rates** (estimates, labelled as such):
 
 - **Measured, DIY, without SMTP:** 2% public and 1% likely. 76% of founders have a published team inbox.
-- **Estimated, DIY with SMTP probing:** perhaps 20–40% of guesses would move to verified or invalid; the rest sit behind catch-all domains `[CONFIRM: estimate, not measured]`.
-- **Estimated, commercial finders on small Indian startups:** perhaps 40–70% of founders found, with "risky/accept-all" common on Google Workspace domains `[CONFIRM: estimate from general experience, not measured here]`.
+- **DIY with SMTP probing: not measured.** Probing would settle some guesses as verified or invalid, but catch-all domains would stay unknown. I can't say how many without a host where port 25 is open.
+- **Commercial finders: not measured here.** They add their own databases to probing, so they would likely find more addresses. They also label catch-all results "risky" or "accept-all", which isn't the same as verified.
 
 For this product the gap matters less than it looks. The recommended first contact is often the company's own published inbox, and a guessed address is never sent to.
 
@@ -189,15 +214,20 @@ For this product the gap matters less than it looks. The recommended first conta
 - **Emails are mostly guesses.** Only 3 of 89 have evidence beyond MX. I chose masking and honesty over looking complete.
 - **Founder facts come from bios.** If a founder's bio doesn't mention their school, a same-college match is missed. It's never invented.
 - **Rules-based CV extraction** handles conventional CV layouts. Unusual layouts, scanned PDFs (no OCR) and non-English CVs need the form. The model tiers help when they're available.
-- **Template drafts are plain.** They're true and short, but they read like a careful template. The model tiers write better, and are checked the same way.
+- **Template drafts are still templates.** They now vary their openings and tie a project to the startup in one sentence, but a careful reader can tell. Ollama writes better, and is checked the same way. The in-browser model wasn't good enough for whole drafts.
 - **The truthfulness check is lexical.** It catches invented names, numbers and acronyms, but not a false claim made only of ordinary words ("I love your culture"). That's why every sentence stays editable and the user reads it before sending.
-- **Hosted, the only tiers are WebLLM** (if WebGPU is available and the user downloads the model) **and rules.** Ollama only works locally.
-- **Data ages.** Each row shows when it was read, but nothing refreshes it automatically.
+- **Hosted, the only tiers are WebLLM** (experimental, if WebGPU is available and the user downloads about 1 GB) **and rules.** Ollama only works locally.
+- **Data ages, less now.** Hiring is refreshed daily, but founder bios and emails are not. The hosted copy updates only when it's redeployed, because the Vercel project isn't connected to git.
+- **The reply classifier and deliverability check are rules.** They explain themselves, but they miss sarcasm, unusual phrasing and non-English replies. Unclear replies are tagged "later", so nothing is closed by mistake.
+- **No social-profile scraping, on purpose.** LinkedIn's and X's terms forbid automated collection. Collecting people's details across platforms without their knowledge is a privacy problem, whatever the terms say. And scraped profiles go stale and are often wrong (old titles, someone with the same name), which would undercut a tool whose point is that every fact is true. Instead:
+  - Warmline uses public, terms-allowed sources (the YC page, the company's own site), each with its URL and date.
+  - For more, it lets the user paste what they themselves read on a profile. It keeps only the schools, companies and skills it finds, with line numbers, in their browser; they can delete them, and they're labelled as pasted, not as public record.
+  - Your own LinkedIn data comes in only through files LinkedIn gives you.
 
 ## Beyond the product
 
 Ideas I'd pursue next, and what I learned, are in [`BEYOND.md`](BEYOND.md). In short:
 
-- the best "email finder" for this audience is a warm path (a shared college group, an open-source contribution), not a better guesser;
-- a weekly refresh of hiring signals would make the watchlist useful;
+- the best "email finder" for this audience is a warm path (a shared college group, an open-source contribution), not a better guesser; the intro finder is a first step;
+- showing beats telling: a small project built for a startup, linked from the email, is worth more than any sentence;
 - founders should be able to say how they'd like to be contacted.

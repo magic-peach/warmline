@@ -28,9 +28,24 @@ for (const theme of ["light", "dark"]) {
   await page.getByText("Test mode: delivered to").waitFor({ timeout: 30_000 });
   await page.waitForTimeout(600);
   await shot("3-review");
+  // Pitch coach and deliverability, below the letter.
+  await page.locator("#coach-h").scrollIntoViewIfNeeded();
+  await page.evaluate(() => window.scrollBy(0, -80));
+  await shot("7-coach");
+  // A pasted reply, classified, with its answer draft.
+  await page.locator("section:has(#reply-h) textarea").fill("Thanks for writing! We're heads down until our launch; can you circle back next month?");
+  await page.getByRole("button", { name: "Classify" }).click();
+  await page.getByText("Answer draft").waitFor();
+  await page.locator("#reply-h").scrollIntoViewIfNeeded();
+  await page.evaluate(() => window.scrollBy(0, 200));
+  await shot("9-reply");
+  await page.evaluate(() => window.scrollTo(0, 0));
   await page.locator("article a").first().click();
-  await page.getByText("Research notes").waitFor();
+  await page.getByRole("heading", { name: /^Brief on/ }).waitFor();
   await shot("4-profile");
+  await page.locator("#intros-h").scrollIntoViewIfNeeded();
+  await page.evaluate(() => window.scrollBy(0, -80));
+  await shot("8-founder-tools");
   await page.goto(base + "/track");
   await page.getByText("Follow-ups overdue").waitFor();
   await shot("5-track");

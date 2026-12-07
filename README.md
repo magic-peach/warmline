@@ -16,12 +16,42 @@ Add your CV. Warmline pulls out your schools, companies, skills and interests, e
 4. **Send test to me.** The message goes to a throwaway Ethereal inbox (there's a link to open it), never to the founder. The letter gets a postmark.
 5. **Track outreach.** The send is logged, with a follow-up due in 4 days. Export as CSV or JSON.
 
-Also see a founder's **profile** (research notes, each with a source and date, plus an audit of how their email was looked for) and **The data and how it's checked** (selection rule, sources, the full email-finder audit). <kbd>⌘K</kbd> opens commands.
+Then try the newer tools (all in the demo):
+
+6. Under the draft, **Apply** a pitch-coach tip: the sentence goes in before your ask and the checks run again. The **Deliverability** box scores the email, and **Check my sending domain** reads SPF, DKIM and DMARC (try `gmail.com`, then your own domain).
+7. Paste a made-up reply in **Got a reply?**, e.g. "circle back next month". It's tagged *Later*, with the words that decided it and an answer draft. **Log reply in the tracker** stops the follow-ups.
+8. Open a founder's **profile** for:
+   - a brief with numbered sources;
+   - **Paste their profile** (text you copied yourself);
+   - **Warm intros**;
+   - **Build something for them**: tick *I built this* and add a link, and the coach offers it as a line for the email.
+
+Also see **The data and how it's checked** (selection rule, sources, the full email-finder audit). <kbd>⌘K</kbd> opens commands.
+
+## Features
+
+| | What it does | Grounded in |
+|---|---|---|
+| **Fact extraction** | Schools, companies, skills, projects and interests from your CV, or from your own LinkedIn export (profile PDF, or the data-export ZIP/CSVs). Deduplicated, with file and line. | Your files |
+| **Ranking** | Weighted, visible parts: shared college or company, stack, sector, city, fresh roles matching your skills, MiniLM similarity. | Both sides, cited |
+| **Drafts** | Under 120 words, 3 tones, varied but reproducible templates; Ollama when local. | Cited facts only |
+| **Truthfulness check** | Flags names, numbers and acronyms no cited fact backs, and "I built X for you" unless you ticked it. It blocks the send. | The fact book |
+| **Pitch coach** | Up to 5 tips. Each pairs one fact about you with one about them, and is applied in one click. | Both sides, cited |
+| **Founder brief** | A 3-sentence summary whose sentences cite numbered public sources; a model's version is kept only where it passes the checker. | YC page, company site |
+| **Paste a founder's profile** | Keeps only schools, companies and skills you pasted, in your browser, deletable. | What you pasted |
+| **Build something for them** | 2–3 project ideas, 1–2 days each, with a README outline and an email hook. | Their public product |
+| **Warm intros** | Paths via a shared school or company, a co-founder, other founders in the database, or your contacts list. It says when there's none. | Stored facts only |
+| **Hiring freshness** | A daily refresh (GitHub Action) records each role's first-seen date: "New role" and "Posted N days ago" badges, and "last checked". | YC and careers pages |
+| **Deliverability** | Spam words, links, length, personalisation, subject, caps, exclamation marks and the ask, each with a fix; SPF, DKIM and DMARC over DoH. | Rules, DNS |
+| **Replies** | Tags interested, later, referral, not now or no; shows why; updates the tracker; drafts an answer. | The pasted reply |
+| **Send time and follow-ups** | A send window from the founder's location, day-4 and day-9 follow-ups that stop on reply, and .ics reminders. Never sends by itself. | Startup location |
 
 | | |
 |---|---|
 | ![Background](docs/screenshots/1-background-light.png) | ![People](docs/screenshots/2-people-dark.png) |
 | ![Profile](docs/screenshots/4-profile-light.png) | ![Track](docs/screenshots/5-track-dark.png) |
+| ![Pitch coach and deliverability](docs/screenshots/7-coach-light.png) | ![Warm intros, brief and paste box](docs/screenshots/8-founder-tools-dark.png) |
+| ![A reply, classified, with an answer draft](docs/screenshots/9-reply-light.png) | ![Data](docs/screenshots/6-data-dark.png) |
 
 ## How it works
 
@@ -56,11 +86,25 @@ flowchart LR
 
 Warmline picks the best one available automatically. The badge at the bottom left shows which one is in use and lets you switch.
 
-| Tier | Where | Model | Notes |
+| Tier | Where | Model | Used for |
 |---|---|---|---|
-| Ollama | Local runs | `qwen2.5:7b` | Used if Ollama is running on your machine. |
-| In-browser | Any browser with WebGPU | `Qwen2.5-1.5B-Instruct` (WebLLM, q4f16) | You opt in; about 1 GB downloaded once, then cached. |
-| Rules and templates | Everywhere | none | Instant; the hosted default. |
+| Ollama | Running locally with Ollama installed | `qwen2.5:7b` | Full drafts (about 13 s), rewording, CV extraction (second pass), briefs, reply tags |
+| In-browser, **experimental** | Any browser with WebGPU; you opt in | `Qwen2.5-1.5B-Instruct` (WebLLM, q4f16) | Rewording single sentences, briefs. Not full drafts. |
+| Rules and templates | Everywhere; the hosted default | none | Everything, instantly |
+
+By environment:
+
+- **Hosted:** rules, plus the in-browser model if you download it.
+- **Local:** Ollama if it's running, else the same as hosted.
+- **CI and e2e:** rules (`DISABLE_OLLAMA=1`).
+
+**The in-browser model, tested once end to end** (Chrome on an Apple Silicon Mac, 7 Dec 2026):
+
+- **Download:** about 933 MB of browser cache, done within 275 s.
+- **Later loads:** about 5 s from cache.
+- **Bugs found and fixed:** WebLLM 0.2.89 crashed on JSON mode ("Cannot pass non-string to std::string"), and the model cited facts by number.
+- **Full drafts:** 10–17 s, but generic, and they dropped the ask.
+- **Result:** it only rewords single sentences (about 8 s, checked like everything else) and stays labelled experimental.
 
 Matching uses `all-MiniLM-L6-v2` via transformers.js (23 MB, in the browser), with word overlap until it loads. Every draft goes through the same checker, whichever tier wrote it.
 
@@ -107,8 +151,8 @@ echo "MAILPIT_SMTP=127.0.0.1:1025" >> .env.local
 **Checks:**
 
 ```sh
-npm test               # unit tests: scoring, extraction, truthfulness, send guard, email rules
-npm run e2e            # Playwright: the demo flow end to end
+npm test               # 72 unit tests
+npm run e2e            # Playwright: the demo flow, and the founder tools + reply flow
 npm run typecheck && npm run lint
 ```
 
@@ -117,11 +161,13 @@ npm run typecheck && npm run lint
 ```sh
 npm run data:yc && npm run data:careers && npm run data:select
 npm run data:emails && npm run data:select && npm run data:embed
+node scripts/data/refresh-hiring.mjs   # daily in CI: .github/workflows/refresh-hiring.yml
 ```
 
 ## Privacy and safety
 
-- Your CV, facts, drafts and tracker live in your browser (IndexedDB). Export or import them as JSON, or reset them, from the sidebar.
+- Your CV, facts, drafts, tracker, pasted profiles (only what was kept), contacts and replies live in your browser (IndexedDB). Export or import them as JSON, or reset them, from the sidebar.
+- The sending-domain check sends only the domain name to Cloudflare's DNS-over-HTTPS.
 - Test sends never reach a founder. The recipient is decided on the server and is never taken from the request. Unit tests and the end-to-end test cover this.
 - No tracking pixels or open tracking. The tracker is manual; [the methodology](docs/METHODOLOGY.md#tech-stack-and-architecture) explains why.
 - No API keys. `.env.example` lists only optional settings, and `.env*` files are gitignored.
@@ -132,7 +178,10 @@ npm run data:emails && npm run data:select && npm run data:embed
 - Founder emails are mostly unverified guesses, because port 25 is blocked on most networks. They're shown masked, with their confidence.
 - The rules extractor handles conventional CVs. Scanned PDFs need the form.
 - The truthfulness check catches invented names, numbers and acronyms, not every false sentence. Read before you send.
-- Ollama works only when you run Warmline locally.
+- Ollama works only when you run Warmline locally. The in-browser model is experimental and rewords only.
+- The hiring data refreshes daily in the repo, but the hosted site shows it only after a redeploy, because Vercel isn't connected to git here.
+- The reply classifier and deliverability check are rules: clear and explainable, but they miss unusual phrasing.
+- No LinkedIn or X scraping, on purpose (their terms, privacy, and stale data). You paste what you read yourself, and Warmline keeps only schools, companies and skills, in your browser. See [the methodology](docs/METHODOLOGY.md#limitations-and-trade-offs).
 
 ## Docs
 

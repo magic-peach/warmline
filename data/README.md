@@ -13,6 +13,20 @@ npm run data:select    # again, to merge the email results
 npm run data:embed     # MiniLM vectors for matching                     -> public/data/embeddings.json
 ```
 
+## Daily hiring refresh
+
+```sh
+node scripts/data/refresh-hiring.mjs   # -> data/startups.json (hiring fields), data/hiring-history.json
+```
+
+The refresh re-reads each startup's public YC page (job postings) and its careers page through the same polite fetcher. For each role it records `first_seen` and `last_seen`, plus `posted_approx`, YC's own "posted N days ago" as a date. It then rewrites the startup's roles and hiring signal, using the same engineering-role rule as `select.mjs`:
+
+- A role that's gone drops off the startup but stays in the history.
+- A page that can't be read changes nothing.
+- `hiring_baseline` is the day tracking began; a role first seen after it is shown as "New role".
+
+[`.github/workflows/refresh-hiring.yml`](../.github/workflows/refresh-hiring.yml) runs it daily at 02:30 UTC (08:00 IST) and commits the two files if they changed, using only the built-in `GITHUB_TOKEN`; no secrets. Its first run, on 7 Dec 2026, read 92 YC pages and 33 careers pages, and found 1 new role. The hosted site shows new data after its next deploy.
+
 All fetching goes through `scripts/lib/polite.mjs`:
 
 - it reads and obeys each host's robots.txt (longest match wins, ties go to Allow);
@@ -69,4 +83,4 @@ This is written down in `criteria.json` and applied by `scripts/data/select.mjs`
 
 - YC bios are short and written by the founders, so school and company facts are only as complete as those bios.
 - "Early stage" is YC's label, not a funding check.
-- Team size and hiring change weekly. Every row says when it was read.
+- Team size changes. Every row says when it was read; hiring is re-read daily.
