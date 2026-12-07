@@ -45,7 +45,7 @@ export function AiBadge({ compact = false }: { compact?: boolean }) {
               <b className="text-ink">Ollama</b>: {ai.ollama.available ? `on, ${ai.ollama.model}` : `not available (${ai.ollama.reason ?? "not checked"})`}
             </li>
             <li>
-              <b className="text-ink">In-browser model</b> ({ai.webllm.model}):{" "}
+              <b className="text-ink">In-browser model</b>, experimental ({ai.webllm.model}), rewords single sentences:{" "}
               {!ai.webgpu
                 ? "needs WebGPU, which this browser lacks"
                 : ai.webllm.status === "ready"

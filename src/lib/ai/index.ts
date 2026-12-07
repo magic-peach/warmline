@@ -108,12 +108,15 @@ export async function complete(req: { system: string; prompt: string; json?: boo
           { role: "user", content: req.prompt },
         ],
         temperature: req.temperature ?? 0.3,
-        response_format: req.json ? { type: "json_object" } : undefined,
+        // No response_format: WebLLM 0.2.89's grammar matcher throws on {type: "json_object"}
+        // ("Cannot pass non-string to std::string"). The prompt asks for JSON and
+        // parseJsonLoose pulls it out of the reply.
       });
       const text = out.choices[0]?.message.content ?? "";
       return text ? { text, by: "webllm" } : null;
     }
-  } catch {
+  } catch (e) {
+    console.warn(`[warmline] ${tier} call failed`, e);
     return null;
   }
   return null;

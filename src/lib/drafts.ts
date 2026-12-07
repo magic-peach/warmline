@@ -17,7 +17,9 @@ export async function generateDraft(item: Ranked, profile: Profile, facts: UserF
   const book = buildFactBook(profile, facts, item.founder, item.startup);
   const base = draftWithRules(item, profile, facts, book, tone);
   let draft: Draft = { ...base, id: item.founder.id, approved: false, updatedAt: Date.now() };
-  if (aiStore.get().tier !== "rules") {
+  // Full drafts only from the 7B model. In testing, the 1.5B in-browser model wrote generic
+  // drafts and dropped the ask, so it only rewords single sentences (see README).
+  if (aiStore.get().tier === "ollama") {
     const m = await draftWithModel(item, profile, book, tone);
     if (m) draft = { ...draft, sentences: m.sentences, subjectOptions: [...new Set([...m.subjects, ...base.subjectOptions])].slice(0, 4), subject: m.subjects[0] ?? base.subject, generatedBy: m.by === "webllm" ? "webllm" : "ollama" };
   }
