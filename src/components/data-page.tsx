@@ -2,7 +2,7 @@
 import { useEffect, useMemo, useState } from "react";
 import { useStartups } from "@/lib/data";
 import type { EmailStatus, Founder, StartupDb } from "@/lib/types";
-import { Chip, EmailStatusChip, PageHead, Skeleton, SourceLink, emailHelp, fmtDate } from "./ui";
+import { Chip, EmailStatusChip, Skeleton, SourceLink, emailHelp, fmtDate } from "./ui";
 
 type Report = {
   generated_at: string;
@@ -47,28 +47,31 @@ export function DataPage() {
 
   return (
     <div>
-      <PageHead title="The data and how it's checked">
+      <header className="mb-6">
+        <h2 id="data-h" className="text-xl font-semibold tracking-tight text-ink">Data and sources</h2>
+        <p className="mt-2 max-w-2xl text-sm leading-relaxed text-pretty text-ink-2">
         {data.counts.startups} early-stage Indian software startups and {data.counts.founders} founders, chosen by a written rule and a script, from public pages only. Built {fmtDate(data.generated_at)}.{data.hiring_checked_at ? ` Hiring last checked ${fmtDate(data.hiring_checked_at)} by the daily refresh; the hosted copy shows the data from its last deploy.` : ""}
-      </PageHead>
+        </p>
+      </header>
 
       <div className="grid gap-6 lg:grid-cols-2">
-        <section aria-labelledby="sel-h" className="rounded-lg border border-rule bg-sheet p-5">
-          <h2 id="sel-h" className="mb-2 text-base font-semibold">
+        <section aria-labelledby="sel-h" className="rounded-xl border border-rule bg-sheet p-5">
+          <h3 id="sel-h" className="mb-2 text-base font-semibold">
             How startups were chosen
-          </h2>
+          </h3>
           <p className="text-sm leading-relaxed text-ink-2">{data.criteria}</p>
           <dl className="mt-4 grid grid-cols-3 gap-3 text-sm">
             <div>
               <dt className="text-xs text-ink-3">Hiring engineers</dt>
-              <dd className="font-serif text-xl">{counts.hiring.engineering_roles ?? 0}</dd>
+              <dd className="text-xl font-semibold tabular-nums">{counts.hiring.engineering_roles ?? 0}</dd>
             </div>
             <div>
               <dt className="text-xs text-ink-3">Hiring, other roles</dt>
-              <dd className="font-serif text-xl">{counts.hiring.hiring ?? 0}</dd>
+              <dd className="text-xl font-semibold tabular-nums">{counts.hiring.hiring ?? 0}</dd>
             </div>
             <div>
               <dt className="text-xs text-ink-3">Watchlist, no signal</dt>
-              <dd className="font-serif text-xl">{counts.hiring.none ?? 0}</dd>
+              <dd className="text-xl font-semibold tabular-nums">{counts.hiring.none ?? 0}</dd>
             </div>
           </dl>
           <div className="mt-4 flex flex-wrap gap-1.5">
@@ -82,10 +85,10 @@ export function DataPage() {
           </div>
         </section>
 
-        <section aria-labelledby="em-h" className="rounded-lg border border-rule bg-sheet p-5">
-          <h2 id="em-h" className="mb-2 text-base font-semibold">
+        <section aria-labelledby="em-h" className="rounded-xl border border-rule bg-sheet p-5">
+          <h3 id="em-h" className="mb-2 text-base font-semibold">
             Founder emails
-          </h2>
+          </h3>
           <table className="w-full text-sm">
             <caption className="sr-only">Founder email status counts</caption>
             <tbody className="divide-y divide-rule">
@@ -94,7 +97,7 @@ export function DataPage() {
                   <td className="py-1.5 pr-3">
                     <EmailStatusChip status={s} />
                   </td>
-                  <td className="py-1.5 pr-3 text-right font-serif tabular-nums">{counts.by[s]}</td>
+                  <td className="py-1.5 pr-3 text-right font-medium tabular-nums">{counts.by[s]}</td>
                   <td className="py-1.5 text-xs text-ink-2">{emailHelp(s)}</td>
                 </tr>
               ))}
@@ -114,9 +117,9 @@ export function DataPage() {
 
       <section aria-labelledby="all-h" className="mt-10">
         <div className="mb-3 flex flex-wrap items-baseline justify-between gap-3">
-          <h2 id="all-h" className="text-lg font-semibold">
+          <h3 id="all-h" className="text-lg font-semibold">
             Every startup, with its sources
-          </h2>
+          </h3>
           <input value={q} onChange={(e) => setQ(e.target.value)} aria-label="Filter startups" placeholder="Filter" className="rounded-md border border-rule bg-sheet px-3 py-1.5 text-sm" />
         </div>
         <div className="overflow-x-auto rounded-lg border border-rule">
@@ -173,9 +176,9 @@ function EmailAuditTable({ startups }: { startups: StartupDb["startups"] }) {
   return (
     <section aria-labelledby="audit-all-h" className="mt-10">
       <div className="mb-3 flex flex-wrap items-baseline justify-between gap-3">
-        <h2 id="audit-all-h" className="text-lg font-semibold">
+        <h3 id="audit-all-h" className="text-lg font-semibold">
           Email finder audit, every founder checked
-        </h2>
+        </h3>
         <div className="flex flex-wrap gap-1" role="group" aria-label="Filter by status">
           {(["all", "public", "likely", "listed", "unknown", "invalid"] as const).map((s) => (
             <button key={s} type="button" aria-pressed={status === s} onClick={() => setStatus(s)} className={`rounded-full border px-3 py-1 text-xs capitalize ${status === s ? "border-ink bg-ink text-paper" : "border-rule text-ink-2 hover:border-ink-3"}`}>

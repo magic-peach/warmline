@@ -32,7 +32,7 @@ export function CoachPanel(props: { item: Ranked; facts: UserFact[]; book: FactB
       ) : (
         <ul className="mt-3 grid gap-3 md:grid-cols-2">
           {tips.map((t) => (
-            <li key={t.id} className="flex flex-col rounded-lg border border-rule bg-sheet p-4">
+            <li key={t.id} className="flex flex-col rounded-xl border border-rule bg-sheet p-4">
               <p className="font-medium text-ink">{t.title}</p>
               <p className="mt-1 text-sm text-ink-2">{t.why}</p>
               <dl className="mt-2 space-y-1 text-xs">

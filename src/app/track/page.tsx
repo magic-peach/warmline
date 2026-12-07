@@ -1,7 +1,6 @@
-import { Tracker } from "@/components/tracker";
+import { redirect } from "next/navigation";
 
-export const metadata = { title: "Track outreach · Warmline" };
-
+// Old address, kept so bookmarks and the README keep working.
 export default function Page() {
-  return <Tracker />;
+  redirect("/outreach");
 }

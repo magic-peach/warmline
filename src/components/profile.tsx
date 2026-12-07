@@ -10,6 +10,7 @@ import { type EmailStep, type Founder, originLabel } from "@/lib/types";
 import { BriefCard, PasteCard } from "./brief-card";
 import { IdeasCard } from "./ideas-card";
 import { IntrosCard } from "./intros-card";
+import { EvidenceThread } from "./people";
 import { Button, ButtonLink, Chip, Empty, EmailStatusChip, PageHead, Provenance, Skeleton, SourceLink, emailHelp, fmtDate, initials } from "./ui";
 
 const STEP_LABEL: Record<EmailStep["step"], string> = {
@@ -32,14 +33,14 @@ const RESULT_MARK: Record<EmailStep["result"], { mark: string; cls: string; labe
 export function EmailAudit({ founder }: { founder: Founder }) {
   const e = founder.email;
   return (
-    <section aria-labelledby="audit-h" className="rounded-lg border border-rule bg-sheet p-5">
+    <section aria-labelledby="audit-h" className="rounded-xl border border-rule bg-sheet p-5">
       <div className="mb-3 flex flex-wrap items-center justify-between gap-2">
         <h2 id="audit-h" className="text-base font-semibold">
           Email, and how it was checked
         </h2>
         <EmailStatusChip status={e.status} confidence={e.confidence} />
       </div>
-      <p className="font-serif text-lg text-ink">{e.status === "not_checked" ? "Not checked yet" : e.display ?? "No address found"}</p>
+      <p className="text-lg font-medium text-ink">{e.status === "not_checked" ? "Not checked yet" : e.display ?? "No address found"}</p>
       <p className="mt-1 text-xs leading-relaxed text-ink-2">{emailHelp(e.status)}</p>
       {e.status !== "public" && e.display ? (
         <p className="mt-1 text-xs leading-relaxed text-ink-3">Guessed addresses are masked here on purpose. Warmline never sends to them; test sends go to you.</p>
@@ -90,7 +91,7 @@ export function FounderProfile() {
   if (!data) return <Skeleton className="h-96" />;
   if (!hit)
     return (
-      <Empty title="That founder isn't in the database" action={<ButtonLink href="/people">Back to people</ButtonLink>}>
+      <Empty title="That founder isn't in the database" action={<ButtonLink href="/matches">Back to matches</ButtonLink>}>
         The link may be from an older version of the data.
       </Empty>
     );
@@ -102,8 +103,8 @@ export function FounderProfile() {
         title={f.name}
         actions={
           <>
-            <ButtonLink href="/people" variant="quiet">
-              All people
+            <ButtonLink href="/matches" variant="quiet">
+              All matches
             </ButtonLink>
             <Button
               variant="primary"
@@ -111,7 +112,7 @@ export function FounderProfile() {
               onClick={async () => {
                 setBusy(true);
                 if (!hasDraft && ranked && profile && facts) await createDraft(ranked, profile, facts);
-                router.push(`/review?f=${encodeURIComponent(f.id)}`);
+                router.push(`/compose?f=${encodeURIComponent(f.id)}`);
               }}
             >
               {hasDraft ? "Open draft" : busy ? "Writing…" : "Write email"}
@@ -135,12 +136,12 @@ export function FounderProfile() {
 
       <div className="grid gap-6 lg:grid-cols-[1.4fr_1fr]">
         <div className="space-y-6">
-          <section aria-labelledby="why-h" className="rounded-lg border border-rule bg-sheet p-5">
+          <section aria-labelledby="why-h" className="rounded-xl border border-rule bg-sheet p-5">
             <div className="mb-3 flex items-baseline justify-between">
               <h2 id="why-h" className="text-base font-semibold">
                 Why they're relevant to you
               </h2>
-              {ranked ? <span className="font-serif text-2xl tabular-nums">{Math.round(ranked.score)}</span> : null}
+              {ranked ? <span className="text-2xl font-semibold tabular-nums">{Math.round(ranked.score)}</span> : null}
             </div>
             {!ranked ? (
               <Skeleton className="h-24" />
@@ -149,7 +150,7 @@ export function FounderProfile() {
             ) : (
               <ul className="space-y-2">
                 {ranked.reasons.map((r) => (
-                  <li key={r.signal} className="font-serif text-base leading-snug">
+                  <li key={r.signal} className="text-base leading-snug">
                     <Provenance label={r.text}>
                       {r.userFacts.map((u) => (
                         <span key={u.id} className="block">
@@ -166,6 +167,11 @@ export function FounderProfile() {
                 ))}
               </ul>
             )}
+            {ranked?.reasons[0] ? (
+              <div className="mt-5">
+                <EvidenceThread reason={ranked.reasons[0]} />
+              </div>
+            ) : null}
             {ranked ? (
               <dl className="mt-5 grid grid-cols-2 gap-x-6 gap-y-1 border-t border-rule pt-4 text-xs text-ink-2 sm:grid-cols-3">
                 {(Object.keys(WEIGHTS) as Signal[]).map((k) => (
@@ -178,7 +184,7 @@ export function FounderProfile() {
             ) : null}
           </section>
 
-          <section aria-labelledby="about-h" className="rounded-lg border border-rule bg-sheet p-5">
+          <section aria-labelledby="about-h" className="rounded-xl border border-rule bg-sheet p-5">
             <h2 id="about-h" className="mb-2 text-base font-semibold">
               {s.name}
             </h2>
@@ -191,7 +197,7 @@ export function FounderProfile() {
             {f.bio ? (
               <>
                 <h3 className="mt-5 mb-1 text-sm font-semibold">{f.name.split(" ")[0]}'s bio</h3>
-                <p className="font-serif text-[0.95rem] leading-relaxed text-ink">
+                <p className="text-[0.95rem] leading-relaxed text-ink">
                   {f.bio} <span className="font-sans text-xs text-ink-3">[<SourceLink url={f.source_url} />, {fmtDate(f.retrieved_at)}]</span>
                 </p>
               </>

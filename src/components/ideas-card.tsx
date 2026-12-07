@@ -14,7 +14,7 @@ export function IdeasCard({ s, facts }: { s: Startup; facts: UserFact[] }) {
   const [open, setOpen] = useState<string | null>(null);
 
   return (
-    <section aria-labelledby="ideas-h" className="rounded-lg border border-rule bg-sheet p-5">
+    <section aria-labelledby="ideas-h" className="rounded-xl border border-rule bg-sheet p-5">
       <h2 id="ideas-h" className="text-base font-semibold">
         Build something for them
       </h2>

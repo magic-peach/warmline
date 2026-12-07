@@ -21,7 +21,7 @@ test("founder tools, coach, deliverability, reply", async ({ page }) => {
 
   // Draft, then the coach offers the pasted Swiggy fact; applying it keeps the checks green.
   await page.getByRole("button", { name: /Write email|Open draft/ }).first().click();
-  await expect(page).toHaveURL(/\/review\?f=rocketsdr--ayush-pateria/, { timeout: 20_000 });
+  await expect(page).toHaveURL(/\/compose\?f=rocketsdr--ayush-pateria/, { timeout: 20_000 });
   const coach = page.getByRole("region", { name: "Pitch coach" });
   await expect(coach.getByText("Mention Swiggy")).toBeVisible();
   await coach.getByRole("listitem").filter({ hasText: "Mention Swiggy" }).getByRole("button", { name: "Apply tip" }).click();
@@ -49,6 +49,6 @@ test("founder tools, coach, deliverability, reply", async ({ page }) => {
   await expect(page.getByText(/because of “happy to chat”/i)).toBeVisible();
   await page.getByRole("button", { name: "Log reply in the tracker" }).click();
   await expect(page.getByText(/stopped: Reply logged: interested/).first()).toBeVisible();
-  await page.getByRole("link", { name: "Track outreach" }).click();
+  await page.getByRole("link", { name: "Outreach" }).click();
   await expect(page.getByRole("region", { name: "Replied" })).toContainText("Follow-ups stopped");
 });

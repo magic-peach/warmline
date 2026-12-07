@@ -1,7 +1,6 @@
-import { DataPage } from "@/components/data-page";
+import { redirect } from "next/navigation";
 
-export const metadata = { title: "The data and how it's checked · Warmline" };
-
+// Old address, kept so bookmarks and the README keep working.
 export default function Page() {
-  return <DataPage />;
+  redirect("/tools");
 }

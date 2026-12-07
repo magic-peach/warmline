@@ -13,11 +13,14 @@ export function CommandPalette() {
 
   const cmds: Cmd[] = useMemo(
     () => [
-      { label: "Your background", hint: "1", run: () => router.push("/") },
-      { label: "Find people", hint: "2", run: () => router.push("/people") },
-      { label: "Review and send", hint: "3", run: () => router.push("/review") },
-      { label: "Track outreach", hint: "4", run: () => router.push("/track") },
-      { label: "The data and how it's checked", run: () => router.push("/data") },
+      { label: "Start: your background", hint: "1", run: () => router.push("/") },
+      { label: "Matches", hint: "2", run: () => router.push("/matches") },
+      { label: "Matches hiring engineers now", run: () => router.push("/matches?hiring=1") },
+      { label: "Compose", hint: "3", run: () => router.push("/compose") },
+      { label: "Review queue", hint: "4", run: () => router.push("/review") },
+      { label: "Outreach", hint: "5", run: () => router.push("/outreach") },
+      { label: "Tools: sending domain, AI mode, your data", hint: "6", run: () => router.push("/tools") },
+      { label: "Data and sources", run: () => router.push("/tools#data-h") },
       { label: "Load the demo profile", run: () => router.push("/?demo=1") },
       { label: "Review shortcuts: J/K next and previous, E edit, S send test, A approve", run: () => router.push("/review") },
     ],
@@ -45,7 +48,7 @@ export function CommandPalette() {
   if (!open) return null;
   return (
     <div className="fixed inset-0 z-50 grid place-items-start bg-ink/30 px-4 pt-[15vh] backdrop-blur-[2px]" onMouseDown={() => setOpen(false)}>
-      <div role="dialog" aria-modal="true" aria-label="Commands" className="mx-auto w-full max-w-lg overflow-hidden rounded-lg border border-rule bg-sheet shadow-2xl" onMouseDown={(e) => e.stopPropagation()}>
+      <div role="dialog" aria-modal="true" aria-label="Commands" className="mx-auto w-full max-w-lg overflow-hidden rounded-xl border border-rule bg-sheet shadow-2xl" onMouseDown={(e) => e.stopPropagation()}>
         <input
           ref={input}
           value={q}

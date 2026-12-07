@@ -20,7 +20,7 @@ export function BriefCard({ s, f, baseline }: { s: Startup; f: Founder; baseline
   const brief = model?.key === f.id && model.brief ? model.brief : rules;
 
   return (
-    <section aria-labelledby="research-h" className="rounded-lg border border-rule bg-sheet p-5">
+    <section aria-labelledby="research-h" className="rounded-xl border border-rule bg-sheet p-5">
       <div className="mb-3 flex flex-wrap items-baseline justify-between gap-2">
         <h2 id="research-h" className="text-base font-semibold">
           Brief on {f.name.split(" ")[0]} and {s.name}
@@ -40,7 +40,7 @@ export function BriefCard({ s, f, baseline }: { s: Startup; f: Founder; baseline
           </button>
         ) : null}
       </div>
-      <p className="font-serif text-[0.98rem] leading-relaxed text-ink">
+      <p className="text-[0.98rem] leading-relaxed text-ink">
         {brief.sentences.map((x, i) => (
           <span key={i}>
             {x.text}
@@ -85,7 +85,7 @@ export function BriefCard({ s, f, baseline }: { s: Startup; f: Founder; baseline
               return (
                 <li key={r.title}>
                   {r.url ? <SourceLink url={r.url}>{r.title}</SourceLink> : r.title}
-                  {fr?.label ? <span className={`ml-2 text-xs ${fr.label === "new" ? "rounded-full bg-accent-soft px-1.5 text-accent" : "text-ink-3"}`}>{fr.label}</span> : null}
+                  {fr?.label ? <span className={`ml-2 text-xs ${fr.label === "new" ? "rounded-full bg-accent-soft px-1.5 text-accent-text" : "text-ink-3"}`}>{fr.label}</span> : null}
                 </li>
               );
             })}
@@ -112,7 +112,7 @@ export function PasteCard({ f }: { f: Founder }) {
   const current = saved?.[0];
 
   return (
-    <section aria-labelledby="paste-h" className="rounded-lg border border-rule bg-sheet p-5">
+    <section aria-labelledby="paste-h" className="rounded-xl border border-rule bg-sheet p-5">
       <h2 id="paste-h" className="text-base font-semibold">
         Paste {f.name.split(" ")[0]}'s profile
       </h2>

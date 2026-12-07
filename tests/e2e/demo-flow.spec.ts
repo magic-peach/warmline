@@ -1,6 +1,6 @@
 import { expect, test } from "@playwright/test";
 
-// The whole flow with the demo profile: facts -> ranked people -> draft -> test send -> tracker.
+// The whole flow with the demo profile: background review -> matches -> founder page -> compose -> test send -> outreach.
 test("demo profile to a test send", async ({ page }) => {
   page.on("console", (m) => m.type() === "error" && console.log("BROWSER:", m.text()));
   page.on("pageerror", (e) => console.log("PAGEERROR:", e.message));
@@ -15,13 +15,25 @@ test("demo profile to a test send", async ({ page }) => {
 
   await page.getByLabel("Your email (test sends go here)").fill("ananya.demo@example.com");
 
-  await page.getByRole("link", { name: "Find people" }).first().click();
-  await expect(page.getByRole("heading", { name: "People worth writing to" })).toBeVisible();
+  await page.getByRole("link", { name: "See your matches" }).click();
+  await expect(page.getByRole("heading", { name: "Matches", level: 1 })).toBeVisible();
   const first = page.getByRole("list", { name: "Ranked founders" }).locator("> li").first();
   await expect(first).toContainText(/You and .+ both|is in|where you are/);
-  await first.getByRole("button", { name: "Write email" }).click();
+  // The evidence thread names both sides.
+  await expect(first.locator(".thread")).toContainText("You");
+  await expect(first.locator(".thread")).toContainText("Them");
 
-  await expect(page).toHaveURL(/\/review\?f=/, { timeout: 20_000 });
+  // Filters live in the URL.
+  await page.getByRole("button", { name: "Hiring engineers now" }).click();
+  await expect(page).toHaveURL(/hiring=1/);
+  await page.getByRole("button", { name: "Clear filters" }).first().click();
+
+  // Founder page, then compose from there.
+  await first.getByRole("link", { name: "Profile" }).click();
+  await expect(page.getByRole("heading", { name: /^Brief on/ })).toBeVisible();
+  await page.getByRole("button", { name: "Write email" }).click();
+
+  await expect(page).toHaveURL(/\/compose\?f=/, { timeout: 20_000 });
   await expect(page.getByText("Every sentence is backed by a fact")).toBeVisible();
   await expect(page.getByText(/of 120 words/)).toBeVisible();
 
@@ -42,6 +54,6 @@ test("demo profile to a test send", async ({ page }) => {
   await page.getByRole("button", { name: "Send test to me" }).click();
   await expect(page.getByRole("status").filter({ hasText: "Test mode: delivered to" })).toContainText(/not to /, { timeout: 30_000 });
 
-  await page.getByRole("link", { name: "Track outreach" }).click();
+  await page.getByRole("link", { name: "Outreach" }).click();
   await expect(page.getByRole("region", { name: "Sent (test)" })).toContainText("Follow up");
 });

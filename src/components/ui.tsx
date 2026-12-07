@@ -5,7 +5,7 @@ import type { EmailStatus } from "@/lib/types";
 
 type Variant = "primary" | "secondary" | "quiet" | "danger";
 const variants: Record<Variant, string> = {
-  primary: "bg-accent text-accent-ink hover:brightness-110 border border-accent",
+  primary: "bg-ink text-paper border border-ink hover:bg-ink-2 hover:border-ink-2",
   secondary: "bg-sheet text-ink border border-rule hover:border-ink-3",
   quiet: "text-ink-2 hover:text-ink hover:bg-sheet-2 border border-transparent",
   danger: "text-flag border border-transparent hover:bg-flag-soft",
@@ -15,7 +15,7 @@ export function Button({ variant = "secondary", className = "", ...p }: Componen
   return (
     <button
       {...p}
-      className={`inline-flex items-center justify-center gap-2 rounded-md px-3.5 py-2 text-sm font-medium transition-[filter,background-color,border-color] disabled:cursor-not-allowed disabled:opacity-50 ${variants[variant]} ${className}`}
+      className={`inline-flex items-center justify-center gap-2 rounded-md px-3.5 py-2 text-sm font-medium transition-[background-color,border-color,color] disabled:cursor-not-allowed disabled:opacity-50 ${variants[variant]} ${className}`}
     />
   );
 }
@@ -34,7 +34,7 @@ export function Chip({ children, tone = "plain", title }: { children: ReactNode;
     good: "bg-good-soft text-good",
     warn: "bg-warn-soft text-warn",
     flag: "bg-flag-soft text-flag",
-    accent: "bg-accent-soft text-accent",
+    accent: "bg-accent-soft text-accent-text",
   }[tone];
   return (
     <span title={title} className={`inline-flex items-center gap-1 rounded px-1.5 py-0.5 text-xs font-medium whitespace-nowrap ${t}`}>
@@ -48,7 +48,7 @@ const EMAIL_LABEL: Record<EmailStatus, { label: string; tone: "good" | "warn" | 
   verified: { label: "Verified", tone: "good", mark: "●", help: "The mail server accepted it and the domain is not catch-all." },
   likely: { label: "Likely", tone: "warn", mark: "◐", help: "Pattern learned from a real address at this domain, and the domain receives mail. Not SMTP-verified." },
   listed: { label: "Listed (unverified)", tone: "plain", mark: "◌", help: "A community list gives this address. It passed syntax, MX and company-domain checks, but nobody has verified it." },
-  unknown: { label: "Unverified guess", tone: "plain", mark: "○", help: "Most common pattern for the domain; no address at the domain to learn from, no SMTP check possible." },
+  unknown: { label: "Masked guess", tone: "plain", mark: "○", help: "Shown masked. Most common pattern for the domain; no address at the domain to learn from, no SMTP check possible." },
   invalid: { label: "Undeliverable", tone: "flag", mark: "×", help: "The domain has no mail server, or the address was rejected." },
   not_checked: { label: "Not checked", tone: "plain", mark: "–", help: "The email pipeline has not run for this founder." },
 };
@@ -64,6 +64,7 @@ export function EmailStatusChip({ status, confidence }: { status: EmailStatus; c
   );
 }
 export const emailHelp = (s: EmailStatus) => EMAIL_LABEL[s].help;
+export const emailLabel = (s: EmailStatus) => EMAIL_LABEL[s].label;
 
 /** A small disclosure that shows where a fact came from. Opens on click or keyboard. */
 export function Provenance({ label, children, className = "" }: { label: ReactNode; children: ReactNode; className?: string }) {
@@ -113,7 +114,7 @@ export function SourceLink({ url, children }: { url: string; children?: ReactNod
 export function Empty({ title, children, action }: { title: string; children?: ReactNode; action?: ReactNode }) {
   return (
     <div className="mx-auto max-w-md py-16 text-center">
-      <p className="font-serif text-xl text-ink">{title}</p>
+      <p className="text-xl font-semibold tracking-tight text-ink">{title}</p>
       {children ? <div className="mt-2 text-sm leading-relaxed text-ink-2">{children}</div> : null}
       {action ? <div className="mt-6 flex justify-center gap-3">{action}</div> : null}
     </div>
@@ -124,13 +125,13 @@ export function Skeleton({ className = "" }: { className?: string }) {
   return <div aria-hidden className={`skeleton ${className}`} />;
 }
 
-export function PageHead({ step, title, children, actions }: { step?: string; title: string; children?: ReactNode; actions?: ReactNode }) {
+/** Page heading. `step` is accepted for old callers but no longer shown: no eyebrow labels. */
+export function PageHead({ title, children, actions }: { step?: string; title: string; children?: ReactNode; actions?: ReactNode }) {
   return (
-    <header className="mb-8 flex flex-wrap items-end justify-between gap-4 border-b border-rule pb-6">
+    <header className="mb-8 flex flex-wrap items-end justify-between gap-4 pb-2">
       <div className="max-w-2xl">
-        {step ? <p className="mb-1 text-sm text-ink-3">{step}</p> : null}
-        <h1 className="font-serif text-2xl leading-tight text-ink sm:text-3xl">{title}</h1>
-        {children ? <div className="mt-3 text-base leading-relaxed text-ink-2">{children}</div> : null}
+        <h1 className="text-2xl font-semibold leading-tight tracking-[-0.015em] text-ink sm:text-3xl">{title}</h1>
+        {children ? <div className="mt-3 text-base leading-relaxed text-pretty text-ink-2">{children}</div> : null}
       </div>
       {actions ? <div className="flex flex-wrap gap-2">{actions}</div> : null}
     </header>

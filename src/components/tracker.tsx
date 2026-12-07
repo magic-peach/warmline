@@ -84,7 +84,7 @@ export function Tracker() {
   if (!loaded)
     return (
       <div>
-        <PageHead step="Step 4 of 4" title="Track outreach" />
+        <PageHead title="Outreach" />
         <Skeleton className="h-80" />
       </div>
     );
@@ -93,8 +93,8 @@ export function Tracker() {
   if (rows.length === 0)
     return (
       <div>
-        <PageHead step="Step 4 of 4" title="Track outreach" />
-        <Empty title="Nothing to track yet" action={<ButtonLink href="/people" variant="primary">Find people</ButtonLink>}>
+        <PageHead title="Outreach" />
+        <Empty title="Nothing to track yet" action={<ButtonLink href="/matches" variant="primary">See your matches</ButtonLink>}>
           Each email you draft lands here. Move it along by hand as things happen; Warmline doesn't track opens.
         </Empty>
       </div>
@@ -118,8 +118,7 @@ export function Tracker() {
   return (
     <div>
       <PageHead
-        step="Step 4 of 4"
-        title="Track outreach"
+        title="Outreach"
         actions={
           <>
             <Button variant="quiet" onClick={exportCsv}>
@@ -137,7 +136,7 @@ export function Tracker() {
         Move people along by hand when something happens. There's no open or click tracking: no pixels in your emails.
       </PageHead>
 
-      <dl className="mb-8 grid grid-cols-2 gap-px overflow-hidden rounded-lg border border-rule bg-rule sm:grid-cols-4">
+      <dl className="mb-8 grid grid-cols-2 gap-px overflow-hidden rounded-xl border border-rule bg-rule sm:grid-cols-4">
         {[
           { k: "In progress", v: rows.filter((r) => r.stage !== "closed").length },
           { k: "Test-sent", v: sentEver },
@@ -146,7 +145,7 @@ export function Tracker() {
         ].map((s) => (
           <div key={s.k} className="bg-sheet px-4 py-3">
             <dt className="text-xs text-ink-3">{s.k}</dt>
-            <dd className={`font-serif text-2xl tabular-nums ${s.flag ? "text-accent" : "text-ink"}`}>{s.v}</dd>
+            <dd className={`text-2xl font-semibold tabular-nums ${s.flag ? "text-warn" : "text-ink"}`}>{s.v}</dd>
           </div>
         ))}
       </dl>
@@ -188,7 +187,7 @@ export function Tracker() {
           ))}
         </div>
       ) : (
-        <div className="overflow-x-auto rounded-lg border border-rule">
+        <div className="overflow-x-auto rounded-xl border border-rule">
           <table className="w-full min-w-[44rem] bg-sheet text-sm">
             <thead className="text-left text-xs text-ink-3">
               <tr className="border-b border-rule">
@@ -211,7 +210,7 @@ export function Tracker() {
                   <td className="px-4 py-2.5">
                     <StageSelect r={r} />
                   </td>
-                  <td className={`px-4 py-2.5 tabular-nums ${isOverdue(r, now) ? "font-medium text-accent" : "text-ink-2"}`}>{r.followUpDue ? `${fmtDate(r.followUpDue)}${isOverdue(r, now) ? ", overdue" : ""}` : "–"}</td>
+                  <td className={`px-4 py-2.5 tabular-nums ${isOverdue(r, now) ? "font-medium text-warn" : "text-ink-2"}`}>{r.followUpDue ? `${fmtDate(r.followUpDue)}${isOverdue(r, now) ? ", overdue" : ""}` : "–"}</td>
                   <td className="px-4 py-2.5 text-ink-2">{fmtDate(r.events.at(-1)?.at)}</td>
                   <td className="px-4 py-2.5">
                     <Notes r={r} />
@@ -274,11 +273,11 @@ function Card({ r, now }: { r: Row; now: number }) {
   const late = isOverdue(r, now);
   return (
     <li draggable onDragStart={(e) => e.dataTransfer.setData("text/plain", r.id)} className={`rounded-md border bg-sheet p-3 text-sm shadow-sm ${late ? "border-accent" : "border-rule"}`}>
-      <Link href={`/review?f=${encodeURIComponent(r.founderId)}`} className="font-medium text-ink hover:underline">
+      <Link href={`/compose?f=${encodeURIComponent(r.founderId)}`} className="font-medium text-ink hover:underline">
         {r.name}
       </Link>
       <p className="text-xs text-ink-3">{r.startup}</p>
-      {r.followUpDue ? <p className={`mt-1.5 text-xs ${late ? "font-medium text-accent" : "text-ink-2"}`}>{late ? "Follow-up overdue since" : "Follow up"} {fmtDate(r.followUpDue)}</p> : null}
+      {r.followUpDue ? <p className={`mt-1.5 text-xs ${late ? "font-medium text-warn" : "text-ink-2"}`}>{late ? "Follow-up overdue since" : "Follow up"} {fmtDate(r.followUpDue)}</p> : null}
       {r.plan ? (
         <p className="mt-1 text-xs text-ink-3">
           {r.plan.stoppedAt ? `Follow-ups stopped: ${r.plan.stopReason}` : `Follow-ups: ${r.plan.steps.map((s) => `day ${s.day}${s.done ? " ✓" : ""}`).join(", ")}`}

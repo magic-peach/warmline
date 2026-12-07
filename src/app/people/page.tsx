@@ -1,7 +1,6 @@
-import { People } from "@/components/people";
+import { redirect } from "next/navigation";
 
-export const metadata = { title: "Find people · Warmline" };
-
+// Old address, kept so bookmarks and the README keep working.
 export default function Page() {
-  return <People />;
+  redirect("/matches");
 }

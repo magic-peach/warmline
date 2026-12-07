@@ -122,7 +122,7 @@ Matching uses `all-MiniLM-L6-v2` via transformers.js (23 MB, in the browser), wi
 
 The pipeline ran on 7 Dec 2026 on 146 founders: everyone at hiring startups, plus founders a community list gives an address for. The steps are public pages first, then the list's address as an unverified claim, then pattern inference, syntax, MX over DNS-over-HTTPS, and provider. An SMTP probe runs only if port 25 is open; it wasn't, so nothing is marked verified.
 
-| Public | Verified | Likely | Listed (unverified) | Unverified guess | Invalid | Team inbox on the company's site |
+| Public | Verified | Likely | Listed (unverified) | Masked guess | Invalid | Team inbox on the company's site |
 |---|---|---|---|---|---|---|
 | 9 | 0 | 4 | 4 | 129 | 0 | 112 (+10 only on a list) |
 

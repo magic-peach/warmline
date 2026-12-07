@@ -26,7 +26,7 @@ export function IntrosCard(props: { s: Startup; f: Founder; startups: Startup[];
   };
 
   return (
-    <section aria-labelledby="intros-h" className="rounded-lg border border-rule bg-sheet p-5">
+    <section aria-labelledby="intros-h" className="rounded-xl border border-rule bg-sheet p-5">
       <h2 id="intros-h" className="text-base font-semibold">
         Warm intros to {f.name.split(" ")[0]}
       </h2>

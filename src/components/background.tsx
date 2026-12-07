@@ -133,9 +133,8 @@ export function Background() {
   return (
     <div>
       <PageHead
-        step="Step 1 of 4"
         title="Start with what's true about you"
-        actions={hasFacts ? <ButtonLink href="/people" variant="primary">Find people</ButtonLink> : undefined}
+        actions={hasFacts ? <ButtonLink href="/matches" variant="primary">See your matches</ButtonLink> : undefined}
       >
         Add your CV. Warmline pulls out your schools, companies, skills and interests, and shows the line each one came from. Emails are written only from these facts, so check them.
       </PageHead>
@@ -156,7 +155,7 @@ export function Background() {
           className={`flex min-h-44 flex-col justify-between rounded-lg border border-dashed p-6 transition-colors ${drag ? "border-accent bg-accent-soft" : "border-rule bg-sheet"}`}
         >
           <div>
-            <p className="font-serif text-lg text-ink">Drop your CV here</p>
+            <p className="text-lg font-semibold tracking-tight text-ink">Drop your CV here</p>
             <p className="mt-1 text-sm text-ink-2">PDF or plain text. It's read in this browser and stored here only, never uploaded.</p>
           </div>
           <div className="mt-5 flex flex-wrap items-center gap-3">
@@ -174,8 +173,8 @@ export function Background() {
             LinkedIn: use your own profile PDF or your data export (ZIP or Positions, Education, Skills CSVs). Facts are added to the list without duplicates, each with its file and line. Nothing is fetched from LinkedIn.
           </p>
         </div>
-        <div className="flex flex-col gap-3 rounded-lg border border-rule bg-sheet p-6">
-          <p className="font-serif text-lg text-ink">No CV to hand?</p>
+        <div className="flex flex-col gap-3 rounded-xl border border-rule bg-sheet p-6">
+          <p className="text-lg font-semibold tracking-tight text-ink">No CV to hand?</p>
           <p className="text-sm text-ink-2">Try the whole flow with a sample profile (a fictional final-year student), or type your background in.</p>
           <div className="mt-auto flex flex-wrap gap-2">
             <Button onClick={() => run(DEMO_CV, "demo-cv.txt", "demo")} disabled={Boolean(stage)} data-testid="use-demo">
@@ -227,9 +226,9 @@ export function Background() {
 
 function FactList({ facts }: { facts: UserFact[] }) {
   if (facts.length === 0)
-    return <p className="rounded-lg border border-rule bg-sheet p-5 text-sm text-ink-2">No facts yet. Add a CV, use the demo profile, or add facts one by one below.</p>;
+    return <p className="rounded-xl border border-rule bg-sheet p-5 text-sm text-ink-2">No facts yet. Add a CV, use the demo profile, or add facts one by one below.</p>;
   return (
-    <dl className="divide-y divide-rule rounded-lg border border-rule bg-sheet">
+    <dl className="divide-y divide-rule rounded-xl border border-rule bg-sheet">
       {KIND_ORDER.filter((k) => facts.some((f) => f.kind === k)).map((k) => (
         <div key={k} className="grid gap-2 px-5 py-4 sm:grid-cols-[8rem_1fr]">
           <dt className="text-sm text-ink-3">{KIND_LABEL[k]}</dt>
@@ -273,7 +272,7 @@ function FactItem({ fact }: { fact: UserFact }) {
         ) : (
           <>
             <span className="block text-ink-3">{fact.origin.type === "file" ? `${fact.origin.file}, line ${fact.origin.line}` : `${fact.origin.type === "demo" ? "Demo CV" : "Your CV"}, line ${fact.origin.line}`}</span>
-            <span className="mt-1 block font-serif text-sm text-ink">“{fact.origin.text}”</span>
+            <span className="mt-1 block text-sm text-ink">“{fact.origin.text}”</span>
             <span className="mt-1 block text-ink-3">Found by {fact.by === "rules" ? "rules" : fact.by === "user" ? "you" : fact.by === "ollama" ? "qwen2.5:7b, then checked against the line" : "the in-browser model, then checked against the line"}.</span>
           </>
         )}

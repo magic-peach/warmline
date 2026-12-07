@@ -25,7 +25,7 @@ export function ReplyPanel({ founder, startup, book, userName, outreach }: { fou
   const answerOk = check ? check.sentences.every((s) => s.ok) : false;
 
   return (
-    <section aria-labelledby="reply-h" className="mt-8 rounded-lg border border-rule bg-sheet p-4">
+    <section aria-labelledby="reply-h" className="mt-8 rounded-xl border border-rule bg-sheet p-4">
       <h2 id="reply-h" className="text-base font-semibold">
         Got a reply? Paste it here
       </h2>
@@ -36,7 +36,7 @@ export function ReplyPanel({ founder, startup, book, userName, outreach }: { fou
         <ul className="mt-3 space-y-1 text-sm">
           {logged.map((r) => (
             <li key={r.id} className="flex flex-wrap items-baseline gap-2">
-              <span className="rounded-full bg-accent-soft px-2 text-xs text-accent">{INTENT_LABEL[r.intent]}</span>
+              <span className="rounded-full bg-sheet-2 px-2 text-xs text-ink">{INTENT_LABEL[r.intent]}</span>
               <span className="text-ink-2">{fmtDate(r.at)}</span>
               <span className="text-xs text-ink-3">because: {r.why}</span>
               <button type="button" className="text-xs text-ink-3 underline" onClick={() => db.replies.delete(r.id)}>
@@ -65,7 +65,7 @@ export function ReplyPanel({ founder, startup, book, userName, outreach }: { fou
       {result ? (
         <div className="mt-3 space-y-2 text-sm" aria-live="polite">
           <p>
-            <span className="rounded-full bg-accent-soft px-2 py-0.5 text-accent">{INTENT_LABEL[result.intent]}</span>{" "}
+            <span className="rounded-full bg-sheet-2 px-2 py-0.5 text-ink">{INTENT_LABEL[result.intent]}</span>{" "}
             <span className="text-ink-2">because of {result.why.map((w) => `“${w}”`).join(", ")}</span> <span className="text-xs text-ink-3">({result.by === "rules" ? "rules" : result.by})</span>
           </p>
           <p className="text-ink-2">Next: {nextStep(result, text, 0).step}</p>

@@ -52,7 +52,7 @@ The pipeline is in `scripts/emails/`. I ran it on 7 Dec 2026 on 146 founders at 
 | **Verified** | The mail server accepted the address *and* the domain is not catch-all. Never set without an SMTP acceptance. |
 | **Likely** | The pattern was learned from a real address at the domain, and the domain has MX. |
 | **Listed (unverified)** | A community list gives the address, and it passes syntax, MX and company-domain checks. Confidence is 50%, or 35% if it contradicts a pattern seen on the company's pages. |
-| **Unverified guess** (unknown) | The most common pattern, MX ok, no evidence. |
+| **Masked guess** (unknown) | The most common pattern, MX ok, no evidence. |
 | **Invalid** | No MX record, or the address was rejected. |
 
 **Results, 146 founders, 7 Dec 2026:**
@@ -63,7 +63,7 @@ The pipeline is in `scripts/emails/`. I ran it on 7 Dec 2026 on 146 founders at 
 | Verified | 0 (no SMTP probing possible from this network) |
 | Likely | 4 |
 | Listed (unverified) | 4 |
-| Unverified guess | 129 |
+| Masked guess | 129 |
 | Invalid | 0 |
 
 - **Mail providers:** Google Workspace 137, Microsoft 365 8, Zoho 1.
