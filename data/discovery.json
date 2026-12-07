@@ -1,0 +1,3832 @@
+{
+ "generated_at": "2026-12-07T08:33:30.508Z",
+ "note": "Community lists used for discovery only. Every kept company was re-checked against a primary public source (its YC page, or its own website naming a founder); nothing from the lists is used as a fact. Listed personal addresses are masked; team inboxes are shown.",
+ "lists": [
+  "StartupsMap: Bengaluru AI & Agentic AI Startups 2026",
+  "StartupsMap: Bengaluru AI & Agentic AI Startups 2026 (website not confirmed tab)",
+  "StartupsMap: Bangalore Startups Contacts"
+ ],
+ "rows": 160,
+ "candidates": 156,
+ "tally": {
+  "already in the database": 41,
+  "kept": 14,
+  "dropped: the company's site couldn't be read": 7,
+  "dropped: excluded sector": 6,
+  "dropped: no listed founder named on": 31,
+  "dropped: the YC page at https": 1,
+  "dropped: YC company that fails the selection rule": 22,
+  "dropped: the company's own site doesn't mention India or Bengaluru": 16,
+  "dropped: the list names no founder to confirm": 11,
+  "dropped: no website in the list, and none found on a primary source": 3,
+  "dropped: not early stage": 3,
+  "dropped: no software signal on the company's own site": 1
+ },
+ "candidates_detail": [
+  {
+   "name": "100x",
+   "domain": "100x.bot",
+   "lists": [
+    "ai"
+   ],
+   "founders_listed": 2,
+   "outcome": "already in the database",
+   "reason": "matches 100x",
+   "primary_url": null,
+   "existing_id": "100x",
+   "emails": []
+  },
+  {
+   "name": "Adalat AI",
+   "domain": "adalat.ai",
+   "lists": [
+    "ai"
+   ],
+   "founders_listed": 2,
+   "outcome": "already in the database",
+   "reason": "matches Adalat AI",
+   "primary_url": null,
+   "existing_id": "adalat-ai",
+   "emails": [
+    {
+     "display": "support@adalat.ai",
+     "kind": "team inbox",
+     "domain_matches_company": true,
+     "syntax_ok": true,
+     "origin": "StartupsMap community list"
+    }
+   ]
+  },
+  {
+   "name": "Adopt AI",
+   "domain": "adopt.ai",
+   "lists": [
+    "ai"
+   ],
+   "founders_listed": 3,
+   "outcome": "kept",
+   "reason": "3 listed founders named on the company's own site, which mentions India",
+   "primary_url": "https://adopt.ai",
+   "pages": [
+    {
+     "url": "https://www.adopt.ai/",
+     "result": "read"
+    },
+    {
+     "url": "https://www.adopt.ai/about-us",
+     "result": "read"
+    },
+    {
+     "url": "https://adopt.ai/team",
+     "result": "HTTP 404"
+    },
+    {
+     "url": "https://adopt.ai/company",
+     "result": "HTTP 404"
+    },
+    {
+     "url": "https://adopt.ai/our-team",
+     "result": "HTTP 404"
+    }
+   ],
+   "founders_confirmed": 3,
+   "emails": [
+    {
+     "display": "info@adopt.ai",
+     "kind": "team inbox",
+     "domain_matches_company": true,
+     "syntax_ok": true,
+     "origin": "StartupsMap community list"
+    }
+   ]
+  },
+  {
+   "name": "Adya AI",
+   "domain": "adya.ai",
+   "lists": [
+    "ai"
+   ],
+   "founders_listed": 3,
+   "outcome": "dropped",
+   "reason": "the company's site couldn't be read (robots.txt disallows)",
+   "primary_url": "https://adya.ai",
+   "pages": [
+    {
+     "url": "https://adya.ai",
+     "result": "robots.txt disallows"
+    },
+    {
+     "url": "https://adya.ai/about",
+     "result": "robots.txt disallows"
+    },
+    {
+     "url": "https://adya.ai/about-us",
+     "result": "robots.txt disallows"
+    },
+    {
+     "url": "https://adya.ai/team",
+     "result": "robots.txt disallows"
+    },
+    {
+     "url": "https://adya.ai/company",
+     "result": "robots.txt disallows"
+    },
+    {
+     "url": "https://adya.ai/our-team",
+     "result": "robots.txt disallows"
+    }
+   ]
+  },
+  {
+   "name": "Agrani Labs",
+   "domain": "agranilabs.com",
+   "lists": [
+    "ai"
+   ],
+   "founders_listed": 4,
+   "outcome": "dropped",
+   "reason": "excluded sector (Hardware: the list's category is \"AI Semiconductors\")",
+   "primary_url": "https://agranilabs.com"
+  },
+  {
+   "name": "Aina (Project Mirage)",
+   "domain": "projectmirage.ai",
+   "lists": [
+    "ai"
+   ],
+   "founders_listed": 1,
+   "outcome": "dropped",
+   "reason": "excluded sector (Hardware: the list's category is \"AI Hardware / Agents\")",
+   "primary_url": "https://projectmirage.ai"
+  },
+  {
+   "name": "AiroClip",
+   "domain": "airoclip.com",
+   "lists": [
+    "ai"
+   ],
+   "founders_listed": 2,
+   "outcome": "dropped",
+   "reason": "no listed founder named on 1 page of the company's own site",
+   "primary_url": "https://airoclip.com",
+   "pages": [
+    {
+     "url": "https://airoclip.com/",
+     "result": "read"
+    },
+    {
+     "url": "https://airoclip.com/about",
+     "result": "HTTP 404"
+    },
+    {
+     "url": "https://airoclip.com/about-us",
+     "result": "HTTP 404"
+    },
+    {
+     "url": "https://airoclip.com/team",
+     "result": "HTTP 404"
+    },
+    {
+     "url": "https://airoclip.com/company",
+     "result": "HTTP 404"
+    },
+    {
+     "url": "https://airoclip.com/our-team",
+     "result": "HTTP 404"
+    }
+   ]
+  },
+  {
+   "name": "Angoor AI",
+   "domain": "angoor.ai",
+   "lists": [
+    "ai"
+   ],
+   "founders_listed": 3,
+   "outcome": "kept",
+   "reason": "3 listed founders named on the company's own site, which mentions India",
+   "primary_url": "https://angoor.ai",
+   "pages": [
+    {
+     "url": "https://angoor.ai/",
+     "result": "read"
+    },
+    {
+     "url": "https://angoor.ai/about",
+     "result": "HTTP 404"
+    },
+    {
+     "url": "https://angoor.ai/about-us",
+     "result": "HTTP 404"
+    },
+    {
+     "url": "https://angoor.ai/team",
+     "result": "HTTP 404"
+    },
+    {
+     "url": "https://angoor.ai/company",
+     "result": "HTTP 404"
+    },
+    {
+     "url": "https://angoor.ai/our-team",
+     "result": "HTTP 404"
+    }
+   ],
+   "founders_confirmed": 3,
+   "emails": []
+  },
+  {
+   "name": "Arrowhead",
+   "domain": "arrowhead.ai",
+   "lists": [
+    "ai"
+   ],
+   "founders_listed": 2,
+   "outcome": "kept",
+   "reason": "2 listed founders named on the company's own site, which mentions India",
+   "primary_url": "https://arrowhead.ai",
+   "pages": [
+    {
+     "url": "https://arrowhead.ai/",
+     "result": "read"
+    },
+    {
+     "url": "https://arrowhead.ai/about",
+     "result": "HTTP 404"
+    },
+    {
+     "url": "https://arrowhead.ai/about-us",
+     "result": "read"
+    },
+    {
+     "url": "https://arrowhead.ai/team",
+     "result": "HTTP 404"
+    },
+    {
+     "url": "https://arrowhead.ai/company",
+     "result": "HTTP 404"
+    },
+    {
+     "url": "https://arrowhead.ai/our-team",
+     "result": "HTTP 404"
+    }
+   ],
+   "founders_confirmed": 2,
+   "emails": [
+    {
+     "display": "sales@arrowhead.ai",
+     "kind": "team inbox",
+     "domain_matches_company": true,
+     "syntax_ok": true,
+     "origin": "StartupsMap community list"
+    }
+   ]
+  },
+  {
+   "name": "Atomicwork",
+   "domain": "atomicwork.com",
+   "lists": [
+    "ai"
+   ],
+   "founders_listed": 3,
+   "outcome": "kept",
+   "reason": "3 listed founders named on the company's own site, which mentions India",
+   "primary_url": "https://atomicwork.com",
+   "pages": [
+    {
+     "url": "https://www.atomicwork.com/",
+     "result": "read"
+    },
+    {
+     "url": "https://atomicwork.com/about",
+     "result": "HTTP 404"
+    },
+    {
+     "url": "https://atomicwork.com/about-us",
+     "result": "HTTP 404"
+    },
+    {
+     "url": "https://atomicwork.com/team",
+     "result": "HTTP 404"
+    },
+    {
+     "url": "https://www.atomicwork.com/company/about",
+     "result": "read"
+    },
+    {
+     "url": "https://atomicwork.com/our-team",
+     "result": "HTTP 404"
+    }
+   ],
+   "founders_confirmed": 3,
+   "emails": []
+  },
+  {
+   "name": "August AI",
+   "domain": "meetaugust.ai",
+   "lists": [
+    "ai"
+   ],
+   "founders_listed": 1,
+   "outcome": "dropped",
+   "reason": "excluded sector (Consumer Health Services: the list's category is \"Health AI\")",
+   "primary_url": "https://meetaugust.ai"
+  },
+  {
+   "name": "BentoLabs AI",
+   "domain": "bentolabs.ai",
+   "lists": [
+    "contacts"
+   ],
+   "founders_listed": 2,
+   "outcome": "dropped",
+   "reason": "the YC page at https://www.ycombinator.com/companies/bentolabs-ai is a different company (tagohealth.com)",
+   "primary_url": "https://www.ycombinator.com/companies/bentolabs-ai"
+  },
+  {
+   "name": "BharatX",
+   "domain": "bharatx.tech",
+   "lists": [
+    "contacts"
+   ],
+   "founders_listed": 4,
+   "outcome": "dropped",
+   "reason": "YC company that fails the selection rule: status Acquired",
+   "primary_url": "https://www.ycombinator.com/companies/bharatx"
+  },
+  {
+   "name": "BLUE",
+   "domain": null,
+   "lists": [
+    "ai-needs-check"
+   ],
+   "founders_listed": 4,
+   "outcome": "dropped",
+   "reason": "YC company that fails the selection rule: YC lists the location as San Francisco, CA, USA",
+   "primary_url": "https://www.ycombinator.com/companies/blue"
+  },
+  {
+   "name": "Bolna",
+   "domain": "bolna.ai",
+   "lists": [
+    "ai"
+   ],
+   "founders_listed": 2,
+   "outcome": "already in the database",
+   "reason": "matches Bolna AI",
+   "primary_url": null,
+   "existing_id": "bolna-ai",
+   "emails": []
+  },
+  {
+   "name": "Cardboard",
+   "domain": "cardboard.ai",
+   "lists": [
+    "contacts"
+   ],
+   "founders_listed": 2,
+   "outcome": "already in the database",
+   "reason": "matches Cardboard",
+   "primary_url": null,
+   "existing_id": "cardboard",
+   "emails": [
+    {
+     "display": "founders@cardboard.ai",
+     "kind": "team inbox",
+     "domain_matches_company": true,
+     "syntax_ok": true,
+     "origin": "StartupsMap community list"
+    }
+   ]
+  },
+  {
+   "name": "CheqUPI",
+   "domain": "cheq.money",
+   "lists": [
+    "contacts"
+   ],
+   "founders_listed": 2,
+   "outcome": "dropped",
+   "reason": "YC company that fails the selection rule: status Acquired",
+   "primary_url": "https://www.ycombinator.com/companies/chequpi"
+  },
+  {
+   "name": "Clueso",
+   "domain": "clueso.io",
+   "lists": [
+    "contacts"
+   ],
+   "founders_listed": 3,
+   "outcome": "already in the database",
+   "reason": "matches Clueso",
+   "primary_url": null,
+   "existing_id": "clueso",
+   "emails": [
+    {
+     "display": "founders@clueso.io",
+     "kind": "team inbox",
+     "domain_matches_company": true,
+     "syntax_ok": true,
+     "origin": "StartupsMap community list"
+    }
+   ]
+  },
+  {
+   "name": "CodeKarma",
+   "domain": "codekarma.ai",
+   "lists": [
+    "ai"
+   ],
+   "founders_listed": 1,
+   "outcome": "kept",
+   "reason": "1 listed founder named on the company's own site, which mentions India",
+   "primary_url": "https://codekarma.ai",
+   "pages": [
+    {
+     "url": "https://codekarma.ai/",
+     "result": "read"
+    },
+    {
+     "url": "https://codekarma.ai/about/",
+     "result": "read"
+    },
+    {
+     "url": "https://codekarma.ai/about-us",
+     "result": "HTTP 404"
+    },
+    {
+     "url": "https://codekarma.ai/team",
+     "result": "HTTP 404"
+    },
+    {
+     "url": "https://codekarma.ai/company",
+     "result": "HTTP 404"
+    },
+    {
+     "url": "https://codekarma.ai/our-team",
+     "result": "HTTP 404"
+    }
+   ],
+   "founders_confirmed": 1,
+   "emails": [
+    {
+     "display": "info@codekarma.ai",
+     "kind": "team inbox",
+     "domain_matches_company": true,
+     "syntax_ok": true,
+     "origin": "StartupsMap community list"
+    }
+   ]
+  },
+  {
+   "name": "Codingal",
+   "domain": "codingal.com",
+   "lists": [
+    "contacts"
+   ],
+   "founders_listed": 2,
+   "outcome": "dropped",
+   "reason": "YC company that fails the selection rule: no software tag (Education, Education, eLearning, Edtech)",
+   "primary_url": "https://www.ycombinator.com/companies/codingal"
+  },
+  {
+   "name": "Companion Labs",
+   "domain": "companionlabs.in",
+   "lists": [
+    "ai"
+   ],
+   "founders_listed": 2,
+   "outcome": "dropped",
+   "reason": "no listed founder named on 1 page of the company's own site",
+   "primary_url": "https://companionlabs.in",
+   "pages": [
+    {
+     "url": "https://companionlabs.in/",
+     "result": "read"
+    },
+    {
+     "url": "https://companionlabs.in/about",
+     "result": "HTTP 404"
+    },
+    {
+     "url": "https://companionlabs.in/about-us",
+     "result": "HTTP 404"
+    },
+    {
+     "url": "https://companionlabs.in/team",
+     "result": "HTTP 404"
+    },
+    {
+     "url": "https://companionlabs.in/company",
+     "result": "HTTP 404"
+    },
+    {
+     "url": "https://companionlabs.in/our-team",
+     "result": "HTTP 404"
+    }
+   ]
+  },
+  {
+   "name": "Composio",
+   "domain": "composio.dev",
+   "lists": [
+    "ai"
+   ],
+   "founders_listed": 2,
+   "outcome": "dropped",
+   "reason": "no listed founder named on 1 page of the company's own site",
+   "primary_url": "https://composio.dev",
+   "pages": [
+    {
+     "url": "https://composio.dev/",
+     "result": "read"
+    },
+    {
+     "url": "https://composio.dev/about",
+     "result": "HTTP 404"
+    },
+    {
+     "url": "https://composio.dev/about-us",
+     "result": "HTTP 404"
+    },
+    {
+     "url": "https://composio.dev/team",
+     "result": "HTTP 404"
+    },
+    {
+     "url": "https://composio.dev/company",
+     "result": "HTTP 404"
+    },
+    {
+     "url": "https://composio.dev/our-team",
+     "result": "HTTP 404"
+    }
+   ]
+  },
+  {
+   "name": "CompUp",
+   "domain": "compup.io",
+   "lists": [
+    "contacts"
+   ],
+   "founders_listed": 3,
+   "outcome": "already in the database",
+   "reason": "matches CompUp",
+   "primary_url": null,
+   "existing_id": "compup",
+   "emails": [
+    {
+     "display": "support@compup.io",
+     "kind": "team inbox",
+     "domain_matches_company": true,
+     "syntax_ok": true,
+     "origin": "StartupsMap community list"
+    }
+   ]
+  },
+  {
+   "name": "Coreworks (Legend)",
+   "domain": "uselegend.ai",
+   "lists": [
+    "ai"
+   ],
+   "founders_listed": 2,
+   "outcome": "dropped",
+   "reason": "no listed founder named on 1 page of the company's own site",
+   "primary_url": "https://uselegend.ai",
+   "pages": [
+    {
+     "url": "https://uselegend.ai/",
+     "result": "read"
+    },
+    {
+     "url": "https://uselegend.ai/about",
+     "result": "HTTP 404"
+    },
+    {
+     "url": "https://uselegend.ai/about-us",
+     "result": "HTTP 404"
+    },
+    {
+     "url": "https://uselegend.ai/team",
+     "result": "HTTP 404"
+    },
+    {
+     "url": "https://uselegend.ai/company",
+     "result": "HTTP 404"
+    },
+    {
+     "url": "https://uselegend.ai/our-team",
+     "result": "HTTP 404"
+    }
+   ]
+  },
+  {
+   "name": "Coulomb AI",
+   "domain": "coulomb.ai",
+   "lists": [
+    "contacts"
+   ],
+   "founders_listed": 1,
+   "outcome": "already in the database",
+   "reason": "matches Coulomb AI",
+   "primary_url": null,
+   "existing_id": "coulomb-ai",
+   "emails": [
+    {
+     "display": "info@coulomb.ai",
+     "kind": "team inbox",
+     "domain_matches_company": true,
+     "syntax_ok": true,
+     "origin": "StartupsMap community list"
+    }
+   ]
+  },
+  {
+   "name": "Coupl",
+   "domain": "coupl.money",
+   "lists": [
+    "contacts"
+   ],
+   "founders_listed": 1,
+   "outcome": "already in the database",
+   "reason": "matches Coupl",
+   "primary_url": null,
+   "existing_id": "coupl",
+   "emails": [
+    {
+     "display": "hello@coupl.money",
+     "kind": "team inbox",
+     "domain_matches_company": true,
+     "syntax_ok": true,
+     "origin": "StartupsMap community list"
+    }
+   ]
+  },
+  {
+   "name": "CraftifAI",
+   "domain": "craftifai.com",
+   "lists": [
+    "ai"
+   ],
+   "founders_listed": 2,
+   "outcome": "dropped",
+   "reason": "the company's own site doesn't mention India or Bengaluru",
+   "primary_url": "https://craftifai.com",
+   "pages": [
+    {
+     "url": "https://craftifai.com/",
+     "result": "read"
+    }
+   ]
+  },
+  {
+   "name": "Dashverse (Dashtoon)",
+   "domain": "dashverse.ai",
+   "lists": [
+    "ai"
+   ],
+   "founders_listed": 3,
+   "outcome": "dropped",
+   "reason": "no listed founder named on 1 page of the company's own site",
+   "primary_url": "https://dashverse.ai",
+   "pages": [
+    {
+     "url": "https://dashverse.ai/",
+     "result": "read"
+    },
+    {
+     "url": "https://dashverse.ai/about",
+     "result": "HTTP 404"
+    },
+    {
+     "url": "https://dashverse.ai/about-us",
+     "result": "HTTP 404"
+    },
+    {
+     "url": "https://dashverse.ai/team",
+     "result": "HTTP 404"
+    },
+    {
+     "url": "https://dashverse.ai/company",
+     "result": "HTTP 404"
+    },
+    {
+     "url": "https://dashverse.ai/our-team",
+     "result": "HTTP 404"
+    }
+   ]
+  },
+  {
+   "name": "DecoverAI",
+   "domain": "decover.ai",
+   "lists": [
+    "ai"
+   ],
+   "founders_listed": 0,
+   "outcome": "dropped",
+   "reason": "the list names no founder to confirm",
+   "primary_url": "https://decover.ai"
+  },
+  {
+   "name": "Desible.ai",
+   "domain": "desible.ai",
+   "lists": [
+    "ai"
+   ],
+   "founders_listed": 1,
+   "outcome": "kept",
+   "reason": "1 listed founder named on the company's own site, which mentions India",
+   "primary_url": "https://desible.ai",
+   "pages": [
+    {
+     "url": "https://desible.ai/",
+     "result": "read"
+    },
+    {
+     "url": "https://desible.ai/about",
+     "result": "HTTP 404"
+    },
+    {
+     "url": "https://desible.ai/about-us",
+     "result": "HTTP 404"
+    },
+    {
+     "url": "https://desible.ai/team",
+     "result": "HTTP 404"
+    },
+    {
+     "url": "https://desible.ai/company",
+     "result": "read"
+    },
+    {
+     "url": "https://desible.ai/our-team",
+     "result": "HTTP 404"
+    }
+   ],
+   "founders_confirmed": 1,
+   "emails": [
+    {
+     "display": "contact@desible.ai",
+     "kind": "team inbox",
+     "domain_matches_company": true,
+     "syntax_ok": true,
+     "origin": "StartupsMap community list"
+    }
+   ]
+  },
+  {
+   "name": "Dialflo",
+   "domain": "dialflo.ai",
+   "lists": [
+    "ai"
+   ],
+   "founders_listed": 1,
+   "outcome": "kept",
+   "reason": "1 listed founder named on the company's own site, which mentions India",
+   "primary_url": "https://dialflo.ai",
+   "pages": [
+    {
+     "url": "https://dialflo.ai/",
+     "result": "read"
+    },
+    {
+     "url": "https://dialflo.ai/about",
+     "result": "read"
+    },
+    {
+     "url": "https://dialflo.ai/about-us",
+     "result": "HTTP 404"
+    },
+    {
+     "url": "https://dialflo.ai/team",
+     "result": "HTTP 404"
+    },
+    {
+     "url": "https://dialflo.ai/company",
+     "result": "HTTP 404"
+    },
+    {
+     "url": "https://dialflo.ai/our-team",
+     "result": "HTTP 404"
+    }
+   ],
+   "founders_confirmed": 1,
+   "emails": [
+    {
+     "display": "a••••••@dialflo.ai",
+     "kind": "a founder's (masked)",
+     "domain_matches_company": true,
+     "syntax_ok": true,
+     "origin": "StartupsMap community list"
+    }
+   ]
+  },
+  {
+   "name": "DocVita",
+   "domain": "docvita.com",
+   "lists": [
+    "contacts"
+   ],
+   "founders_listed": 1,
+   "outcome": "dropped",
+   "reason": "YC company that fails the selection rule: excluded tag Consumer Health Services",
+   "primary_url": "https://www.ycombinator.com/companies/docvita"
+  },
+  {
+   "name": "DrDroid",
+   "domain": "drdroid.io",
+   "lists": [
+    "contacts"
+   ],
+   "founders_listed": 2,
+   "outcome": "already in the database",
+   "reason": "matches DrDroid",
+   "primary_url": null,
+   "existing_id": "drdroid",
+   "emails": [
+    {
+     "display": "founders@drdroid.io",
+     "kind": "team inbox",
+     "domain_matches_company": true,
+     "syntax_ok": true,
+     "origin": "StartupsMap community list"
+    }
+   ]
+  },
+  {
+   "name": "Efficient Computation (Perseus)",
+   "domain": "ecomp.so",
+   "lists": [
+    "ai"
+   ],
+   "founders_listed": 1,
+   "outcome": "already in the database",
+   "reason": "matches Efficient Computation Inc.",
+   "primary_url": null,
+   "existing_id": "efficient-computation-inc",
+   "emails": [
+    {
+     "display": "s••••••@ecomp.so",
+     "kind": "a founder's (masked)",
+     "domain_matches_company": true,
+     "syntax_ok": true,
+     "origin": "StartupsMap community list"
+    }
+   ]
+  },
+  {
+   "name": "Emergent",
+   "domain": "emergent.sh",
+   "lists": [
+    "ai"
+   ],
+   "founders_listed": 2,
+   "outcome": "dropped",
+   "reason": "YC company that fails the selection rule: YC lists the location as San Francisco, CA, USA",
+   "primary_url": "https://www.ycombinator.com/companies/emergent"
+  },
+  {
+   "name": "Explorex",
+   "domain": "explorex.co",
+   "lists": [
+    "contacts"
+   ],
+   "founders_listed": 2,
+   "outcome": "dropped",
+   "reason": "YC company that fails the selection rule: no software tag (Consumer, Marketplace, Consumer)",
+   "primary_url": "https://www.ycombinator.com/companies/explorex"
+  },
+  {
+   "name": "FamPay",
+   "domain": "fampay.in",
+   "lists": [
+    "contacts"
+   ],
+   "founders_listed": 2,
+   "outcome": "already in the database",
+   "reason": "matches FamPay",
+   "primary_url": null,
+   "existing_id": "fampay",
+   "emails": [
+    {
+     "display": "hello@fampay.in",
+     "kind": "team inbox",
+     "domain_matches_company": true,
+     "syntax_ok": true,
+     "origin": "StartupsMap community list"
+    }
+   ]
+  },
+  {
+   "name": "farmtheory",
+   "domain": "farmtheory.in",
+   "lists": [
+    "contacts"
+   ],
+   "founders_listed": 2,
+   "outcome": "already in the database",
+   "reason": "matches farmtheory",
+   "primary_url": null,
+   "existing_id": "farmtheory",
+   "emails": [
+    {
+     "display": "hello@farmtheory.in",
+     "kind": "team inbox",
+     "domain_matches_company": true,
+     "syntax_ok": true,
+     "origin": "StartupsMap community list"
+    }
+   ]
+  },
+  {
+   "name": "Fenmo AI",
+   "domain": "fenmo.ai",
+   "lists": [
+    "ai-needs-check"
+   ],
+   "founders_listed": 2,
+   "outcome": "dropped",
+   "reason": "the company's site couldn't be read (HTTP 404)",
+   "primary_url": "https://fenmo.ai",
+   "pages": [
+    {
+     "url": "https://fenmo.ai",
+     "result": "HTTP 404"
+    }
+   ]
+  },
+  {
+   "name": "Flash.co",
+   "domain": "flash.co",
+   "lists": [
+    "ai-needs-check"
+   ],
+   "founders_listed": 1,
+   "outcome": "dropped",
+   "reason": "the company's site couldn't be read (HTTP 403)",
+   "primary_url": "https://flash.co",
+   "pages": [
+    {
+     "url": "https://flash.co",
+     "result": "HTTP 403"
+    }
+   ]
+  },
+  {
+   "name": "FlatX",
+   "domain": "flatx.co",
+   "lists": [
+    "contacts"
+   ],
+   "founders_listed": 2,
+   "outcome": "dropped",
+   "reason": "YC company that fails the selection rule: excluded tag Real Estate",
+   "primary_url": "https://www.ycombinator.com/companies/flatx"
+  },
+  {
+   "name": "Floworks",
+   "domain": "floworks.ai",
+   "lists": [
+    "ai",
+    "contacts"
+   ],
+   "founders_listed": 2,
+   "outcome": "already in the database",
+   "reason": "matches Floworks",
+   "primary_url": null,
+   "existing_id": "floworks",
+   "emails": [
+    {
+     "display": "business@floworks.ai",
+     "kind": "team inbox",
+     "domain_matches_company": true,
+     "syntax_ok": true,
+     "origin": "StartupsMap community list"
+    }
+   ]
+  },
+  {
+   "name": "Flux Auto",
+   "domain": "fluxauto.xyz",
+   "lists": [
+    "contacts"
+   ],
+   "founders_listed": 1,
+   "outcome": "dropped",
+   "reason": "YC company that fails the selection rule: excluded tag Hard Tech",
+   "primary_url": "https://www.ycombinator.com/companies/flux-auto"
+  },
+  {
+   "name": "FrontPage",
+   "domain": "front.page",
+   "lists": [
+    "contacts"
+   ],
+   "founders_listed": 1,
+   "outcome": "already in the database",
+   "reason": "matches FrontPage",
+   "primary_url": null,
+   "existing_id": "frontpage",
+   "emails": [
+    {
+     "display": "contact@front.page",
+     "kind": "team inbox",
+     "domain_matches_company": true,
+     "syntax_ok": true,
+     "origin": "StartupsMap community list"
+    }
+   ]
+  },
+  {
+   "name": "General Autonomy",
+   "domain": null,
+   "lists": [
+    "ai-needs-check"
+   ],
+   "founders_listed": 2,
+   "outcome": "dropped",
+   "reason": "no website in the list, and none found on a primary source",
+   "primary_url": null
+  },
+  {
+   "name": "Gullak Money",
+   "domain": "gullak.money",
+   "lists": [
+    "contacts"
+   ],
+   "founders_listed": 1,
+   "outcome": "already in the database",
+   "reason": "matches Gullak Money",
+   "primary_url": null,
+   "existing_id": "gullak-money",
+   "emails": [
+    {
+     "display": "support@gullak.money",
+     "kind": "team inbox",
+     "domain_matches_company": true,
+     "syntax_ok": true,
+     "origin": "StartupsMap community list"
+    }
+   ]
+  },
+  {
+   "name": "Gushwork",
+   "domain": "gushwork.ai",
+   "lists": [
+    "ai"
+   ],
+   "founders_listed": 0,
+   "outcome": "dropped",
+   "reason": "the list names no founder to confirm",
+   "primary_url": "https://gushwork.ai"
+  },
+  {
+   "name": "H2LooP",
+   "domain": "h2loop.ai",
+   "lists": [
+    "ai"
+   ],
+   "founders_listed": 2,
+   "outcome": "dropped",
+   "reason": "no listed founder named on 2 pages of the company's own site",
+   "primary_url": "https://h2loop.ai",
+   "pages": [
+    {
+     "url": "https://h2loop.ai/",
+     "result": "read"
+    },
+    {
+     "url": "https://h2loop.ai/about-us",
+     "result": "read"
+    }
+   ]
+  },
+  {
+   "name": "HireBound",
+   "domain": "hirebound.io",
+   "lists": [
+    "ai"
+   ],
+   "founders_listed": 2,
+   "outcome": "dropped",
+   "reason": "the company's own site doesn't mention India or Bengaluru",
+   "primary_url": "https://hirebound.io",
+   "pages": [
+    {
+     "url": "https://www.hirebound.io/",
+     "result": "read"
+    },
+    {
+     "url": "https://www.hirebound.io/about",
+     "result": "read"
+    },
+    {
+     "url": "https://hirebound.io/about-us",
+     "result": "HTTP 404"
+    },
+    {
+     "url": "https://hirebound.io/team",
+     "result": "HTTP 404"
+    },
+    {
+     "url": "https://hirebound.io/company",
+     "result": "HTTP 404"
+    },
+    {
+     "url": "https://hirebound.io/our-team",
+     "result": "HTTP 404"
+    }
+   ]
+  },
+  {
+   "name": "Infinity",
+   "domain": "infinityapp.in",
+   "lists": [
+    "contacts"
+   ],
+   "founders_listed": 2,
+   "outcome": "already in the database",
+   "reason": "matches Infinity",
+   "primary_url": null,
+   "existing_id": "infinity",
+   "emails": [
+    {
+     "display": "s•••••@infinityapp.in",
+     "kind": "a founder's (masked)",
+     "domain_matches_company": true,
+     "syntax_ok": true,
+     "origin": "StartupsMap community list"
+    }
+   ]
+  },
+  {
+   "name": "Inito",
+   "domain": "inito.com",
+   "lists": [
+    "contacts"
+   ],
+   "founders_listed": 2,
+   "outcome": "dropped",
+   "reason": "YC company that fails the selection rule: no software tag (Healthcare, Fertility Tech, Health Tech, Digital Health, Women's Health)",
+   "primary_url": "https://www.ycombinator.com/companies/inito"
+  },
+  {
+   "name": "Ivy Homes",
+   "domain": "ivy.homes",
+   "lists": [
+    "contacts"
+   ],
+   "founders_listed": 1,
+   "outcome": "dropped",
+   "reason": "YC company that fails the selection rule: no software tag (Real Estate and Construction, Proptech)",
+   "primary_url": "https://www.ycombinator.com/companies/ivy-homes"
+  },
+  {
+   "name": "Jhana.ai",
+   "domain": "jhana.ai",
+   "lists": [
+    "ai"
+   ],
+   "founders_listed": 0,
+   "outcome": "dropped",
+   "reason": "the list names no founder to confirm",
+   "primary_url": "https://jhana.ai"
+  },
+  {
+   "name": "Jurisphere",
+   "domain": "jurisphere.ai",
+   "lists": [
+    "ai"
+   ],
+   "founders_listed": 3,
+   "outcome": "dropped",
+   "reason": "the company's own site doesn't mention India or Bengaluru",
+   "primary_url": "https://jurisphere.ai",
+   "pages": [
+    {
+     "url": "https://www.jurisphere.ai/",
+     "result": "read"
+    },
+    {
+     "url": "https://www.jurisphere.ai/about/",
+     "result": "read"
+    },
+    {
+     "url": "https://jurisphere.ai/about-us",
+     "result": "HTTP 404"
+    },
+    {
+     "url": "https://jurisphere.ai/team",
+     "result": "HTTP 404"
+    },
+    {
+     "url": "https://jurisphere.ai/company",
+     "result": "HTTP 404"
+    },
+    {
+     "url": "https://jurisphere.ai/our-team",
+     "result": "HTTP 404"
+    }
+   ]
+  },
+  {
+   "name": "Kailash Labs",
+   "domain": "kailashlabs.com",
+   "lists": [
+    "contacts"
+   ],
+   "founders_listed": 1,
+   "outcome": "already in the database",
+   "reason": "matches Kailash Labs",
+   "primary_url": null,
+   "existing_id": "kailash-labs",
+   "emails": [
+    {
+     "display": "s••••••@nemostation.com",
+     "kind": "a founder's (masked)",
+     "domain_matches_company": false,
+     "syntax_ok": true,
+     "origin": "StartupsMap community list"
+    }
+   ]
+  },
+  {
+   "name": "Karbon Card",
+   "domain": "karboncard.com",
+   "lists": [
+    "contacts"
+   ],
+   "founders_listed": 1,
+   "outcome": "dropped",
+   "reason": "YC company that fails the selection rule: stage Growth, not Early",
+   "primary_url": "https://www.ycombinator.com/companies/karbon-card"
+  },
+  {
+   "name": "Karta AI",
+   "domain": "karta.ai",
+   "lists": [
+    "ai-needs-check"
+   ],
+   "founders_listed": 2,
+   "outcome": "dropped",
+   "reason": "the company's site couldn't be read (HTTP ENOTFOUND)",
+   "primary_url": "https://karta.ai",
+   "pages": [
+    {
+     "url": "https://karta.ai",
+     "result": "HTTP ENOTFOUND"
+    }
+   ]
+  },
+  {
+   "name": "Kello",
+   "domain": "kello.ai",
+   "lists": [
+    "ai"
+   ],
+   "founders_listed": 2,
+   "outcome": "kept",
+   "reason": "2 listed founders named on the company's own site, which mentions India",
+   "primary_url": "https://kello.ai",
+   "pages": [
+    {
+     "url": "https://kello.ai/",
+     "result": "read"
+    },
+    {
+     "url": "https://kello.ai/about",
+     "result": "read"
+    },
+    {
+     "url": "https://kello.ai/?next_path=%2Fabout-us",
+     "result": "read"
+    },
+    {
+     "url": "https://kello.ai/?next_path=%2Fteam",
+     "result": "read"
+    },
+    {
+     "url": "https://kello.ai/?next_path=%2Fcompany",
+     "result": "read"
+    },
+    {
+     "url": "https://kello.ai/?next_path=%2Four-team",
+     "result": "read"
+    }
+   ],
+   "founders_confirmed": 2,
+   "emails": [
+    {
+     "display": "careers@kello.ai",
+     "kind": "team inbox",
+     "domain_matches_company": true,
+     "syntax_ok": true,
+     "origin": "StartupsMap community list"
+    }
+   ]
+  },
+  {
+   "name": "Khatabook",
+   "domain": "khatabook.com",
+   "lists": [
+    "contacts"
+   ],
+   "founders_listed": 1,
+   "outcome": "dropped",
+   "reason": "YC company that fails the selection rule: stage Growth, not Early",
+   "primary_url": "https://www.ycombinator.com/companies/khatabook"
+  },
+  {
+   "name": "Kily",
+   "domain": "kily.ai",
+   "lists": [
+    "ai"
+   ],
+   "founders_listed": 3,
+   "outcome": "dropped",
+   "reason": "no listed founder named on 1 page of the company's own site",
+   "primary_url": "https://kily.ai",
+   "pages": [
+    {
+     "url": "https://www.kily.ai/",
+     "result": "read"
+    },
+    {
+     "url": "https://kily.ai/about",
+     "result": "HTTP 404"
+    },
+    {
+     "url": "https://kily.ai/about-us",
+     "result": "HTTP 404"
+    },
+    {
+     "url": "https://kily.ai/team",
+     "result": "HTTP 404"
+    },
+    {
+     "url": "https://kily.ai/company",
+     "result": "HTTP 404"
+    },
+    {
+     "url": "https://kily.ai/our-team",
+     "result": "HTTP 404"
+    }
+   ]
+  },
+  {
+   "name": "Koshex",
+   "domain": "koshex.com",
+   "lists": [
+    "contacts"
+   ],
+   "founders_listed": 2,
+   "outcome": "already in the database",
+   "reason": "matches Koshex",
+   "primary_url": null,
+   "existing_id": "koshex",
+   "emails": [
+    {
+     "display": "k•••@koshex.com",
+     "kind": "other address (masked)",
+     "domain_matches_company": true,
+     "syntax_ok": true,
+     "origin": "StartupsMap community list"
+    }
+   ]
+  },
+  {
+   "name": "Kris@Work",
+   "domain": "kriswork.ai",
+   "lists": [
+    "ai-needs-check"
+   ],
+   "founders_listed": 2,
+   "outcome": "dropped",
+   "reason": "the company's site couldn't be read (HTTP ENOTFOUND)",
+   "primary_url": "https://kriswork.ai",
+   "pages": [
+    {
+     "url": "https://kriswork.ai",
+     "result": "HTTP ENOTFOUND"
+    }
+   ]
+  },
+  {
+   "name": "Kusho AI",
+   "domain": "kusho.ai",
+   "lists": [
+    "ai"
+   ],
+   "founders_listed": 2,
+   "outcome": "dropped",
+   "reason": "no listed founder named on 1 page of the company's own site",
+   "primary_url": "https://kusho.ai",
+   "pages": [
+    {
+     "url": "https://kusho.ai/",
+     "result": "read"
+    },
+    {
+     "url": "https://kusho.ai/about",
+     "result": "HTTP 404"
+    },
+    {
+     "url": "https://kusho.ai/about-us",
+     "result": "HTTP 404"
+    },
+    {
+     "url": "https://kusho.ai/team",
+     "result": "HTTP 404"
+    },
+    {
+     "url": "https://kusho.ai/company",
+     "result": "HTTP 404"
+    },
+    {
+     "url": "https://kusho.ai/our-team",
+     "result": "HTTP 404"
+    }
+   ]
+  },
+  {
+   "name": "Lab0",
+   "domain": "lab0.ai",
+   "lists": [
+    "ai"
+   ],
+   "founders_listed": 3,
+   "outcome": "already in the database",
+   "reason": "matches Lab0",
+   "primary_url": null,
+   "existing_id": "lab0",
+   "emails": [
+    {
+     "display": "founders@lab0.ai",
+     "kind": "team inbox",
+     "domain_matches_company": true,
+     "syntax_ok": true,
+     "origin": "StartupsMap community list"
+    }
+   ]
+  },
+  {
+   "name": "LatentForce",
+   "domain": "latentforce.ai",
+   "lists": [
+    "ai"
+   ],
+   "founders_listed": 0,
+   "outcome": "dropped",
+   "reason": "the list names no founder to confirm",
+   "primary_url": "https://latentforce.ai"
+  },
+  {
+   "name": "Lucio",
+   "domain": "lucioai.com",
+   "lists": [
+    "ai"
+   ],
+   "founders_listed": 2,
+   "outcome": "dropped",
+   "reason": "no listed founder named on 1 page of the company's own site",
+   "primary_url": "https://lucioai.com",
+   "pages": [
+    {
+     "url": "https://www.lucioai.com/",
+     "result": "read"
+    },
+    {
+     "url": "https://lucioai.com/about",
+     "result": "HTTP 404"
+    },
+    {
+     "url": "https://lucioai.com/about-us",
+     "result": "HTTP 404"
+    },
+    {
+     "url": "https://lucioai.com/team",
+     "result": "HTTP 404"
+    },
+    {
+     "url": "https://lucioai.com/company",
+     "result": "HTTP 404"
+    },
+    {
+     "url": "https://lucioai.com/our-team",
+     "result": "HTTP 404"
+    }
+   ]
+  },
+  {
+   "name": "Lyzr",
+   "domain": "lyzr.ai",
+   "lists": [
+    "ai"
+   ],
+   "founders_listed": 2,
+   "outcome": "kept",
+   "reason": "2 listed founders named on the company's own site, which mentions India",
+   "primary_url": "https://lyzr.ai",
+   "pages": [
+    {
+     "url": "https://www.lyzr.ai/",
+     "result": "read"
+    },
+    {
+     "url": "https://www.lyzr.ai/about-us/",
+     "result": "read"
+    },
+    {
+     "url": "https://lyzr.ai/team",
+     "result": "HTTP 404"
+    },
+    {
+     "url": "https://www.lyzr.ai/agent-tracker/",
+     "result": "read"
+    },
+    {
+     "url": "https://lyzr.ai/our-team",
+     "result": "HTTP 404"
+    }
+   ],
+   "founders_confirmed": 2,
+   "emails": []
+  },
+  {
+   "name": "M (Curious Digital)",
+   "domain": null,
+   "lists": [
+    "ai-needs-check"
+   ],
+   "founders_listed": 2,
+   "outcome": "dropped",
+   "reason": "no website in the list, and none found on a primary source",
+   "primary_url": null
+  },
+  {
+   "name": "Magicroll AI",
+   "domain": "magicroll.ai",
+   "lists": [
+    "ai"
+   ],
+   "founders_listed": 3,
+   "outcome": "dropped",
+   "reason": "no listed founder named on 1 page of the company's own site",
+   "primary_url": "https://magicroll.ai",
+   "pages": [
+    {
+     "url": "https://magicroll.ai/",
+     "result": "read"
+    },
+    {
+     "url": "https://magicroll.ai/about",
+     "result": "HTTP 404"
+    },
+    {
+     "url": "https://magicroll.ai/about-us",
+     "result": "HTTP 404"
+    },
+    {
+     "url": "https://magicroll.ai/team",
+     "result": "HTTP 404"
+    },
+    {
+     "url": "https://magicroll.ai/company",
+     "result": "HTTP 404"
+    },
+    {
+     "url": "https://magicroll.ai/our-team",
+     "result": "HTTP 404"
+    }
+   ]
+  },
+  {
+   "name": "Maieutic Semiconductors",
+   "domain": "maieutic.ai",
+   "lists": [
+    "ai-needs-check"
+   ],
+   "founders_listed": 4,
+   "outcome": "dropped",
+   "reason": "the company's site couldn't be read (HTTP ETIMEDOUT)",
+   "primary_url": "https://maieutic.ai",
+   "pages": [
+    {
+     "url": "https://maieutic.ai",
+     "result": "HTTP ETIMEDOUT"
+    }
+   ]
+  },
+  {
+   "name": "marketfeed",
+   "domain": "marketfeed.com",
+   "lists": [
+    "contacts"
+   ],
+   "founders_listed": 2,
+   "outcome": "already in the database",
+   "reason": "matches marketfeed",
+   "primary_url": null,
+   "existing_id": "marketfeed",
+   "emails": [
+    {
+     "display": "support@marketfeed.com",
+     "kind": "team inbox",
+     "domain_matches_company": true,
+     "syntax_ok": true,
+     "origin": "StartupsMap community list"
+    }
+   ]
+  },
+  {
+   "name": "Matters.AI",
+   "domain": "matters.ai",
+   "lists": [
+    "ai"
+   ],
+   "founders_listed": 2,
+   "outcome": "kept",
+   "reason": "2 listed founders named on the company's own site, which mentions India",
+   "primary_url": "https://matters.ai",
+   "pages": [
+    {
+     "url": "https://www.matters.ai/",
+     "result": "read"
+    },
+    {
+     "url": "https://matters.ai/about",
+     "result": "HTTP 404"
+    },
+    {
+     "url": "https://www.matters.ai/about-us",
+     "result": "read"
+    },
+    {
+     "url": "https://matters.ai/team",
+     "result": "HTTP 404"
+    },
+    {
+     "url": "https://matters.ai/company",
+     "result": "HTTP 404"
+    },
+    {
+     "url": "https://matters.ai/our-team",
+     "result": "HTTP 404"
+    }
+   ],
+   "founders_confirmed": 2,
+   "emails": [
+    {
+     "display": "hello@matters.ai",
+     "kind": "team inbox",
+     "domain_matches_company": true,
+     "syntax_ok": true,
+     "origin": "StartupsMap community list"
+    }
+   ]
+  },
+  {
+   "name": "Maya Labs",
+   "domain": "mayalabs.io",
+   "lists": [
+    "contacts"
+   ],
+   "founders_listed": 2,
+   "outcome": "already in the database",
+   "reason": "matches Maya Labs",
+   "primary_url": null,
+   "existing_id": "maya-labs",
+   "emails": [
+    {
+     "display": "founders@mayalabs.io",
+     "kind": "team inbox",
+     "domain_matches_company": true,
+     "syntax_ok": true,
+     "origin": "StartupsMap community list"
+    }
+   ]
+  },
+  {
+   "name": "MeshDefend",
+   "domain": "meshdefend.ai",
+   "lists": [
+    "ai"
+   ],
+   "founders_listed": 2,
+   "outcome": "dropped",
+   "reason": "the company's own site doesn't mention India or Bengaluru",
+   "primary_url": "https://meshdefend.ai",
+   "pages": [
+    {
+     "url": "https://www.meshdefend.ai/",
+     "result": "read"
+    },
+    {
+     "url": "https://meshdefend.ai/about",
+     "result": "HTTP 404"
+    },
+    {
+     "url": "https://meshdefend.ai/about-us",
+     "result": "HTTP 404"
+    },
+    {
+     "url": "https://meshdefend.ai/team",
+     "result": "HTTP 404"
+    },
+    {
+     "url": "https://meshdefend.ai/company",
+     "result": "HTTP 404"
+    },
+    {
+     "url": "https://meshdefend.ai/our-team",
+     "result": "HTTP 404"
+    }
+   ]
+  },
+  {
+   "name": "Morphle Labs",
+   "domain": "morphlelabs.com",
+   "lists": [
+    "contacts"
+   ],
+   "founders_listed": 1,
+   "outcome": "dropped",
+   "reason": "YC company that fails the selection rule: excluded tag Hardware",
+   "primary_url": "https://www.ycombinator.com/companies/morphle-labs"
+  },
+  {
+   "name": "Mowito",
+   "domain": "mowito.ai",
+   "lists": [
+    "ai"
+   ],
+   "founders_listed": 0,
+   "outcome": "dropped",
+   "reason": "excluded sector (Hardware: the list's category is \"Physical AI / Robotics\")",
+   "primary_url": "https://mowito.ai"
+  },
+  {
+   "name": "Mudrex",
+   "domain": "mudrex.com",
+   "lists": [
+    "contacts"
+   ],
+   "founders_listed": 1,
+   "outcome": "dropped",
+   "reason": "YC company that fails the selection rule: stage Growth, not Early",
+   "primary_url": "https://www.ycombinator.com/companies/mudrex"
+  },
+  {
+   "name": "MySivi",
+   "domain": "mysivi.ai",
+   "lists": [
+    "ai-needs-check"
+   ],
+   "founders_listed": 3,
+   "outcome": "dropped",
+   "reason": "YC company that fails the selection rule: no software tag (Education, AI-Enhanced Learning, Education, eLearning, Consumer)",
+   "primary_url": "https://www.ycombinator.com/companies/mysivi"
+  },
+  {
+   "name": "Nava (formerly Kluisz.ai)",
+   "domain": "nava.com",
+   "lists": [
+    "ai"
+   ],
+   "founders_listed": 3,
+   "outcome": "dropped",
+   "reason": "the company's own site doesn't mention India or Bengaluru",
+   "primary_url": "https://nava.com",
+   "pages": [
+    {
+     "url": "https://nava.com/",
+     "result": "read"
+    },
+    {
+     "url": "https://nava.com/about",
+     "result": "HTTP 404"
+    },
+    {
+     "url": "https://nava.com/about-us",
+     "result": "read"
+    },
+    {
+     "url": "https://nava.com/team",
+     "result": "HTTP 404"
+    },
+    {
+     "url": "https://nava.com/company",
+     "result": "HTTP 404"
+    },
+    {
+     "url": "https://nava.com/our-team",
+     "result": "HTTP 404"
+    }
+   ]
+  },
+  {
+   "name": "NeuralKart",
+   "domain": "neuralkart.com",
+   "lists": [
+    "ai"
+   ],
+   "founders_listed": 0,
+   "outcome": "dropped",
+   "reason": "the list names no founder to confirm",
+   "primary_url": "https://neuralkart.com"
+  },
+  {
+   "name": "Nurix AI (NuPlay)",
+   "domain": "nurix.ai",
+   "lists": [
+    "ai"
+   ],
+   "founders_listed": 1,
+   "outcome": "dropped",
+   "reason": "the company's own site doesn't mention India or Bengaluru",
+   "primary_url": "https://nurix.ai",
+   "pages": [
+    {
+     "url": "https://www.nuplay.ai/",
+     "result": "read"
+    },
+    {
+     "url": "https://nurix.ai/about",
+     "result": "HTTP 404"
+    },
+    {
+     "url": "https://www.nuplay.ai/company",
+     "result": "read"
+    },
+    {
+     "url": "https://nurix.ai/team",
+     "result": "HTTP 404"
+    },
+    {
+     "url": "https://nurix.ai/our-team",
+     "result": "HTTP 404"
+    }
+   ]
+  },
+  {
+   "name": "Nyayanidhi",
+   "domain": "nyayanidhi.com",
+   "lists": [
+    "ai"
+   ],
+   "founders_listed": 3,
+   "outcome": "dropped",
+   "reason": "no listed founder named on 1 page of the company's own site",
+   "primary_url": "https://nyayanidhi.com",
+   "pages": [
+    {
+     "url": "https://www.nyayanidhi.com/",
+     "result": "read"
+    },
+    {
+     "url": "https://nyayanidhi.com/about",
+     "result": "HTTP 404"
+    },
+    {
+     "url": "https://nyayanidhi.com/about-us",
+     "result": "HTTP 404"
+    },
+    {
+     "url": "https://nyayanidhi.com/team",
+     "result": "HTTP 404"
+    },
+    {
+     "url": "https://nyayanidhi.com/company",
+     "result": "HTTP 404"
+    },
+    {
+     "url": "https://nyayanidhi.com/our-team",
+     "result": "HTTP 404"
+    }
+   ]
+  },
+  {
+   "name": "OkCredit",
+   "domain": "okcredit.in",
+   "lists": [
+    "contacts"
+   ],
+   "founders_listed": 3,
+   "outcome": "dropped",
+   "reason": "YC company that fails the selection rule: stage Growth, not Early",
+   "primary_url": "https://www.ycombinator.com/companies/okcredit"
+  },
+  {
+   "name": "Ola Krutrim",
+   "domain": "olakrutrim.com",
+   "lists": [
+    "ai"
+   ],
+   "founders_listed": 1,
+   "outcome": "dropped",
+   "reason": "not early stage (the list says \"$524M total\")",
+   "primary_url": "https://olakrutrim.com"
+  },
+  {
+   "name": "Onetab.ai",
+   "domain": "onetab.ai",
+   "lists": [
+    "ai"
+   ],
+   "founders_listed": 0,
+   "outcome": "dropped",
+   "reason": "the list names no founder to confirm",
+   "primary_url": "https://onetab.ai"
+  },
+  {
+   "name": "OnFinance AI",
+   "domain": "onfinance.ai",
+   "lists": [
+    "ai"
+   ],
+   "founders_listed": 2,
+   "outcome": "dropped",
+   "reason": "the company's own site doesn't mention India or Bengaluru",
+   "primary_url": "https://onfinance.ai",
+   "pages": [
+    {
+     "url": "https://onfinance.ai/",
+     "result": "read"
+    },
+    {
+     "url": "https://onfinance.ai/about",
+     "result": "HTTP 404"
+    },
+    {
+     "url": "https://onfinance.ai/about-us",
+     "result": "HTTP 404"
+    },
+    {
+     "url": "https://onfinance.ai/team",
+     "result": "HTTP 404"
+    },
+    {
+     "url": "https://onfinance.ai/company",
+     "result": "read"
+    },
+    {
+     "url": "https://onfinance.ai/our-team",
+     "result": "HTTP 404"
+    }
+   ]
+  },
+  {
+   "name": "Oolka",
+   "domain": "oolka.in",
+   "lists": [
+    "ai"
+   ],
+   "founders_listed": 1,
+   "outcome": "dropped",
+   "reason": "no listed founder named on 2 pages of the company's own site",
+   "primary_url": "https://oolka.in",
+   "pages": [
+    {
+     "url": "https://oolka.in/",
+     "result": "read"
+    },
+    {
+     "url": "https://oolka.in/about",
+     "result": "HTTP 404"
+    },
+    {
+     "url": "https://oolka.in/about-us",
+     "result": "read"
+    },
+    {
+     "url": "https://oolka.in/team",
+     "result": "HTTP 404"
+    },
+    {
+     "url": "https://oolka.in/company",
+     "result": "HTTP 404"
+    },
+    {
+     "url": "https://oolka.in/our-team",
+     "result": "HTTP 404"
+    }
+   ]
+  },
+  {
+   "name": "Oppex AI",
+   "domain": "oppex.ai",
+   "lists": [
+    "ai"
+   ],
+   "founders_listed": 2,
+   "outcome": "dropped",
+   "reason": "the company's own site doesn't mention India or Bengaluru",
+   "primary_url": "https://oppex.ai",
+   "pages": [
+    {
+     "url": "https://www.oppex.ai/",
+     "result": "read"
+    },
+    {
+     "url": "https://www.oppex.ai/about",
+     "result": "read"
+    },
+    {
+     "url": "https://oppex.ai/about-us",
+     "result": "HTTP 404"
+    },
+    {
+     "url": "https://oppex.ai/team",
+     "result": "HTTP 404"
+    },
+    {
+     "url": "https://oppex.ai/company",
+     "result": "HTTP 404"
+    },
+    {
+     "url": "https://oppex.ai/our-team",
+     "result": "HTTP 404"
+    }
+   ]
+  },
+  {
+   "name": "Origamis AI",
+   "domain": "origamis.ai",
+   "lists": [
+    "ai-needs-check"
+   ],
+   "founders_listed": 0,
+   "outcome": "dropped",
+   "reason": "the list names no founder to confirm",
+   "primary_url": "https://origamis.ai"
+  },
+  {
+   "name": "padho.ai",
+   "domain": "padho.ai",
+   "lists": [
+    "ai"
+   ],
+   "founders_listed": 1,
+   "outcome": "dropped",
+   "reason": "no listed founder named on 2 pages of the company's own site",
+   "primary_url": "https://padho.ai",
+   "pages": [
+    {
+     "url": "https://padho.ai/",
+     "result": "read"
+    },
+    {
+     "url": "https://padho.ai/about",
+     "result": "read"
+    },
+    {
+     "url": "https://padho.ai/about-us",
+     "result": "HTTP 404"
+    },
+    {
+     "url": "https://padho.ai/team",
+     "result": "HTTP 404"
+    },
+    {
+     "url": "https://padho.ai/company",
+     "result": "HTTP 404"
+    },
+    {
+     "url": "https://padho.ai/our-team",
+     "result": "HTTP 404"
+    }
+   ]
+  },
+  {
+   "name": "Perseus",
+   "domain": "perseus.computer",
+   "lists": [
+    "contacts"
+   ],
+   "founders_listed": 1,
+   "outcome": "already in the database",
+   "reason": "matches Efficient Computation Inc.",
+   "primary_url": null,
+   "existing_id": "efficient-computation-inc",
+   "emails": [
+    {
+     "display": "hello@perseus.computer",
+     "kind": "team inbox",
+     "domain_matches_company": false,
+     "syntax_ok": true,
+     "origin": "StartupsMap community list"
+    }
+   ]
+  },
+  {
+   "name": "Portkey",
+   "domain": "portkey.ai",
+   "lists": [
+    "ai"
+   ],
+   "founders_listed": 2,
+   "outcome": "dropped",
+   "reason": "no listed founder named on 1 page of the company's own site",
+   "primary_url": "https://portkey.ai",
+   "pages": [
+    {
+     "url": "https://portkey.ai/",
+     "result": "read"
+    },
+    {
+     "url": "https://portkey.ai/about",
+     "result": "HTTP 404"
+    },
+    {
+     "url": "https://portkey.ai/about-us",
+     "result": "HTTP 404"
+    },
+    {
+     "url": "https://portkey.ai/team",
+     "result": "HTTP 404"
+    },
+    {
+     "url": "https://portkey.ai/company",
+     "result": "HTTP 404"
+    },
+    {
+     "url": "https://portkey.ai/our-team",
+     "result": "HTTP 404"
+    }
+   ]
+  },
+  {
+   "name": "Posibl AI",
+   "domain": "posibl.ai",
+   "lists": [
+    "ai"
+   ],
+   "founders_listed": 1,
+   "outcome": "dropped",
+   "reason": "no listed founder named on 1 page of the company's own site",
+   "primary_url": "https://posibl.ai",
+   "pages": [
+    {
+     "url": "https://www.posibl.ai/",
+     "result": "read"
+    },
+    {
+     "url": "https://posibl.ai/about",
+     "result": "HTTP 404"
+    },
+    {
+     "url": "https://posibl.ai/about-us",
+     "result": "HTTP 404"
+    },
+    {
+     "url": "https://posibl.ai/team",
+     "result": "HTTP 404"
+    },
+    {
+     "url": "https://posibl.ai/company",
+     "result": "HTTP 404"
+    },
+    {
+     "url": "https://posibl.ai/our-team",
+     "result": "HTTP 404"
+    }
+   ]
+  },
+  {
+   "name": "Potpie AI",
+   "domain": "potpie.ai",
+   "lists": [
+    "ai"
+   ],
+   "founders_listed": 2,
+   "outcome": "dropped",
+   "reason": "no listed founder named on 1 page of the company's own site",
+   "primary_url": "https://potpie.ai",
+   "pages": [
+    {
+     "url": "https://potpie.ai/",
+     "result": "read"
+    },
+    {
+     "url": "https://potpie.ai/about",
+     "result": "HTTP 404"
+    },
+    {
+     "url": "https://potpie.ai/about-us",
+     "result": "HTTP 404"
+    },
+    {
+     "url": "https://potpie.ai/team",
+     "result": "HTTP 404"
+    },
+    {
+     "url": "https://potpie.ai/company",
+     "result": "HTTP 404"
+    },
+    {
+     "url": "https://potpie.ai/our-team",
+     "result": "HTTP 404"
+    }
+   ]
+  },
+  {
+   "name": "Pre6",
+   "domain": "pre6.ai",
+   "lists": [
+    "ai"
+   ],
+   "founders_listed": 2,
+   "outcome": "dropped",
+   "reason": "no listed founder named on 1 page of the company's own site",
+   "primary_url": "https://pre6.ai",
+   "pages": [
+    {
+     "url": "https://pre6.ai/",
+     "result": "read"
+    },
+    {
+     "url": "https://pre6.ai/about",
+     "result": "HTTP 404"
+    },
+    {
+     "url": "https://pre6.ai/about-us",
+     "result": "HTTP 404"
+    },
+    {
+     "url": "https://pre6.ai/team",
+     "result": "HTTP 404"
+    },
+    {
+     "url": "https://pre6.ai/company",
+     "result": "HTTP 404"
+    },
+    {
+     "url": "https://pre6.ai/our-team",
+     "result": "HTTP 404"
+    }
+   ]
+  },
+  {
+   "name": "Prodoc AI",
+   "domain": "prodoc.ai",
+   "lists": [
+    "ai"
+   ],
+   "founders_listed": 2,
+   "outcome": "kept",
+   "reason": "2 listed founders named on the company's own site, which mentions India",
+   "primary_url": "https://prodoc.ai",
+   "pages": [
+    {
+     "url": "https://prodoc.ai/",
+     "result": "read"
+    },
+    {
+     "url": "https://prodoc.ai/about",
+     "result": "read"
+    },
+    {
+     "url": "https://prodoc.ai/team",
+     "result": "read"
+    },
+    {
+     "url": "https://prodoc.ai/company",
+     "result": "HTTP 404"
+    },
+    {
+     "url": "https://prodoc.ai/our-team",
+     "result": "HTTP 404"
+    }
+   ],
+   "founders_confirmed": 2,
+   "emails": []
+  },
+  {
+   "name": "Profound",
+   "domain": "profound.me",
+   "lists": [
+    "ai"
+   ],
+   "founders_listed": 2,
+   "outcome": "dropped",
+   "reason": "no listed founder named on 1 page of the company's own site",
+   "primary_url": "https://profound.me",
+   "pages": [
+    {
+     "url": "https://profound.me/",
+     "result": "read"
+    },
+    {
+     "url": "https://profound.me/about",
+     "result": "HTTP 404"
+    },
+    {
+     "url": "https://profound.me/about-us",
+     "result": "HTTP 404"
+    },
+    {
+     "url": "https://profound.me/team",
+     "result": "HTTP 404"
+    },
+    {
+     "url": "https://profound.me/company",
+     "result": "HTTP 404"
+    },
+    {
+     "url": "https://profound.me/our-team",
+     "result": "HTTP 404"
+    }
+   ]
+  },
+  {
+   "name": "ProLearn",
+   "domain": null,
+   "lists": [
+    "ai-needs-check"
+   ],
+   "founders_listed": 1,
+   "outcome": "dropped",
+   "reason": "no website in the list, and none found on a primary source",
+   "primary_url": null
+  },
+  {
+   "name": "Quash",
+   "domain": "quashbugs.com",
+   "lists": [
+    "ai"
+   ],
+   "founders_listed": 0,
+   "outcome": "dropped",
+   "reason": "the list names no founder to confirm",
+   "primary_url": "https://quashbugs.com"
+  },
+  {
+   "name": "QwikBuild",
+   "domain": "qwikbuild.com",
+   "lists": [
+    "ai"
+   ],
+   "founders_listed": 1,
+   "outcome": "dropped",
+   "reason": "the company's own site doesn't mention India or Bengaluru",
+   "primary_url": "https://qwikbuild.com",
+   "pages": [
+    {
+     "url": "https://www.qwikbuild.com/",
+     "result": "read"
+    },
+    {
+     "url": "https://www.qwikbuild.com/about",
+     "result": "read"
+    },
+    {
+     "url": "https://qwikbuild.com/team",
+     "result": "HTTP 404"
+    },
+    {
+     "url": "https://qwikbuild.com/company",
+     "result": "HTTP 404"
+    },
+    {
+     "url": "https://qwikbuild.com/our-team",
+     "result": "HTTP 404"
+    }
+   ]
+  },
+  {
+   "name": "Raven",
+   "domain": "startraven.com",
+   "lists": [
+    "contacts"
+   ],
+   "founders_listed": 2,
+   "outcome": "already in the database",
+   "reason": "matches Raven",
+   "primary_url": null,
+   "existing_id": "raven",
+   "emails": [
+    {
+     "display": "founders@ravenapp.dev",
+     "kind": "team inbox",
+     "domain_matches_company": false,
+     "syntax_ok": true,
+     "origin": "StartupsMap community list"
+    }
+   ]
+  },
+  {
+   "name": "Redacto",
+   "domain": "redacto.ai",
+   "lists": [
+    "ai"
+   ],
+   "founders_listed": 2,
+   "outcome": "dropped",
+   "reason": "no listed founder named on 1 page of the company's own site",
+   "primary_url": "https://redacto.ai",
+   "pages": [
+    {
+     "url": "https://redacto.ai/",
+     "result": "read"
+    },
+    {
+     "url": "https://redacto.ai/about",
+     "result": "HTTP 404"
+    },
+    {
+     "url": "https://redacto.ai/about-us",
+     "result": "HTTP 404"
+    },
+    {
+     "url": "https://redacto.ai/team",
+     "result": "HTTP 404"
+    },
+    {
+     "url": "https://redacto.ai/company",
+     "result": "HTTP 404"
+    },
+    {
+     "url": "https://redacto.ai/our-team",
+     "result": "HTTP 404"
+    }
+   ]
+  },
+  {
+   "name": "Redapto",
+   "domain": "redapto.com",
+   "lists": [
+    "ai"
+   ],
+   "founders_listed": 2,
+   "outcome": "already in the database",
+   "reason": "matches Redapto",
+   "primary_url": null,
+   "existing_id": "redapto",
+   "emails": [
+    {
+     "display": "hello@redapto.com",
+     "kind": "team inbox",
+     "domain_matches_company": true,
+     "syntax_ok": true,
+     "origin": "StartupsMap community list"
+    }
+   ]
+  },
+  {
+   "name": "Refold AI",
+   "domain": "refold.ai",
+   "lists": [
+    "ai"
+   ],
+   "founders_listed": 0,
+   "outcome": "dropped",
+   "reason": "the list names no founder to confirm",
+   "primary_url": "https://refold.ai"
+  },
+  {
+   "name": "Reo.Dev",
+   "domain": "reo.dev",
+   "lists": [
+    "ai"
+   ],
+   "founders_listed": 3,
+   "outcome": "dropped",
+   "reason": "the company's own site doesn't mention India or Bengaluru",
+   "primary_url": "https://reo.dev",
+   "pages": [
+    {
+     "url": "https://www.reo.dev/",
+     "result": "read"
+    },
+    {
+     "url": "https://reo.dev/about",
+     "result": "HTTP 404"
+    },
+    {
+     "url": "https://reo.dev/about-us",
+     "result": "HTTP 404"
+    },
+    {
+     "url": "https://reo.dev/team",
+     "result": "HTTP 404"
+    },
+    {
+     "url": "https://reo.dev/company",
+     "result": "HTTP 404"
+    },
+    {
+     "url": "https://reo.dev/our-team",
+     "result": "HTTP 404"
+    }
+   ]
+  },
+  {
+   "name": "Repello AI",
+   "domain": "repello.ai",
+   "lists": [
+    "ai"
+   ],
+   "founders_listed": 2,
+   "outcome": "dropped",
+   "reason": "the company's own site doesn't mention India or Bengaluru",
+   "primary_url": "https://repello.ai",
+   "pages": [
+    {
+     "url": "https://repello.ai/",
+     "result": "read"
+    },
+    {
+     "url": "https://repello.ai/about",
+     "result": "HTTP 404"
+    },
+    {
+     "url": "https://repello.ai/about-us",
+     "result": "read"
+    },
+    {
+     "url": "https://repello.ai/team",
+     "result": "HTTP 404"
+    },
+    {
+     "url": "https://repello.ai/company",
+     "result": "HTTP 404"
+    },
+    {
+     "url": "https://repello.ai/our-team",
+     "result": "HTTP 404"
+    }
+   ]
+  },
+  {
+   "name": "Ressl AI",
+   "domain": "ressl.ai",
+   "lists": [
+    "ai",
+    "contacts"
+   ],
+   "founders_listed": 3,
+   "outcome": "already in the database",
+   "reason": "matches Ressl AI",
+   "primary_url": null,
+   "existing_id": "ressl-ai",
+   "emails": [
+    {
+     "display": "hello@ressl.ai",
+     "kind": "team inbox",
+     "domain_matches_company": true,
+     "syntax_ok": true,
+     "origin": "StartupsMap community list"
+    }
+   ]
+  },
+  {
+   "name": "Retape",
+   "domain": "retape.ai",
+   "lists": [
+    "contacts"
+   ],
+   "founders_listed": 1,
+   "outcome": "already in the database",
+   "reason": "matches Retape",
+   "primary_url": null,
+   "existing_id": "retape",
+   "emails": [
+    {
+     "display": "s••••@retape.ai",
+     "kind": "a founder's (masked)",
+     "domain_matches_company": true,
+     "syntax_ok": true,
+     "origin": "StartupsMap community list"
+    }
+   ]
+  },
+  {
+   "name": "Reveal HealthTech",
+   "domain": "revealhealthtech.com",
+   "lists": [
+    "ai"
+   ],
+   "founders_listed": 2,
+   "outcome": "dropped",
+   "reason": "no listed founder named on 2 pages of the company's own site",
+   "primary_url": "https://revealhealthtech.com",
+   "pages": [
+    {
+     "url": "https://revealhealthtech.com/",
+     "result": "read"
+    },
+    {
+     "url": "https://revealhealthtech.com/meet-the-team",
+     "result": "read"
+    },
+    {
+     "url": "https://revealhealthtech.com/company",
+     "result": "HTTP 404"
+    },
+    {
+     "url": "https://revealhealthtech.com/our-team",
+     "result": "HTTP 404"
+    }
+   ]
+  },
+  {
+   "name": "RevRag AI",
+   "domain": "revrag.ai",
+   "lists": [
+    "ai"
+   ],
+   "founders_listed": 1,
+   "outcome": "dropped",
+   "reason": "no listed founder named on 2 pages of the company's own site",
+   "primary_url": "https://revrag.ai",
+   "pages": [
+    {
+     "url": "https://www.revrag.ai/",
+     "result": "read"
+    },
+    {
+     "url": "https://www.revrag.ai/about",
+     "result": "read"
+    },
+    {
+     "url": "https://revrag.ai/about-us",
+     "result": "HTTP 404"
+    },
+    {
+     "url": "https://revrag.ai/team",
+     "result": "HTTP 404"
+    },
+    {
+     "url": "https://revrag.ai/company",
+     "result": "HTTP 404"
+    },
+    {
+     "url": "https://revrag.ai/our-team",
+     "result": "HTTP 404"
+    }
+   ]
+  },
+  {
+   "name": "Revspot",
+   "domain": "revspot.ai",
+   "lists": [
+    "ai"
+   ],
+   "founders_listed": 3,
+   "outcome": "kept",
+   "reason": "3 listed founders named on the company's own site, which mentions India",
+   "primary_url": "https://revspot.ai",
+   "pages": [
+    {
+     "url": "https://revspot.ai/",
+     "result": "read"
+    },
+    {
+     "url": "https://revspot.ai/about",
+     "result": "read"
+    },
+    {
+     "url": "https://revspot.ai/about-us",
+     "result": "HTTP 404"
+    },
+    {
+     "url": "https://revspot.ai/team",
+     "result": "HTTP 404"
+    },
+    {
+     "url": "https://revspot.ai/company",
+     "result": "HTTP 404"
+    },
+    {
+     "url": "https://revspot.ai/our-team",
+     "result": "HTTP 404"
+    }
+   ],
+   "founders_confirmed": 3,
+   "emails": []
+  },
+  {
+   "name": "Riffle",
+   "domain": "riffle.studio",
+   "lists": [
+    "ai"
+   ],
+   "founders_listed": 2,
+   "outcome": "dropped",
+   "reason": "no listed founder named on 1 page of the company's own site",
+   "primary_url": "https://riffle.studio",
+   "pages": [
+    {
+     "url": "https://www.riffle.studio/",
+     "result": "read"
+    },
+    {
+     "url": "https://riffle.studio/about",
+     "result": "HTTP 404"
+    },
+    {
+     "url": "https://riffle.studio/about-us",
+     "result": "HTTP 404"
+    },
+    {
+     "url": "https://riffle.studio/team",
+     "result": "HTTP 404"
+    },
+    {
+     "url": "https://riffle.studio/company",
+     "result": "HTTP 404"
+    },
+    {
+     "url": "https://riffle.studio/our-team",
+     "result": "HTTP 404"
+    }
+   ]
+  },
+  {
+   "name": "Ringg AI",
+   "domain": "ringg.ai",
+   "lists": [
+    "ai"
+   ],
+   "founders_listed": 3,
+   "outcome": "dropped",
+   "reason": "no listed founder named on 2 pages of the company's own site",
+   "primary_url": "https://ringg.ai",
+   "pages": [
+    {
+     "url": "https://www.ringg.ai/",
+     "result": "read"
+    },
+    {
+     "url": "https://www.ringg.ai/about",
+     "result": "read"
+    },
+    {
+     "url": "https://ringg.ai/about-us",
+     "result": "HTTP 404"
+    },
+    {
+     "url": "https://ringg.ai/team",
+     "result": "HTTP 404"
+    },
+    {
+     "url": "https://ringg.ai/company",
+     "result": "HTTP 404"
+    },
+    {
+     "url": "https://ringg.ai/our-team",
+     "result": "HTTP 404"
+    }
+   ]
+  },
+  {
+   "name": "Riverline AI",
+   "domain": "riverline.ai",
+   "lists": [
+    "ai"
+   ],
+   "founders_listed": 3,
+   "outcome": "dropped",
+   "reason": "no listed founder named on 1 page of the company's own site",
+   "primary_url": "https://riverline.ai",
+   "pages": [
+    {
+     "url": "https://riverline.ai/",
+     "result": "read"
+    },
+    {
+     "url": "https://riverline.ai/about",
+     "result": "HTTP 404"
+    },
+    {
+     "url": "https://riverline.ai/about-us",
+     "result": "HTTP 404"
+    },
+    {
+     "url": "https://riverline.ai/team",
+     "result": "HTTP 404"
+    },
+    {
+     "url": "https://riverline.ai/company",
+     "result": "HTTP 404"
+    },
+    {
+     "url": "https://riverline.ai/our-team",
+     "result": "HTTP 404"
+    }
+   ]
+  },
+  {
+   "name": "Rivia.AI",
+   "domain": "rivia.ai",
+   "lists": [
+    "contacts"
+   ],
+   "founders_listed": 1,
+   "outcome": "already in the database",
+   "reason": "matches Rivia.AI",
+   "primary_url": null,
+   "existing_id": "rivia-ai",
+   "emails": [
+    {
+     "display": "s••••@rivia.ai",
+     "kind": "a founder's (masked)",
+     "domain_matches_company": true,
+     "syntax_ok": true,
+     "origin": "StartupsMap community list"
+    }
+   ]
+  },
+  {
+   "name": "Round1 AI",
+   "domain": "round1.ai",
+   "lists": [
+    "ai"
+   ],
+   "founders_listed": 3,
+   "outcome": "dropped",
+   "reason": "no listed founder named on 1 page of the company's own site",
+   "primary_url": "https://round1.ai",
+   "pages": [
+    {
+     "url": "https://round1.ai/",
+     "result": "read"
+    },
+    {
+     "url": "https://round1.ai/about",
+     "result": "HTTP 404"
+    },
+    {
+     "url": "https://round1.ai/about-us",
+     "result": "HTTP 404"
+    },
+    {
+     "url": "https://round1.ai/team",
+     "result": "HTTP 404"
+    },
+    {
+     "url": "https://round1.ai/company",
+     "result": "HTTP 404"
+    },
+    {
+     "url": "https://round1.ai/our-team",
+     "result": "HTTP 404"
+    }
+   ]
+  },
+  {
+   "name": "RouterPlus",
+   "domain": "routerplus.com",
+   "lists": [
+    "ai"
+   ],
+   "founders_listed": 2,
+   "outcome": "dropped",
+   "reason": "YC company that fails the selection rule: YC lists the location as San Francisco, CA, USA",
+   "primary_url": "https://www.ycombinator.com/companies/routerplus"
+  },
+  {
+   "name": "Rowboat Labs",
+   "domain": "rowboatlabs.com",
+   "lists": [
+    "ai",
+    "contacts"
+   ],
+   "founders_listed": 2,
+   "outcome": "already in the database",
+   "reason": "matches Rowboat Labs",
+   "primary_url": null,
+   "existing_id": "rowboat-labs",
+   "emails": [
+    {
+     "display": "founders@rowboatlabs.com",
+     "kind": "team inbox",
+     "domain_matches_company": true,
+     "syntax_ok": true,
+     "origin": "StartupsMap community list"
+    }
+   ]
+  },
+  {
+   "name": "Runable",
+   "domain": "runable.com",
+   "lists": [
+    "ai"
+   ],
+   "founders_listed": 0,
+   "outcome": "dropped",
+   "reason": "the list names no founder to confirm",
+   "primary_url": "https://runable.com"
+  },
+  {
+   "name": "SALT",
+   "domain": "salt.pe",
+   "lists": [
+    "contacts"
+   ],
+   "founders_listed": 2,
+   "outcome": "already in the database",
+   "reason": "matches SALT",
+   "primary_url": null,
+   "existing_id": "salt",
+   "emails": [
+    {
+     "display": "contact@salt.pe",
+     "kind": "team inbox",
+     "domain_matches_company": true,
+     "syntax_ok": true,
+     "origin": "StartupsMap community list"
+    }
+   ]
+  },
+  {
+   "name": "Sarvam AI",
+   "domain": "sarvam.ai",
+   "lists": [
+    "ai"
+   ],
+   "founders_listed": 2,
+   "outcome": "dropped",
+   "reason": "not early stage (the list says \"$275M total (unicorn)\")",
+   "primary_url": "https://sarvam.ai"
+  },
+  {
+   "name": "Seekho",
+   "domain": "seekhoapp.com",
+   "lists": [
+    "contacts"
+   ],
+   "founders_listed": 2,
+   "outcome": "dropped",
+   "reason": "not early stage (the list says \"Series B (~$28M reported 2025); Elevation/Lightspeed/Bessemer coverage\")",
+   "primary_url": "https://seekhoapp.com"
+  },
+  {
+   "name": "Segwise",
+   "domain": "segwise.ai",
+   "lists": [
+    "ai"
+   ],
+   "founders_listed": 2,
+   "outcome": "dropped",
+   "reason": "the company's own site doesn't mention India or Bengaluru",
+   "primary_url": "https://segwise.ai",
+   "pages": [
+    {
+     "url": "https://segwise.ai/",
+     "result": "read"
+    },
+    {
+     "url": "https://segwise.ai/about",
+     "result": "HTTP 404"
+    },
+    {
+     "url": "https://segwise.ai/about-us",
+     "result": "HTTP 404"
+    },
+    {
+     "url": "https://segwise.ai/team",
+     "result": "HTTP 404"
+    },
+    {
+     "url": "https://segwise.ai/company",
+     "result": "HTTP 404"
+    },
+    {
+     "url": "https://segwise.ai/our-team",
+     "result": "HTTP 404"
+    }
+   ]
+  },
+  {
+   "name": "ShortLoop",
+   "domain": "shortloop.ai",
+   "lists": [
+    "ai"
+   ],
+   "founders_listed": 3,
+   "outcome": "already in the database",
+   "reason": "matches ShortLoop",
+   "primary_url": null,
+   "existing_id": "shortloop",
+   "emails": []
+  },
+  {
+   "name": "Slidely AI",
+   "domain": "slidely.ai",
+   "lists": [
+    "contacts"
+   ],
+   "founders_listed": 2,
+   "outcome": "already in the database",
+   "reason": "matches Slidely AI",
+   "primary_url": null,
+   "existing_id": "slidely-ai",
+   "emails": [
+    {
+     "display": "support@slidely.ai",
+     "kind": "team inbox",
+     "domain_matches_company": true,
+     "syntax_ok": true,
+     "origin": "StartupsMap community list"
+    }
+   ]
+  },
+  {
+   "name": "Spark Studio",
+   "domain": "sparkstudio.co",
+   "lists": [
+    "contacts"
+   ],
+   "founders_listed": 4,
+   "outcome": "already in the database",
+   "reason": "matches Spark Studio",
+   "primary_url": null,
+   "existing_id": "spark-studio",
+   "emails": [
+    {
+     "display": "hello@sparkstudio.co",
+     "kind": "team inbox",
+     "domain_matches_company": true,
+     "syntax_ok": true,
+     "origin": "StartupsMap community list"
+    }
+   ]
+  },
+  {
+   "name": "Spleen AI",
+   "domain": "spleen.ai",
+   "lists": [
+    "ai-needs-check"
+   ],
+   "founders_listed": 2,
+   "outcome": "dropped",
+   "reason": "the company's site couldn't be read (HTTP 404)",
+   "primary_url": "https://spleen.ai",
+   "pages": [
+    {
+     "url": "https://spleen.ai",
+     "result": "HTTP 404"
+    }
+   ]
+  },
+  {
+   "name": "Stownest",
+   "domain": "stownest.com",
+   "lists": [
+    "contacts"
+   ],
+   "founders_listed": 4,
+   "outcome": "already in the database",
+   "reason": "matches Stownest",
+   "primary_url": null,
+   "existing_id": "stownest",
+   "emails": [
+    {
+     "display": "contact@stownest.com",
+     "kind": "team inbox",
+     "domain_matches_company": true,
+     "syntax_ok": true,
+     "origin": "StartupsMap community list"
+    }
+   ]
+  },
+  {
+   "name": "SuperAPI",
+   "domain": "trysuperapi.com",
+   "lists": [
+    "contacts"
+   ],
+   "founders_listed": 1,
+   "outcome": "already in the database",
+   "reason": "matches SuperAPI",
+   "primary_url": null,
+   "existing_id": "superapi",
+   "emails": [
+    {
+     "display": "founders@trysuperapi.com",
+     "kind": "team inbox",
+     "domain_matches_company": true,
+     "syntax_ok": true,
+     "origin": "StartupsMap community list"
+    }
+   ]
+  },
+  {
+   "name": "SuperBryn",
+   "domain": "superbryn.com",
+   "lists": [
+    "ai"
+   ],
+   "founders_listed": 2,
+   "outcome": "dropped",
+   "reason": "the company's own site doesn't mention India or Bengaluru",
+   "primary_url": "https://superbryn.com",
+   "pages": [
+    {
+     "url": "https://www.superbryn.com/",
+     "result": "read"
+    },
+    {
+     "url": "https://superbryn.com/about",
+     "result": "HTTP 404"
+    },
+    {
+     "url": "https://superbryn.com/about-us",
+     "result": "HTTP 404"
+    },
+    {
+     "url": "https://superbryn.com/team",
+     "result": "HTTP 404"
+    },
+    {
+     "url": "https://superbryn.com/company",
+     "result": "HTTP 404"
+    },
+    {
+     "url": "https://superbryn.com/our-team",
+     "result": "HTTP 404"
+    }
+   ]
+  },
+  {
+   "name": "SuperKalam",
+   "domain": "superkalam.com",
+   "lists": [
+    "ai",
+    "contacts"
+   ],
+   "founders_listed": 2,
+   "outcome": "already in the database",
+   "reason": "matches SuperKalam",
+   "primary_url": null,
+   "existing_id": "superkalam",
+   "emails": [
+    {
+     "display": "hello@superkalam.com",
+     "kind": "team inbox",
+     "domain_matches_company": true,
+     "syntax_ok": true,
+     "origin": "StartupsMap community list"
+    },
+    {
+     "display": "a•••@superkalam.com",
+     "kind": "other address (masked)",
+     "domain_matches_company": true,
+     "syntax_ok": true,
+     "origin": "StartupsMap community list"
+    },
+    {
+     "display": "a•••@kalam.in",
+     "kind": "other address (masked)",
+     "domain_matches_company": false,
+     "syntax_ok": true,
+     "origin": "StartupsMap community list"
+    }
+   ]
+  },
+  {
+   "name": "Superleap",
+   "domain": "superleap.com",
+   "lists": [
+    "ai"
+   ],
+   "founders_listed": 3,
+   "outcome": "dropped",
+   "reason": "no listed founder named on 1 page of the company's own site",
+   "primary_url": "https://superleap.com",
+   "pages": [
+    {
+     "url": "https://superleap.com/",
+     "result": "read"
+    },
+    {
+     "url": "https://superleap.com/about",
+     "result": "HTTP 404"
+    },
+    {
+     "url": "https://superleap.com/about-us",
+     "result": "HTTP 404"
+    },
+    {
+     "url": "https://superleap.com/team",
+     "result": "HTTP 404"
+    },
+    {
+     "url": "https://superleap.com/company",
+     "result": "HTTP 404"
+    },
+    {
+     "url": "https://superleap.com/our-team",
+     "result": "HTTP 404"
+    }
+   ]
+  },
+  {
+   "name": "SwishX",
+   "domain": "swishx.com",
+   "lists": [
+    "ai"
+   ],
+   "founders_listed": 0,
+   "outcome": "dropped",
+   "reason": "the list names no founder to confirm",
+   "primary_url": "https://swishx.com"
+  },
+  {
+   "name": "Tattvam AI",
+   "domain": "tattvam.ai",
+   "lists": [
+    "ai"
+   ],
+   "founders_listed": 2,
+   "outcome": "dropped",
+   "reason": "no listed founder named on 1 page of the company's own site",
+   "primary_url": "https://tattvam.ai",
+   "pages": [
+    {
+     "url": "https://tattvam.ai/",
+     "result": "read"
+    }
+   ]
+  },
+  {
+   "name": "Thesys",
+   "domain": "thesys.dev",
+   "lists": [
+    "ai"
+   ],
+   "founders_listed": 2,
+   "outcome": "dropped",
+   "reason": "the company's own site doesn't mention India or Bengaluru",
+   "primary_url": "https://thesys.dev",
+   "pages": [
+    {
+     "url": "https://www.thesys.dev/",
+     "result": "read"
+    },
+    {
+     "url": "https://thesys.dev/about",
+     "result": "HTTP 404"
+    },
+    {
+     "url": "https://thesys.dev/about-us",
+     "result": "HTTP 404"
+    },
+    {
+     "url": "https://thesys.dev/team",
+     "result": "HTTP 404"
+    },
+    {
+     "url": "https://www.thesys.dev/company",
+     "result": "read"
+    },
+    {
+     "url": "https://thesys.dev/our-team",
+     "result": "HTTP 404"
+    }
+   ]
+  },
+  {
+   "name": "Trench Security",
+   "domain": "trenchsecurity.ai",
+   "lists": [
+    "ai"
+   ],
+   "founders_listed": 2,
+   "outcome": "dropped",
+   "reason": "no listed founder named on 1 page of the company's own site",
+   "primary_url": "https://trenchsecurity.ai",
+   "pages": [
+    {
+     "url": "https://www.trenchsecurity.ai/",
+     "result": "read"
+    },
+    {
+     "url": "https://trenchsecurity.ai/about",
+     "result": "HTTP 404"
+    },
+    {
+     "url": "https://trenchsecurity.ai/about-us",
+     "result": "HTTP 404"
+    },
+    {
+     "url": "https://trenchsecurity.ai/team",
+     "result": "HTTP 404"
+    },
+    {
+     "url": "https://trenchsecurity.ai/company",
+     "result": "HTTP 404"
+    },
+    {
+     "url": "https://trenchsecurity.ai/our-team",
+     "result": "HTTP 404"
+    }
+   ]
+  },
+  {
+   "name": "TrueGradient",
+   "domain": "truegradient.ai",
+   "lists": [
+    "ai"
+   ],
+   "founders_listed": 4,
+   "outcome": "kept",
+   "reason": "4 listed founders named on the company's own site, which mentions India",
+   "primary_url": "https://truegradient.ai",
+   "pages": [
+    {
+     "url": "https://www.truegradient.ai/",
+     "result": "read"
+    },
+    {
+     "url": "https://www.truegradient.ai/about-us",
+     "result": "read"
+    },
+    {
+     "url": "https://truegradient.ai/team",
+     "result": "HTTP 404"
+    },
+    {
+     "url": "https://truegradient.ai/company",
+     "result": "HTTP 404"
+    },
+    {
+     "url": "https://truegradient.ai/our-team",
+     "result": "HTTP 404"
+    }
+   ],
+   "founders_confirmed": 4,
+   "emails": []
+  },
+  {
+   "name": "Trupeer",
+   "domain": "trupeer.ai",
+   "lists": [
+    "ai"
+   ],
+   "founders_listed": 2,
+   "outcome": "dropped",
+   "reason": "no listed founder named on 1 page of the company's own site",
+   "primary_url": "https://trupeer.ai",
+   "pages": [
+    {
+     "url": "https://www.trupeer.ai/",
+     "result": "read"
+    },
+    {
+     "url": "https://trupeer.ai/about",
+     "result": "HTTP 404"
+    },
+    {
+     "url": "https://trupeer.ai/about-us",
+     "result": "HTTP 404"
+    },
+    {
+     "url": "https://trupeer.ai/team",
+     "result": "HTTP 404"
+    },
+    {
+     "url": "https://trupeer.ai/company",
+     "result": "HTTP 404"
+    },
+    {
+     "url": "https://trupeer.ai/our-team",
+     "result": "HTTP 404"
+    }
+   ]
+  },
+  {
+   "name": "Turiyam.ai",
+   "domain": "turiyam.ai",
+   "lists": [
+    "ai"
+   ],
+   "founders_listed": 3,
+   "outcome": "dropped",
+   "reason": "excluded sector (Hardware: the list's category is \"AI Hardware / Inference\")",
+   "primary_url": "https://turiyam.ai"
+  },
+  {
+   "name": "Vahan",
+   "domain": "vahan.ai",
+   "lists": [
+    "contacts"
+   ],
+   "founders_listed": 1,
+   "outcome": "dropped",
+   "reason": "YC company that fails the selection rule: stage Growth, not Early",
+   "primary_url": "https://www.ycombinator.com/companies/vahan"
+  },
+  {
+   "name": "Vecton AI",
+   "domain": "vecton.ai",
+   "lists": [
+    "ai"
+   ],
+   "founders_listed": 2,
+   "outcome": "kept",
+   "reason": "2 listed founders named on the company's own site, which mentions India",
+   "primary_url": "https://vecton.ai",
+   "pages": [
+    {
+     "url": "https://www.vecton.ai/",
+     "result": "read"
+    },
+    {
+     "url": "https://vecton.ai/about",
+     "result": "HTTP 404"
+    },
+    {
+     "url": "https://www.vecton.ai/about-us",
+     "result": "read"
+    },
+    {
+     "url": "https://vecton.ai/team",
+     "result": "HTTP 404"
+    },
+    {
+     "url": "https://vecton.ai/company",
+     "result": "HTTP 404"
+    },
+    {
+     "url": "https://vecton.ai/our-team",
+     "result": "HTTP 404"
+    }
+   ],
+   "founders_confirmed": 2,
+   "emails": [
+    {
+     "display": "hi@vecton.ai",
+     "kind": "team inbox",
+     "domain_matches_company": true,
+     "syntax_ok": true,
+     "origin": "StartupsMap community list"
+    }
+   ]
+  },
+  {
+   "name": "Venomics AI",
+   "domain": "venomics.ai",
+   "lists": [
+    "ai"
+   ],
+   "founders_listed": 2,
+   "outcome": "dropped",
+   "reason": "excluded sector (Biotech: the list's category is \"AI Drug Discovery\")",
+   "primary_url": "https://venomics.ai"
+  },
+  {
+   "name": "Vidopix",
+   "domain": "vidopix.com",
+   "lists": [
+    "ai"
+   ],
+   "founders_listed": 3,
+   "outcome": "dropped",
+   "reason": "no listed founder named on 1 page of the company's own site",
+   "primary_url": "https://vidopix.com",
+   "pages": [
+    {
+     "url": "https://vidopix.com/",
+     "result": "read"
+    },
+    {
+     "url": "https://vidopix.com/about",
+     "result": "HTTP 404"
+    },
+    {
+     "url": "https://vidopix.com/about-us",
+     "result": "HTTP 404"
+    },
+    {
+     "url": "https://vidopix.com/team",
+     "result": "HTTP 404"
+    },
+    {
+     "url": "https://vidopix.com/company",
+     "result": "HTTP 404"
+    },
+    {
+     "url": "https://vidopix.com/our-team",
+     "result": "HTTP 404"
+    }
+   ]
+  },
+  {
+   "name": "Vingo",
+   "domain": "justvingo.com",
+   "lists": [
+    "contacts"
+   ],
+   "founders_listed": 1,
+   "outcome": "dropped",
+   "reason": "no software signal on the company's own site",
+   "primary_url": "https://justvingo.com",
+   "pages": [
+    {
+     "url": "https://justvingo.com/",
+     "result": "read"
+    },
+    {
+     "url": "https://justvingo.com/about",
+     "result": "read"
+    },
+    {
+     "url": "https://justvingo.com/about-us",
+     "result": "HTTP 404"
+    },
+    {
+     "url": "https://justvingo.com/team",
+     "result": "HTTP 404"
+    },
+    {
+     "url": "https://justvingo.com/company",
+     "result": "HTTP 404"
+    },
+    {
+     "url": "https://justvingo.com/our-team",
+     "result": "HTTP 404"
+    }
+   ]
+  },
+  {
+   "name": "Vishwa AI",
+   "domain": "vishwa.ai",
+   "lists": [
+    "ai"
+   ],
+   "founders_listed": 2,
+   "outcome": "dropped",
+   "reason": "the company's own site doesn't mention India or Bengaluru",
+   "primary_url": "https://vishwa.ai",
+   "pages": [
+    {
+     "url": "https://www.vishwa.ai/",
+     "result": "read"
+    },
+    {
+     "url": "https://vishwa.ai/about",
+     "result": "HTTP 404"
+    },
+    {
+     "url": "https://vishwa.ai/about-us",
+     "result": "HTTP 404"
+    },
+    {
+     "url": "https://vishwa.ai/team",
+     "result": "HTTP 404"
+    },
+    {
+     "url": "https://vishwa.ai/company",
+     "result": "HTTP 404"
+    },
+    {
+     "url": "https://vishwa.ai/our-team",
+     "result": "HTTP 404"
+    }
+   ]
+  },
+  {
+   "name": "Vobiz",
+   "domain": "vobiz.ai",
+   "lists": [
+    "ai"
+   ],
+   "founders_listed": 2,
+   "outcome": "dropped",
+   "reason": "the company's own site doesn't mention India or Bengaluru",
+   "primary_url": "https://vobiz.ai",
+   "pages": [
+    {
+     "url": "https://www.vobiz.ai/",
+     "result": "read"
+    },
+    {
+     "url": "https://vobiz.ai/about",
+     "result": "HTTP 404"
+    },
+    {
+     "url": "https://www.vobiz.ai/about-us/",
+     "result": "read"
+    },
+    {
+     "url": "https://vobiz.ai/team",
+     "result": "HTTP 404"
+    },
+    {
+     "url": "https://vobiz.ai/company",
+     "result": "HTTP 404"
+    },
+    {
+     "url": "https://vobiz.ai/our-team",
+     "result": "HTTP 404"
+    }
+   ]
+  },
+  {
+   "name": "Voosh",
+   "domain": null,
+   "lists": [
+    "contacts"
+   ],
+   "founders_listed": 2,
+   "outcome": "dropped",
+   "reason": "YC company that fails the selection rule: excluded tag Food Tech",
+   "primary_url": "https://www.ycombinator.com/companies/voosh"
+  },
+  {
+   "name": "Vorflux",
+   "domain": "vorflux.com",
+   "lists": [
+    "ai"
+   ],
+   "founders_listed": 1,
+   "outcome": "dropped",
+   "reason": "YC company that fails the selection rule: YC lists the location as San Francisco, CA, USA",
+   "primary_url": "https://www.ycombinator.com/companies/vorflux"
+  },
+  {
+   "name": "WareIQ",
+   "domain": "wareiq.com",
+   "lists": [
+    "contacts"
+   ],
+   "founders_listed": 2,
+   "outcome": "already in the database",
+   "reason": "matches WareIQ",
+   "primary_url": null,
+   "existing_id": "wareiq",
+   "emails": [
+    {
+     "display": "h••••@wareiq.com",
+     "kind": "a founder's (masked)",
+     "domain_matches_company": true,
+     "syntax_ok": true,
+     "origin": "StartupsMap community list"
+    }
+   ]
+  },
+  {
+   "name": "Waybill",
+   "domain": "waybill.to",
+   "lists": [
+    "ai"
+   ],
+   "founders_listed": 2,
+   "outcome": "already in the database",
+   "reason": "matches Waybill",
+   "primary_url": null,
+   "existing_id": "waybill",
+   "emails": [
+    {
+     "display": "hello@waybill.to",
+     "kind": "team inbox",
+     "domain_matches_company": true,
+     "syntax_ok": true,
+     "origin": "StartupsMap community list"
+    },
+    {
+     "display": "r••••@waybill.to",
+     "kind": "a founder's (masked)",
+     "domain_matches_company": true,
+     "syntax_ok": true,
+     "origin": "StartupsMap community list"
+    }
+   ]
+  },
+  {
+   "name": "Weekday",
+   "domain": "weekday.works",
+   "lists": [
+    "contacts"
+   ],
+   "founders_listed": 3,
+   "outcome": "already in the database",
+   "reason": "matches Weekday",
+   "primary_url": null,
+   "existing_id": "weekday",
+   "emails": [
+    {
+     "display": "founders@weekday.works",
+     "kind": "team inbox",
+     "domain_matches_company": true,
+     "syntax_ok": true,
+     "origin": "StartupsMap community list"
+    }
+   ]
+  },
+  {
+   "name": "Wifi Dabba",
+   "domain": "dabba.com",
+   "lists": [
+    "contacts"
+   ],
+   "founders_listed": 2,
+   "outcome": "dropped",
+   "reason": "YC company that fails the selection rule: batch Winter 2017, before 2019",
+   "primary_url": "https://www.ycombinator.com/companies/wifi-dabba-inc"
+  },
+  {
+   "name": "xPay",
+   "domain": "xpaycheckout.com",
+   "lists": [
+    "contacts"
+   ],
+   "founders_listed": 2,
+   "outcome": "already in the database",
+   "reason": "matches xPay",
+   "primary_url": null,
+   "existing_id": "xpay",
+   "emails": [
+    {
+     "display": "hello@xpaycheckout.com",
+     "kind": "team inbox",
+     "domain_matches_company": true,
+     "syntax_ok": true,
+     "origin": "StartupsMap community list"
+    }
+   ]
+  },
+  {
+   "name": "Yenmo",
+   "domain": "yenmo.in",
+   "lists": [
+    "contacts"
+   ],
+   "founders_listed": 2,
+   "outcome": "already in the database",
+   "reason": "matches Yenmo",
+   "primary_url": null,
+   "existing_id": "yenmo",
+   "emails": [
+    {
+     "display": "support@yenmo.in",
+     "kind": "team inbox",
+     "domain_matches_company": true,
+     "syntax_ok": true,
+     "origin": "StartupsMap community list"
+    }
+   ]
+  },
+  {
+   "name": "Zenalyst",
+   "domain": "zenalyst.ai",
+   "lists": [
+    "ai"
+   ],
+   "founders_listed": 3,
+   "outcome": "dropped",
+   "reason": "no listed founder named on 1 page of the company's own site",
+   "primary_url": "https://zenalyst.ai",
+   "pages": [
+    {
+     "url": "https://zenalyst.ai/",
+     "result": "read"
+    },
+    {
+     "url": "https://zenalyst.ai/about",
+     "result": "HTTP 404"
+    },
+    {
+     "url": "https://zenalyst.ai/about-us",
+     "result": "HTTP 404"
+    },
+    {
+     "url": "https://zenalyst.ai/team",
+     "result": "HTTP 404"
+    },
+    {
+     "url": "https://zenalyst.ai/company",
+     "result": "HTTP 404"
+    },
+    {
+     "url": "https://zenalyst.ai/our-team",
+     "result": "HTTP 404"
+    }
+   ]
+  },
+  {
+   "name": "ZOKO",
+   "domain": "zoko.io",
+   "lists": [
+    "contacts"
+   ],
+   "founders_listed": 1,
+   "outcome": "already in the database",
+   "reason": "matches ZOKO",
+   "primary_url": null,
+   "existing_id": "zoko",
+   "emails": [
+    {
+     "display": "founders@zoko.io",
+     "kind": "team inbox",
+     "domain_matches_company": true,
+     "syntax_ok": true,
+     "origin": "StartupsMap community list"
+    }
+   ]
+  }
+ ]
+}

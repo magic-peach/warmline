@@ -170,7 +170,7 @@ export function rank(input: MatchInput): Ranked[] {
           signal: "sector",
           text: `${s.name} is in ${sectorHits.slice(0, 2).join(" and ")}, a sector you said you want.`,
           userFacts: ufact ? [ufact] : [],
-          theirFacts: [{ value: sectorHits.join(", "), source_url: s.sources[0]?.url ?? "", evidence: `YC tags: ${s.sector_tags.join(", ")}` }],
+          theirFacts: [{ value: sectorHits.join(", "), source_url: s.sources[0]?.url ?? "", evidence: `${s.batch ? "YC tags" : "Tags from the company's site"}: ${s.sector_tags.join(", ")}` }],
         });
       }
 

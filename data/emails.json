@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-06T19:46:47.281Z",
+ "generated_at": "2026-12-07T08:28:35.747Z",
  "port25": "blocked",
  "smtp_probe": false,
  "founders": {
@@ -51,7 +51,7 @@
      "detail": "needs an SMTP probe, so unknown"
     }
    ],
-   "checked_at": "2026-12-06T19:43:52.352Z"
+   "checked_at": "2026-12-07T08:28:26.811Z"
   },
   "adalat-ai--arghya-bhattacharya": {
    "channel": {
@@ -101,7 +101,157 @@
      "detail": "needs an SMTP probe, so unknown"
     }
    ],
-   "checked_at": "2026-12-06T19:43:52.352Z"
+   "checked_at": "2026-12-07T08:28:26.812Z"
+  },
+  "adopt-ai--deepak-anchala": {
+   "channel": {
+    "address": "info@adopt.ai",
+    "source_url": "https://www.adopt.ai/"
+   },
+   "address": null,
+   "display": "d•••••@adopt.ai",
+   "pattern": "first",
+   "status": "unknown",
+   "confidence": 0.25,
+   "steps": [
+    {
+     "step": "public",
+     "result": "fail",
+     "detail": "not published on 6 company pages read; role addresses found: info@adopt.ai",
+     "source_url": "https://adopt.ai"
+    },
+    {
+     "step": "pattern",
+     "result": "info",
+     "detail": "no real address at adopt.ai to learn from; most common pattern guessed (\"first\"), 8 candidates in all"
+    },
+    {
+     "step": "syntax",
+     "result": "pass",
+     "detail": "valid address syntax"
+    },
+    {
+     "step": "mx",
+     "result": "pass",
+     "detail": "2 MX records: i24nhsdd6gc4uaralfiurhnzchppvxfusphnov5tjdzexpq434fa.mx-verification.google.com, smtp.google.com"
+    },
+    {
+     "step": "provider",
+     "result": "info",
+     "detail": "Google Workspace"
+    },
+    {
+     "step": "smtp",
+     "result": "skipped",
+     "detail": "not run: outbound port 25 is blocked on this network (timed out (port 25 blocked on this network))"
+    },
+    {
+     "step": "catch_all",
+     "result": "skipped",
+     "detail": "needs an SMTP probe, so unknown"
+    }
+   ],
+   "checked_at": "2026-12-07T08:28:26.900Z"
+  },
+  "adopt-ai--rahul-bhattacharya": {
+   "channel": {
+    "address": "info@adopt.ai",
+    "source_url": "https://www.adopt.ai/"
+   },
+   "address": null,
+   "display": "r••••@adopt.ai",
+   "pattern": "first",
+   "status": "unknown",
+   "confidence": 0.25,
+   "steps": [
+    {
+     "step": "public",
+     "result": "fail",
+     "detail": "not published on 6 company pages read; role addresses found: info@adopt.ai",
+     "source_url": "https://adopt.ai"
+    },
+    {
+     "step": "pattern",
+     "result": "info",
+     "detail": "no real address at adopt.ai to learn from; most common pattern guessed (\"first\"), 8 candidates in all"
+    },
+    {
+     "step": "syntax",
+     "result": "pass",
+     "detail": "valid address syntax"
+    },
+    {
+     "step": "mx",
+     "result": "pass",
+     "detail": "2 MX records: i24nhsdd6gc4uaralfiurhnzchppvxfusphnov5tjdzexpq434fa.mx-verification.google.com, smtp.google.com"
+    },
+    {
+     "step": "provider",
+     "result": "info",
+     "detail": "Google Workspace"
+    },
+    {
+     "step": "smtp",
+     "result": "skipped",
+     "detail": "not run: outbound port 25 is blocked on this network (timed out (port 25 blocked on this network))"
+    },
+    {
+     "step": "catch_all",
+     "result": "skipped",
+     "detail": "needs an SMTP probe, so unknown"
+    }
+   ],
+   "checked_at": "2026-12-07T08:28:26.900Z"
+  },
+  "adopt-ai--anirudh-badam": {
+   "channel": {
+    "address": "info@adopt.ai",
+    "source_url": "https://www.adopt.ai/"
+   },
+   "address": null,
+   "display": "a••••••@adopt.ai",
+   "pattern": "first",
+   "status": "unknown",
+   "confidence": 0.25,
+   "steps": [
+    {
+     "step": "public",
+     "result": "fail",
+     "detail": "not published on 6 company pages read; role addresses found: info@adopt.ai",
+     "source_url": "https://adopt.ai"
+    },
+    {
+     "step": "pattern",
+     "result": "info",
+     "detail": "no real address at adopt.ai to learn from; most common pattern guessed (\"first\"), 8 candidates in all"
+    },
+    {
+     "step": "syntax",
+     "result": "pass",
+     "detail": "valid address syntax"
+    },
+    {
+     "step": "mx",
+     "result": "pass",
+     "detail": "2 MX records: i24nhsdd6gc4uaralfiurhnzchppvxfusphnov5tjdzexpq434fa.mx-verification.google.com, smtp.google.com"
+    },
+    {
+     "step": "provider",
+     "result": "info",
+     "detail": "Google Workspace"
+    },
+    {
+     "step": "smtp",
+     "result": "skipped",
+     "detail": "not run: outbound port 25 is blocked on this network (timed out (port 25 blocked on this network))"
+    },
+    {
+     "step": "catch_all",
+     "result": "skipped",
+     "detail": "needs an SMTP probe, so unknown"
+    }
+   ],
+   "checked_at": "2026-12-07T08:28:26.901Z"
   },
   "algotest--raghav-malik": {
    "channel": {
@@ -151,7 +301,7 @@
      "detail": "needs an SMTP probe, so unknown"
     }
    ],
-   "checked_at": "2026-12-06T19:43:55.492Z"
+   "checked_at": "2026-12-07T08:28:26.976Z"
   },
   "apollo-3--tanmaay-k": {
    "channel": null,
@@ -198,7 +348,7 @@
      "detail": "needs an SMTP probe, so unknown"
     }
    ],
-   "checked_at": "2026-12-06T19:43:59.180Z"
+   "checked_at": "2026-12-07T08:28:27.037Z"
   },
   "apollo-3--s-g": {
    "channel": null,
@@ -245,7 +395,107 @@
      "detail": "needs an SMTP probe, so unknown"
     }
    ],
-   "checked_at": "2026-12-06T19:43:59.180Z"
+   "checked_at": "2026-12-07T08:28:27.037Z"
+  },
+  "arrowhead--devyani-gupta": {
+   "channel": {
+    "address": "sales@arrowhead.ai",
+    "source_url": "https://arrowhead.ai/"
+   },
+   "address": null,
+   "display": "d••••••@arrowhead.ai",
+   "pattern": "first",
+   "status": "unknown",
+   "confidence": 0.25,
+   "steps": [
+    {
+     "step": "public",
+     "result": "fail",
+     "detail": "not published on 5 company pages read; role addresses found: sales@arrowhead.ai",
+     "source_url": "https://arrowhead.ai"
+    },
+    {
+     "step": "pattern",
+     "result": "info",
+     "detail": "no real address at arrowhead.ai to learn from; most common pattern guessed (\"first\"), 8 candidates in all"
+    },
+    {
+     "step": "syntax",
+     "result": "pass",
+     "detail": "valid address syntax"
+    },
+    {
+     "step": "mx",
+     "result": "pass",
+     "detail": "1 MX record: smtp.google.com"
+    },
+    {
+     "step": "provider",
+     "result": "info",
+     "detail": "Google Workspace"
+    },
+    {
+     "step": "smtp",
+     "result": "skipped",
+     "detail": "not run: outbound port 25 is blocked on this network (timed out (port 25 blocked on this network))"
+    },
+    {
+     "step": "catch_all",
+     "result": "skipped",
+     "detail": "needs an SMTP probe, so unknown"
+    }
+   ],
+   "checked_at": "2026-12-07T08:28:27.088Z"
+  },
+  "arrowhead--vengadanathan-srinivasan": {
+   "channel": {
+    "address": "sales@arrowhead.ai",
+    "source_url": "https://arrowhead.ai/"
+   },
+   "address": null,
+   "display": "v••••••@arrowhead.ai",
+   "pattern": "first",
+   "status": "unknown",
+   "confidence": 0.25,
+   "steps": [
+    {
+     "step": "public",
+     "result": "fail",
+     "detail": "not published on 5 company pages read; role addresses found: sales@arrowhead.ai",
+     "source_url": "https://arrowhead.ai"
+    },
+    {
+     "step": "pattern",
+     "result": "info",
+     "detail": "no real address at arrowhead.ai to learn from; most common pattern guessed (\"first\"), 8 candidates in all"
+    },
+    {
+     "step": "syntax",
+     "result": "pass",
+     "detail": "valid address syntax"
+    },
+    {
+     "step": "mx",
+     "result": "pass",
+     "detail": "1 MX record: smtp.google.com"
+    },
+    {
+     "step": "provider",
+     "result": "info",
+     "detail": "Google Workspace"
+    },
+    {
+     "step": "smtp",
+     "result": "skipped",
+     "detail": "not run: outbound port 25 is blocked on this network (timed out (port 25 blocked on this network))"
+    },
+    {
+     "step": "catch_all",
+     "result": "skipped",
+     "detail": "needs an SMTP probe, so unknown"
+    }
+   ],
+   "checked_at": "2026-12-07T08:28:27.088Z"
   },
   "bolna-ai--maitreya-wagh": {
    "channel": {
@@ -295,7 +545,7 @@
      "detail": "needs an SMTP probe, so unknown"
     }
    ],
-   "checked_at": "2026-12-06T19:44:02.364Z"
+   "checked_at": "2026-12-07T08:28:27.148Z"
   },
   "bolna-ai--prateek-sachan": {
    "channel": {
@@ -345,7 +595,7 @@
      "detail": "needs an SMTP probe, so unknown"
     }
    ],
-   "checked_at": "2026-12-06T19:44:02.364Z"
+   "checked_at": "2026-12-07T08:28:27.148Z"
   },
   "businessonbot--kirushanth-kumar": {
    "channel": {
@@ -395,10 +645,14 @@
      "detail": "needs an SMTP probe, so unknown"
     }
    ],
-   "checked_at": "2026-12-06T19:44:05.456Z"
+   "checked_at": "2026-12-07T08:28:27.179Z"
   },
   "cardboard--saksham-aggarwal": {
-   "channel": null,
+   "channel": {
+    "address": "founders@cardboard.ai",
+    "source_url": null,
+    "origin": "the StartupsMap community list (not seen on the company's own pages)"
+   },
    "address": null,
    "display": "s••••••@cardboard.ai",
    "pattern": "first",
@@ -442,10 +696,14 @@
      "detail": "needs an SMTP probe, so unknown"
     }
    ],
-   "checked_at": "2026-12-06T19:44:08.644Z"
+   "checked_at": "2026-12-07T08:28:27.244Z"
   },
   "cardboard--ishan-sharma": {
-   "channel": null,
+   "channel": {
+    "address": "founders@cardboard.ai",
+    "source_url": null,
+    "origin": "the StartupsMap community list (not seen on the company's own pages)"
+   },
    "address": null,
    "display": "i••••@cardboard.ai",
    "pattern": "first",
@@ -489,7 +747,7 @@
      "detail": "needs an SMTP probe, so unknown"
     }
    ],
-   "checked_at": "2026-12-06T19:44:08.644Z"
+   "checked_at": "2026-12-07T08:28:27.244Z"
   },
   "cityfurnish--neerav-jain": {
    "channel": {
@@ -539,7 +797,7 @@
      "detail": "needs an SMTP probe, so unknown"
     }
    ],
-   "checked_at": "2026-12-06T19:44:11.909Z"
+   "checked_at": "2026-12-07T08:28:27.324Z"
   },
   "cityfurnish--saurabh-gupta": {
    "channel": {
@@ -589,7 +847,7 @@
      "detail": "needs an SMTP probe, so unknown"
     }
    ],
-   "checked_at": "2026-12-06T19:44:11.910Z"
+   "checked_at": "2026-12-07T08:28:27.324Z"
   },
   "clickpe--shashwat-shrikhande": {
    "channel": {
@@ -639,7 +897,7 @@
      "detail": "needs an SMTP probe, so unknown"
     }
    ],
-   "checked_at": "2026-12-06T19:44:15.048Z"
+   "checked_at": "2026-12-07T08:28:27.366Z"
   },
   "clickpe--saurabh-gupta": {
    "channel": {
@@ -689,7 +947,360 @@
      "detail": "needs an SMTP probe, so unknown"
     }
    ],
-   "checked_at": "2026-12-06T19:44:15.049Z"
+   "checked_at": "2026-12-07T08:28:27.366Z"
+  },
+  "clueso--akash-anand": {
+   "channel": {
+    "address": "founders@clueso.io",
+    "source_url": null,
+    "origin": "the StartupsMap community list (not seen on the company's own pages)"
+   },
+   "address": null,
+   "display": "a••••@clueso.io",
+   "pattern": "first",
+   "status": "unknown",
+   "confidence": 0.25,
+   "steps": [
+    {
+     "step": "public",
+     "result": "fail",
+     "detail": "not published on 9 company pages read",
+     "source_url": "https://clueso.io"
+    },
+    {
+     "step": "pattern",
+     "result": "info",
+     "detail": "no real address at clueso.io to learn from; most common pattern guessed (\"first\"), 8 candidates in all"
+    },
+    {
+     "step": "syntax",
+     "result": "pass",
+     "detail": "valid address syntax"
+    },
+    {
+     "step": "mx",
+     "result": "pass",
+     "detail": "5 MX records: alt1.aspmx.l.google.com, alt2.aspmx.l.google.com"
+    },
+    {
+     "step": "provider",
+     "result": "info",
+     "detail": "Google Workspace"
+    },
+    {
+     "step": "smtp",
+     "result": "skipped",
+     "detail": "not run: outbound port 25 is blocked on this network (timed out (port 25 blocked on this network))"
+    },
+    {
+     "step": "catch_all",
+     "result": "skipped",
+     "detail": "needs an SMTP probe, so unknown"
+    }
+   ],
+   "checked_at": "2026-12-07T08:28:27.432Z"
+  },
+  "clueso--neel-balar": {
+   "channel": {
+    "address": "founders@clueso.io",
+    "source_url": null,
+    "origin": "the StartupsMap community list (not seen on the company's own pages)"
+   },
+   "address": null,
+   "display": "n•••@clueso.io",
+   "pattern": "first",
+   "status": "unknown",
+   "confidence": 0.25,
+   "steps": [
+    {
+     "step": "public",
+     "result": "fail",
+     "detail": "not published on 9 company pages read",
+     "source_url": "https://clueso.io"
+    },
+    {
+     "step": "pattern",
+     "result": "info",
+     "detail": "no real address at clueso.io to learn from; most common pattern guessed (\"first\"), 8 candidates in all"
+    },
+    {
+     "step": "syntax",
+     "result": "pass",
+     "detail": "valid address syntax"
+    },
+    {
+     "step": "mx",
+     "result": "pass",
+     "detail": "5 MX records: alt1.aspmx.l.google.com, alt2.aspmx.l.google.com"
+    },
+    {
+     "step": "provider",
+     "result": "info",
+     "detail": "Google Workspace"
+    },
+    {
+     "step": "smtp",
+     "result": "skipped",
+     "detail": "not run: outbound port 25 is blocked on this network (timed out (port 25 blocked on this network))"
+    },
+    {
+     "step": "catch_all",
+     "result": "skipped",
+     "detail": "needs an SMTP probe, so unknown"
+    }
+   ],
+   "checked_at": "2026-12-07T08:28:27.432Z"
+  },
+  "clueso--prajwal-prakash": {
+   "channel": {
+    "address": "founders@clueso.io",
+    "source_url": null,
+    "origin": "the StartupsMap community list (not seen on the company's own pages)"
+   },
+   "address": null,
+   "display": "p••••••@clueso.io",
+   "pattern": "first",
+   "status": "unknown",
+   "confidence": 0.25,
+   "steps": [
+    {
+     "step": "public",
+     "result": "fail",
+     "detail": "not published on 9 company pages read",
+     "source_url": "https://clueso.io"
+    },
+    {
+     "step": "pattern",
+     "result": "info",
+     "detail": "no real address at clueso.io to learn from; most common pattern guessed (\"first\"), 8 candidates in all"
+    },
+    {
+     "step": "syntax",
+     "result": "pass",
+     "detail": "valid address syntax"
+    },
+    {
+     "step": "mx",
+     "result": "pass",
+     "detail": "5 MX records: alt1.aspmx.l.google.com, alt2.aspmx.l.google.com"
+    },
+    {
+     "step": "provider",
+     "result": "info",
+     "detail": "Google Workspace"
+    },
+    {
+     "step": "smtp",
+     "result": "skipped",
+     "detail": "not run: outbound port 25 is blocked on this network (timed out (port 25 blocked on this network))"
+    },
+    {
+     "step": "catch_all",
+     "result": "skipped",
+     "detail": "needs an SMTP probe, so unknown"
+    }
+   ],
+   "checked_at": "2026-12-07T08:28:27.432Z"
+  },
+  "codekarma--anantharam-vanchi-prakash": {
+   "channel": {
+    "address": "info@codekarma.ai",
+    "source_url": "https://codekarma.ai/"
+   },
+   "address": null,
+   "display": "a••••••@codekarma.ai",
+   "pattern": "first",
+   "status": "unknown",
+   "confidence": 0.25,
+   "steps": [
+    {
+     "step": "public",
+     "result": "fail",
+     "detail": "not published on 4 company pages read; role addresses found: info@codekarma.ai",
+     "source_url": "https://codekarma.ai"
+    },
+    {
+     "step": "pattern",
+     "result": "info",
+     "detail": "no real address at codekarma.ai to learn from; most common pattern guessed (\"first\"), 8 candidates in all"
+    },
+    {
+     "step": "syntax",
+     "result": "pass",
+     "detail": "valid address syntax"
+    },
+    {
+     "step": "mx",
+     "result": "pass",
+     "detail": "1 MX record: SMTP.GOOGLE.COM"
+    },
+    {
+     "step": "provider",
+     "result": "info",
+     "detail": "Google Workspace"
+    },
+    {
+     "step": "smtp",
+     "result": "skipped",
+     "detail": "not run: outbound port 25 is blocked on this network (timed out (port 25 blocked on this network))"
+    },
+    {
+     "step": "catch_all",
+     "result": "skipped",
+     "detail": "needs an SMTP probe, so unknown"
+    }
+   ],
+   "checked_at": "2026-12-07T08:28:27.494Z"
+  },
+  "compup--anurag-dixit": {
+   "channel": {
+    "address": "support@compup.io",
+    "source_url": "https://www.compup.io/contact"
+   },
+   "address": null,
+   "display": "a•••••@compup.io",
+   "pattern": "first",
+   "status": "unknown",
+   "confidence": 0.25,
+   "steps": [
+    {
+     "step": "public",
+     "result": "fail",
+     "detail": "not published on 5 company pages read; role addresses found: support@compup.io",
+     "source_url": "https://www.compup.io"
+    },
+    {
+     "step": "pattern",
+     "result": "info",
+     "detail": "no real address at compup.io to learn from; most common pattern guessed (\"first\"), 8 candidates in all"
+    },
+    {
+     "step": "syntax",
+     "result": "pass",
+     "detail": "valid address syntax"
+    },
+    {
+     "step": "mx",
+     "result": "pass",
+     "detail": "5 MX records: alt1.aspmx.l.google.com, alt2.aspmx.l.google.com"
+    },
+    {
+     "step": "provider",
+     "result": "info",
+     "detail": "Google Workspace"
+    },
+    {
+     "step": "smtp",
+     "result": "skipped",
+     "detail": "not run: outbound port 25 is blocked on this network (timed out (port 25 blocked on this network))"
+    },
+    {
+     "step": "catch_all",
+     "result": "skipped",
+     "detail": "needs an SMTP probe, so unknown"
+    }
+   ],
+   "checked_at": "2026-12-07T08:28:27.589Z"
+  },
+  "compup--ramesh-konatham": {
+   "channel": {
+    "address": "support@compup.io",
+    "source_url": "https://www.compup.io/contact"
+   },
+   "address": null,
+   "display": "r•••••@compup.io",
+   "pattern": "first",
+   "status": "unknown",
+   "confidence": 0.25,
+   "steps": [
+    {
+     "step": "public",
+     "result": "fail",
+     "detail": "not published on 5 company pages read; role addresses found: support@compup.io",
+     "source_url": "https://www.compup.io"
+    },
+    {
+     "step": "pattern",
+     "result": "info",
+     "detail": "no real address at compup.io to learn from; most common pattern guessed (\"first\"), 8 candidates in all"
+    },
+    {
+     "step": "syntax",
+     "result": "pass",
+     "detail": "valid address syntax"
+    },
+    {
+     "step": "mx",
+     "result": "pass",
+     "detail": "5 MX records: alt1.aspmx.l.google.com, alt2.aspmx.l.google.com"
+    },
+    {
+     "step": "provider",
+     "result": "info",
+     "detail": "Google Workspace"
+    },
+    {
+     "step": "smtp",
+     "result": "skipped",
+     "detail": "not run: outbound port 25 is blocked on this network (timed out (port 25 blocked on this network))"
+    },
+    {
+     "step": "catch_all",
+     "result": "skipped",
+     "detail": "needs an SMTP probe, so unknown"
+    }
+   ],
+   "checked_at": "2026-12-07T08:28:27.589Z"
+  },
+  "compup--anshul-mishra": {
+   "channel": {
+    "address": "support@compup.io",
+    "source_url": "https://www.compup.io/contact"
+   },
+   "address": null,
+   "display": "a•••••@compup.io",
+   "pattern": "first",
+   "status": "unknown",
+   "confidence": 0.25,
+   "steps": [
+    {
+     "step": "public",
+     "result": "fail",
+     "detail": "not published on 5 company pages read; role addresses found: support@compup.io",
+     "source_url": "https://www.compup.io"
+    },
+    {
+     "step": "pattern",
+     "result": "info",
+     "detail": "no real address at compup.io to learn from; most common pattern guessed (\"first\"), 8 candidates in all"
+    },
+    {
+     "step": "syntax",
+     "result": "pass",
+     "detail": "valid address syntax"
+    },
+    {
+     "step": "mx",
+     "result": "pass",
+     "detail": "5 MX records: alt1.aspmx.l.google.com, alt2.aspmx.l.google.com"
+    },
+    {
+     "step": "provider",
+     "result": "info",
+     "detail": "Google Workspace"
+    },
+    {
+     "step": "smtp",
+     "result": "skipped",
+     "detail": "not run: outbound port 25 is blocked on this network (timed out (port 25 blocked on this network))"
+    },
+    {
+     "step": "catch_all",
+     "result": "skipped",
+     "detail": "needs an SMTP probe, so unknown"
+    }
+   ],
+   "checked_at": "2026-12-07T08:28:27.589Z"
   },
   "coulomb-ai--khushboo-shrivastava": {
    "channel": {
@@ -739,7 +1350,7 @@
      "detail": "needs an SMTP probe, so unknown"
     }
    ],
-   "checked_at": "2026-12-06T19:44:18.159Z"
+   "checked_at": "2026-12-07T08:28:27.626Z"
   },
   "coulomb-ai--santanu-mondal": {
    "channel": {
@@ -789,7 +1400,57 @@
      "detail": "needs an SMTP probe, so unknown"
     }
    ],
-   "checked_at": "2026-12-06T19:44:18.159Z"
+   "checked_at": "2026-12-07T08:28:27.627Z"
+  },
+  "coupl--kushagra-manglik": {
+   "channel": {
+    "address": "support@coupl.money",
+    "source_url": "https://coupl.money/"
+   },
+   "address": null,
+   "display": "k••••••@coupl.money",
+   "pattern": "first",
+   "status": "unknown",
+   "confidence": 0.25,
+   "steps": [
+    {
+     "step": "public",
+     "result": "fail",
+     "detail": "not published on 3 company pages read; role addresses found: support@coupl.money",
+     "source_url": "https://coupl.money/"
+    },
+    {
+     "step": "pattern",
+     "result": "info",
+     "detail": "no real address at coupl.money to learn from; most common pattern guessed (\"first\"), 8 candidates in all"
+    },
+    {
+     "step": "syntax",
+     "result": "pass",
+     "detail": "valid address syntax"
+    },
+    {
+     "step": "mx",
+     "result": "pass",
+     "detail": "5 MX records: alt1.aspmx.l.google.com, alt2.aspmx.l.google.com"
+    },
+    {
+     "step": "provider",
+     "result": "info",
+     "detail": "Google Workspace"
+    },
+    {
+     "step": "smtp",
+     "result": "skipped",
+     "detail": "not run: outbound port 25 is blocked on this network (timed out (port 25 blocked on this network))"
+    },
+    {
+     "step": "catch_all",
+     "result": "skipped",
+     "detail": "needs an SMTP probe, so unknown"
+    }
+   ],
+   "checked_at": "2026-12-07T08:28:27.693Z"
   },
   "decentro--rohit-taneja": {
    "channel": {
@@ -839,7 +1500,107 @@
      "detail": "needs an SMTP probe, so unknown"
     }
    ],
-   "checked_at": "2026-12-06T19:44:21.352Z"
+   "checked_at": "2026-12-07T08:28:27.733Z"
+  },
+  "desible-ai--omkar-raikar": {
+   "channel": {
+    "address": "contact@desible.ai",
+    "source_url": "https://desible.ai/"
+   },
+   "address": null,
+   "display": "o••••@desible.ai",
+   "pattern": "first",
+   "status": "unknown",
+   "confidence": 0.25,
+   "steps": [
+    {
+     "step": "public",
+     "result": "fail",
+     "detail": "not published on 3 company pages read; role addresses found: contact@desible.ai",
+     "source_url": "https://desible.ai"
+    },
+    {
+     "step": "pattern",
+     "result": "info",
+     "detail": "no real address at desible.ai to learn from; most common pattern guessed (\"first\"), 8 candidates in all"
+    },
+    {
+     "step": "syntax",
+     "result": "pass",
+     "detail": "valid address syntax"
+    },
+    {
+     "step": "mx",
+     "result": "pass",
+     "detail": "1 MX record: desible-ai.mail.protection.outlook.com"
+    },
+    {
+     "step": "provider",
+     "result": "info",
+     "detail": "Microsoft 365"
+    },
+    {
+     "step": "smtp",
+     "result": "skipped",
+     "detail": "not run: outbound port 25 is blocked on this network (timed out (port 25 blocked on this network))"
+    },
+    {
+     "step": "catch_all",
+     "result": "skipped",
+     "detail": "needs an SMTP probe, so unknown"
+    }
+   ],
+   "checked_at": "2026-12-07T08:28:27.790Z"
+  },
+  "dialflo--abhishek-kumar": {
+   "channel": {
+    "address": "support@dialflo.ai",
+    "source_url": "https://dialflo.ai/privacy"
+   },
+   "address": "abhishek@dialflo.ai",
+   "display": "abhishek@dialflo.ai",
+   "pattern": "first",
+   "status": "public",
+   "confidence": 0.95,
+   "steps": [
+    {
+     "step": "public",
+     "result": "pass",
+     "detail": "published on the company site",
+     "source_url": "https://dialflo.ai/"
+    },
+    {
+     "step": "listed",
+     "result": "info",
+     "detail": "the StartupsMap community list gives a••••••@dialflo.ai: syntax ok; domain receives mail; same domain as the company; \"first\" pattern; also published on the company's own pages. A third-party claim, not verified."
+    },
+    {
+     "step": "syntax",
+     "result": "pass",
+     "detail": "valid address syntax"
+    },
+    {
+     "step": "mx",
+     "result": "pass",
+     "detail": "1 MX record: smtp.google.com"
+    },
+    {
+     "step": "provider",
+     "result": "info",
+     "detail": "Google Workspace"
+    },
+    {
+     "step": "smtp",
+     "result": "skipped",
+     "detail": "not run: outbound port 25 is blocked on this network (timed out (port 25 blocked on this network))"
+    },
+    {
+     "step": "catch_all",
+     "result": "skipped",
+     "detail": "needs an SMTP probe, so unknown"
+    }
+   ],
+   "checked_at": "2026-12-07T08:28:27.833Z"
   },
   "drdroid--siddarth-jain": {
    "channel": {
@@ -889,7 +1650,7 @@
      "detail": "needs an SMTP probe, so unknown"
     }
    ],
-   "checked_at": "2026-12-06T19:44:25.014Z"
+   "checked_at": "2026-12-07T08:28:27.905Z"
   },
   "drdroid--dipesh-mittal": {
    "channel": {
@@ -939,10 +1700,61 @@
      "detail": "needs an SMTP probe, so unknown"
     }
    ],
-   "checked_at": "2026-12-06T19:44:25.015Z"
+   "checked_at": "2026-12-07T08:28:27.905Z"
+  },
+  "efficient-computation-inc--samrath-chadha": {
+   "channel": null,
+   "address": "samrath@ecomp.so",
+   "display": "samrath@ecomp.so",
+   "pattern": "first",
+   "status": "public",
+   "confidence": 0.95,
+   "steps": [
+    {
+     "step": "public",
+     "result": "pass",
+     "detail": "published on the company site",
+     "source_url": "https://ecomp.so/"
+    },
+    {
+     "step": "listed",
+     "result": "info",
+     "detail": "the StartupsMap community list gives s••••••@ecomp.so: syntax ok; domain receives mail; same domain as the company; \"first\" pattern; also published on the company's own pages. A third-party claim, not verified."
+    },
+    {
+     "step": "syntax",
+     "result": "pass",
+     "detail": "valid address syntax"
+    },
+    {
+     "step": "mx",
+     "result": "pass",
+     "detail": "1 MX record: smtp.google.com"
+    },
+    {
+     "step": "provider",
+     "result": "info",
+     "detail": "Google Workspace"
+    },
+    {
+     "step": "smtp",
+     "result": "skipped",
+     "detail": "not run: outbound port 25 is blocked on this network (timed out (port 25 blocked on this network))"
+    },
+    {
+     "step": "catch_all",
+     "result": "skipped",
+     "detail": "needs an SMTP probe, so unknown"
+    }
+   ],
+   "checked_at": "2026-12-07T08:28:27.934Z"
   },
   "fampay--sambhav-jain": {
-   "channel": null,
+   "channel": {
+    "address": "hello@fampay.in",
+    "source_url": null,
+    "origin": "the StartupsMap community list (not seen on the company's own pages)"
+   },
    "address": null,
    "display": "s••••••@fampay.in",
    "pattern": "first",
@@ -986,10 +1798,14 @@
      "detail": "needs an SMTP probe, so unknown"
     }
    ],
-   "checked_at": "2026-12-06T19:44:28.126Z"
+   "checked_at": "2026-12-07T08:28:27.971Z"
   },
   "fampay--kush-taneja": {
-   "channel": null,
+   "channel": {
+    "address": "hello@fampay.in",
+    "source_url": null,
+    "origin": "the StartupsMap community list (not seen on the company's own pages)"
+   },
    "address": null,
    "display": "k•••@fampay.in",
    "pattern": "first",
@@ -1033,7 +1849,107 @@
      "detail": "needs an SMTP probe, so unknown"
     }
    ],
-   "checked_at": "2026-12-06T19:44:28.126Z"
+   "checked_at": "2026-12-07T08:28:27.971Z"
+  },
+  "farmtheory--arpit-agarwal": {
+   "channel": {
+    "address": "hello@farmtheory.in",
+    "source_url": "https://farmtheory.in/"
+   },
+   "address": null,
+   "display": "a••••@farmtheory.in",
+   "pattern": "first",
+   "status": "unknown",
+   "confidence": 0.25,
+   "steps": [
+    {
+     "step": "public",
+     "result": "fail",
+     "detail": "not published on 3 company pages read; role addresses found: hello@farmtheory.in",
+     "source_url": "http://farmtheory.in/"
+    },
+    {
+     "step": "pattern",
+     "result": "info",
+     "detail": "no real address at farmtheory.in to learn from; most common pattern guessed (\"first\"), 8 candidates in all"
+    },
+    {
+     "step": "syntax",
+     "result": "pass",
+     "detail": "valid address syntax"
+    },
+    {
+     "step": "mx",
+     "result": "pass",
+     "detail": "5 MX records: alt1.aspmx.l.google.com, alt2.aspmx.l.google.com"
+    },
+    {
+     "step": "provider",
+     "result": "info",
+     "detail": "Google Workspace"
+    },
+    {
+     "step": "smtp",
+     "result": "skipped",
+     "detail": "not run: outbound port 25 is blocked on this network (timed out (port 25 blocked on this network))"
+    },
+    {
+     "step": "catch_all",
+     "result": "skipped",
+     "detail": "needs an SMTP probe, so unknown"
+    }
+   ],
+   "checked_at": "2026-12-07T08:28:28.089Z"
+  },
+  "farmtheory--sakshi-agarwal": {
+   "channel": {
+    "address": "hello@farmtheory.in",
+    "source_url": "https://farmtheory.in/"
+   },
+   "address": null,
+   "display": "s•••••@farmtheory.in",
+   "pattern": "first",
+   "status": "unknown",
+   "confidence": 0.25,
+   "steps": [
+    {
+     "step": "public",
+     "result": "fail",
+     "detail": "not published on 3 company pages read; role addresses found: hello@farmtheory.in",
+     "source_url": "http://farmtheory.in/"
+    },
+    {
+     "step": "pattern",
+     "result": "info",
+     "detail": "no real address at farmtheory.in to learn from; most common pattern guessed (\"first\"), 8 candidates in all"
+    },
+    {
+     "step": "syntax",
+     "result": "pass",
+     "detail": "valid address syntax"
+    },
+    {
+     "step": "mx",
+     "result": "pass",
+     "detail": "5 MX records: alt1.aspmx.l.google.com, alt2.aspmx.l.google.com"
+    },
+    {
+     "step": "provider",
+     "result": "info",
+     "detail": "Google Workspace"
+    },
+    {
+     "step": "smtp",
+     "result": "skipped",
+     "detail": "not run: outbound port 25 is blocked on this network (timed out (port 25 blocked on this network))"
+    },
+    {
+     "step": "catch_all",
+     "result": "skipped",
+     "detail": "needs an SMTP probe, so unknown"
+    }
+   ],
+   "checked_at": "2026-12-07T08:28:28.089Z"
   },
   "fieldproxy--swaroop-vijayakumar": {
    "channel": null,
@@ -1080,7 +1996,7 @@
      "detail": "needs an SMTP probe, so unknown"
     }
    ],
-   "checked_at": "2026-12-06T19:44:31.421Z"
+   "checked_at": "2026-12-07T08:28:28.182Z"
   },
   "fieldproxy--balakrishna-balasubramanian": {
    "channel": null,
@@ -1127,7 +2043,107 @@
      "detail": "needs an SMTP probe, so unknown"
     }
    ],
-   "checked_at": "2026-12-06T19:44:31.422Z"
+   "checked_at": "2026-12-07T08:28:28.182Z"
+  },
+  "floworks--sarthak-shrivastava": {
+   "channel": {
+    "address": "business@floworks.ai",
+    "source_url": "https://www.floworks.ai/"
+   },
+   "address": null,
+   "display": "s••••••@floworks.ai",
+   "pattern": "first",
+   "status": "unknown",
+   "confidence": 0.25,
+   "steps": [
+    {
+     "step": "public",
+     "result": "fail",
+     "detail": "not published on 4 company pages read; role addresses found: business@floworks.ai",
+     "source_url": "https://floworks.ai/"
+    },
+    {
+     "step": "pattern",
+     "result": "info",
+     "detail": "no real address at floworks.ai to learn from; most common pattern guessed (\"first\"), 8 candidates in all"
+    },
+    {
+     "step": "syntax",
+     "result": "pass",
+     "detail": "valid address syntax"
+    },
+    {
+     "step": "mx",
+     "result": "pass",
+     "detail": "5 MX records: alt1.aspmx.l.google.com, alt2.aspmx.l.google.com"
+    },
+    {
+     "step": "provider",
+     "result": "info",
+     "detail": "Google Workspace"
+    },
+    {
+     "step": "smtp",
+     "result": "skipped",
+     "detail": "not run: outbound port 25 is blocked on this network (timed out (port 25 blocked on this network))"
+    },
+    {
+     "step": "catch_all",
+     "result": "skipped",
+     "detail": "needs an SMTP probe, so unknown"
+    }
+   ],
+   "checked_at": "2026-12-07T08:28:28.258Z"
+  },
+  "floworks--sudipta-biswas": {
+   "channel": {
+    "address": "business@floworks.ai",
+    "source_url": "https://www.floworks.ai/"
+   },
+   "address": null,
+   "display": "s••••••@floworks.ai",
+   "pattern": "first",
+   "status": "unknown",
+   "confidence": 0.25,
+   "steps": [
+    {
+     "step": "public",
+     "result": "fail",
+     "detail": "not published on 4 company pages read; role addresses found: business@floworks.ai",
+     "source_url": "https://floworks.ai/"
+    },
+    {
+     "step": "pattern",
+     "result": "info",
+     "detail": "no real address at floworks.ai to learn from; most common pattern guessed (\"first\"), 8 candidates in all"
+    },
+    {
+     "step": "syntax",
+     "result": "pass",
+     "detail": "valid address syntax"
+    },
+    {
+     "step": "mx",
+     "result": "pass",
+     "detail": "5 MX records: alt1.aspmx.l.google.com, alt2.aspmx.l.google.com"
+    },
+    {
+     "step": "provider",
+     "result": "info",
+     "detail": "Google Workspace"
+    },
+    {
+     "step": "smtp",
+     "result": "skipped",
+     "detail": "not run: outbound port 25 is blocked on this network (timed out (port 25 blocked on this network))"
+    },
+    {
+     "step": "catch_all",
+     "result": "skipped",
+     "detail": "needs an SMTP probe, so unknown"
+    }
+   ],
+   "checked_at": "2026-12-07T08:28:28.258Z"
   },
   "frontpage--avijit-sharma": {
    "channel": {
@@ -1177,7 +2193,7 @@
      "detail": "needs an SMTP probe, so unknown"
     }
    ],
-   "checked_at": "2026-12-06T19:44:34.569Z"
+   "checked_at": "2026-12-07T08:28:28.310Z"
   },
   "gimbooks--yash-agrawal": {
    "channel": {
@@ -1227,7 +2243,7 @@
      "detail": "needs an SMTP probe, so unknown"
     }
    ],
-   "checked_at": "2026-12-06T19:44:37.872Z"
+   "checked_at": "2026-12-07T08:28:28.360Z"
   },
   "gromo--ankit-khandelwal": {
    "channel": {
@@ -1277,7 +2293,7 @@
      "detail": "needs an SMTP probe, so unknown"
     }
    ],
-   "checked_at": "2026-12-06T19:44:41.060Z"
+   "checked_at": "2026-12-07T08:28:28.497Z"
   },
   "gromo--darpan-khurana": {
    "channel": {
@@ -1327,7 +2343,7 @@
      "detail": "needs an SMTP probe, so unknown"
     }
    ],
-   "checked_at": "2026-12-06T19:44:41.060Z"
+   "checked_at": "2026-12-07T08:28:28.497Z"
   },
   "gullak-money--naimisha-rao": {
    "channel": {
@@ -1377,7 +2393,7 @@
      "detail": "needs an SMTP probe, so unknown"
     }
    ],
-   "checked_at": "2026-12-06T19:44:44.255Z"
+   "checked_at": "2026-12-07T08:28:28.548Z"
   },
   "gullak-money--dilip-jain": {
    "channel": {
@@ -1427,7 +2443,7 @@
      "detail": "needs an SMTP probe, so unknown"
     }
    ],
-   "checked_at": "2026-12-06T19:44:44.255Z"
+   "checked_at": "2026-12-07T08:28:28.548Z"
   },
   "gullak-money--manthan-shah": {
    "channel": {
@@ -1477,7 +2493,7 @@
      "detail": "needs an SMTP probe, so unknown"
     }
    ],
-   "checked_at": "2026-12-06T19:44:44.255Z"
+   "checked_at": "2026-12-07T08:28:28.548Z"
   },
   "hiration--anish-raj-sikka": {
    "channel": {
@@ -1527,7 +2543,7 @@
      "detail": "needs an SMTP probe, so unknown"
     }
    ],
-   "checked_at": "2026-12-06T19:44:48.724Z"
+   "checked_at": "2026-12-07T08:28:28.624Z"
   },
   "infer--urvin-soneta": {
    "channel": null,
@@ -1575,7 +2591,7 @@
      "detail": "needs an SMTP probe, so unknown"
     }
    ],
-   "checked_at": "2026-12-06T19:44:53.419Z"
+   "checked_at": "2026-12-07T08:28:28.965Z"
   },
   "infer--suneel-matham": {
    "channel": null,
@@ -1617,7 +2633,7 @@
      "detail": "needs an SMTP probe, so unknown"
     }
    ],
-   "checked_at": "2026-12-06T19:44:53.419Z"
+   "checked_at": "2026-12-07T08:28:28.965Z"
   },
   "infer--vaibhav-saxena": {
    "channel": null,
@@ -1659,7 +2675,7 @@
      "detail": "needs an SMTP probe, so unknown"
     }
    ],
-   "checked_at": "2026-12-06T19:44:53.419Z"
+   "checked_at": "2026-12-07T08:28:28.965Z"
   },
   "inferedge--aditya-mehta": {
    "channel": {
@@ -1709,7 +2725,7 @@
      "detail": "needs an SMTP probe, so unknown"
     }
    ],
-   "checked_at": "2026-12-06T19:44:56.927Z"
+   "checked_at": "2026-12-07T08:28:29.122Z"
   },
   "inferedge--amal-dani": {
    "channel": {
@@ -1759,7 +2775,7 @@
      "detail": "needs an SMTP probe, so unknown"
     }
    ],
-   "checked_at": "2026-12-06T19:44:56.927Z"
+   "checked_at": "2026-12-07T08:28:29.122Z"
   },
   "inferedge--omkar-ghaisas": {
    "channel": {
@@ -1809,7 +2825,7 @@
      "detail": "needs an SMTP probe, so unknown"
     }
    ],
-   "checked_at": "2026-12-06T19:44:56.927Z"
+   "checked_at": "2026-12-07T08:28:29.122Z"
   },
   "infinity--sourav-choraria": {
    "channel": {
@@ -1819,14 +2835,19 @@
    "address": null,
    "display": "s•••••@infinityapp.in",
    "pattern": "first",
-   "status": "unknown",
-   "confidence": 0.25,
+   "status": "listed",
+   "confidence": 0.5,
    "steps": [
     {
      "step": "public",
      "result": "fail",
      "detail": "not published on 4 company pages read; role addresses found: support@infinityapp.in",
      "source_url": "https://www.infinityapp.in/"
+    },
+    {
+     "step": "listed",
+     "result": "info",
+     "detail": "the StartupsMap community list gives s•••••@infinityapp.in: syntax ok; domain receives mail; same domain as the company; \"first\" pattern. A third-party claim, not verified."
     },
     {
      "step": "pattern",
@@ -1859,7 +2880,7 @@
      "detail": "needs an SMTP probe, so unknown"
     }
    ],
-   "checked_at": "2026-12-06T19:45:00.163Z"
+   "checked_at": "2026-12-07T08:28:29.211Z"
   },
   "infinity--sidharth-choraria": {
    "channel": {
@@ -1909,7 +2930,7 @@
      "detail": "needs an SMTP probe, so unknown"
     }
    ],
-   "checked_at": "2026-12-06T19:45:00.163Z"
+   "checked_at": "2026-12-07T08:28:29.211Z"
   },
   "kaagaz--snehanshu-gandhi": {
    "channel": {
@@ -1959,7 +2980,7 @@
      "detail": "needs an SMTP probe, so unknown"
     }
    ],
-   "checked_at": "2026-12-06T19:45:03.257Z"
+   "checked_at": "2026-12-07T08:28:29.243Z"
   },
   "kaagaz--tamanjit-bindra": {
    "channel": {
@@ -2009,7 +3030,7 @@
      "detail": "needs an SMTP probe, so unknown"
     }
    ],
-   "checked_at": "2026-12-06T19:45:03.257Z"
+   "checked_at": "2026-12-07T08:28:29.243Z"
   },
   "kaagaz--gaurav-shrishrimal": {
    "channel": {
@@ -2059,7 +3080,154 @@
      "detail": "needs an SMTP probe, so unknown"
     }
    ],
-   "checked_at": "2026-12-06T19:45:03.258Z"
+   "checked_at": "2026-12-07T08:28:29.243Z"
+  },
+  "kailash-labs--shubham-sharma": {
+   "channel": null,
+   "address": "shubham@kailashlabs.com",
+   "display": "shubham@kailashlabs.com",
+   "pattern": "first",
+   "status": "public",
+   "confidence": 0.95,
+   "steps": [
+    {
+     "step": "public",
+     "result": "pass",
+     "detail": "published on the company site",
+     "source_url": "https://www.kailashlabs.com/"
+    },
+    {
+     "step": "listed",
+     "result": "fail",
+     "detail": "the StartupsMap community list gives s••••••@nemostation.com: syntax ok; domain receives mail; a different domain (nemostation.com) from the company's (kailashlabs.com); \"first\" pattern. A third-party claim, not verified."
+    },
+    {
+     "step": "syntax",
+     "result": "pass",
+     "detail": "valid address syntax"
+    },
+    {
+     "step": "mx",
+     "result": "pass",
+     "detail": "1 MX record: smtp.google.com"
+    },
+    {
+     "step": "provider",
+     "result": "info",
+     "detail": "Google Workspace"
+    },
+    {
+     "step": "smtp",
+     "result": "skipped",
+     "detail": "not run: outbound port 25 is blocked on this network (timed out (port 25 blocked on this network))"
+    },
+    {
+     "step": "catch_all",
+     "result": "skipped",
+     "detail": "needs an SMTP probe, so unknown"
+    }
+   ],
+   "checked_at": "2026-12-07T08:28:29.600Z"
+  },
+  "kello--mona-gandhi": {
+   "channel": {
+    "address": "careers@kello.ai",
+    "source_url": "https://kello.ai/"
+   },
+   "address": null,
+   "display": "m•••@kello.ai",
+   "pattern": "first",
+   "status": "unknown",
+   "confidence": 0.25,
+   "steps": [
+    {
+     "step": "public",
+     "result": "fail",
+     "detail": "not published on 9 company pages read; role addresses found: support@kello.ai, careers@kello.ai",
+     "source_url": "https://kello.ai"
+    },
+    {
+     "step": "pattern",
+     "result": "info",
+     "detail": "no real address at kello.ai to learn from; most common pattern guessed (\"first\"), 8 candidates in all"
+    },
+    {
+     "step": "syntax",
+     "result": "pass",
+     "detail": "valid address syntax"
+    },
+    {
+     "step": "mx",
+     "result": "pass",
+     "detail": "2 MX records: 4bwmdhdz54uxotxpot23zjrjxrhzwouevuekukrgri2m4urd6zxa.mx-verification.google.com, smtp.google.com"
+    },
+    {
+     "step": "provider",
+     "result": "info",
+     "detail": "Google Workspace"
+    },
+    {
+     "step": "smtp",
+     "result": "skipped",
+     "detail": "not run: outbound port 25 is blocked on this network (timed out (port 25 blocked on this network))"
+    },
+    {
+     "step": "catch_all",
+     "result": "skipped",
+     "detail": "needs an SMTP probe, so unknown"
+    }
+   ],
+   "checked_at": "2026-12-07T08:28:29.671Z"
+  },
+  "kello--subramanya-jingade": {
+   "channel": {
+    "address": "careers@kello.ai",
+    "source_url": "https://kello.ai/"
+   },
+   "address": null,
+   "display": "s••••••@kello.ai",
+   "pattern": "first",
+   "status": "unknown",
+   "confidence": 0.25,
+   "steps": [
+    {
+     "step": "public",
+     "result": "fail",
+     "detail": "not published on 9 company pages read; role addresses found: support@kello.ai, careers@kello.ai",
+     "source_url": "https://kello.ai"
+    },
+    {
+     "step": "pattern",
+     "result": "info",
+     "detail": "no real address at kello.ai to learn from; most common pattern guessed (\"first\"), 8 candidates in all"
+    },
+    {
+     "step": "syntax",
+     "result": "pass",
+     "detail": "valid address syntax"
+    },
+    {
+     "step": "mx",
+     "result": "pass",
+     "detail": "2 MX records: 4bwmdhdz54uxotxpot23zjrjxrhzwouevuekukrgri2m4urd6zxa.mx-verification.google.com, smtp.google.com"
+    },
+    {
+     "step": "provider",
+     "result": "info",
+     "detail": "Google Workspace"
+    },
+    {
+     "step": "smtp",
+     "result": "skipped",
+     "detail": "not run: outbound port 25 is blocked on this network (timed out (port 25 blocked on this network))"
+    },
+    {
+     "step": "catch_all",
+     "result": "skipped",
+     "detail": "needs an SMTP probe, so unknown"
+    }
+   ],
+   "checked_at": "2026-12-07T08:28:29.671Z"
   },
   "kodo--deepti-sanghi": {
    "channel": null,
@@ -2106,7 +3274,7 @@
      "detail": "needs an SMTP probe, so unknown"
     }
    ],
-   "checked_at": "2026-12-06T19:45:06.498Z"
+   "checked_at": "2026-12-07T08:28:29.833Z"
   },
   "koshex--akash-agrawal": {
    "channel": {
@@ -2156,7 +3324,7 @@
      "detail": "needs an SMTP probe, so unknown"
     }
    ],
-   "checked_at": "2026-12-06T19:45:09.886Z"
+   "checked_at": "2026-12-07T08:28:29.928Z"
   },
   "koshex--komal-kumar-gupta": {
    "channel": {
@@ -2206,7 +3374,7 @@
      "detail": "needs an SMTP probe, so unknown"
     }
    ],
-   "checked_at": "2026-12-06T19:45:09.886Z"
+   "checked_at": "2026-12-07T08:28:29.928Z"
   },
   "lab0--onkar-borade": {
    "channel": {
@@ -2256,7 +3424,7 @@
      "detail": "needs an SMTP probe, so unknown"
     }
    ],
-   "checked_at": "2026-12-06T19:45:13.234Z"
+   "checked_at": "2026-12-07T08:28:29.974Z"
   },
   "lab0--lakshya-gupta": {
    "channel": {
@@ -2306,7 +3474,7 @@
      "detail": "needs an SMTP probe, so unknown"
     }
    ],
-   "checked_at": "2026-12-06T19:45:13.234Z"
+   "checked_at": "2026-12-07T08:28:29.974Z"
   },
   "lab0--sujay-srivastava": {
    "channel": {
@@ -2356,7 +3524,7 @@
      "detail": "needs an SMTP probe, so unknown"
     }
    ],
-   "checked_at": "2026-12-06T19:45:13.234Z"
+   "checked_at": "2026-12-07T08:28:29.974Z"
   },
   "landeed--sanjay-mandava": {
    "channel": null,
@@ -2403,7 +3571,7 @@
      "detail": "needs an SMTP probe, so unknown"
     }
    ],
-   "checked_at": "2026-12-06T19:45:16.823Z"
+   "checked_at": "2026-12-07T08:28:30.043Z"
   },
   "landeed--j-richards": {
    "channel": null,
@@ -2450,7 +3618,7 @@
      "detail": "needs an SMTP probe, so unknown"
     }
    ],
-   "checked_at": "2026-12-06T19:45:16.824Z"
+   "checked_at": "2026-12-07T08:28:30.043Z"
   },
   "marketfeed--sharique-samsudheen": {
    "channel": {
@@ -2500,7 +3668,7 @@
      "detail": "needs an SMTP probe, so unknown"
     }
    ],
-   "checked_at": "2026-12-06T19:45:20.097Z"
+   "checked_at": "2026-12-07T08:28:30.112Z"
   },
   "marketfeed--sooraj-elamana": {
    "channel": {
@@ -2550,7 +3718,107 @@
      "detail": "needs an SMTP probe, so unknown"
     }
    ],
-   "checked_at": "2026-12-06T19:45:20.097Z"
+   "checked_at": "2026-12-07T08:28:30.113Z"
+  },
+  "matters-ai--keshava-murthy": {
+   "channel": {
+    "address": "hello@matters.ai",
+    "source_url": "https://www.matters.ai/"
+   },
+   "address": null,
+   "display": "k••••••@matters.ai",
+   "pattern": "first",
+   "status": "unknown",
+   "confidence": 0.25,
+   "steps": [
+    {
+     "step": "public",
+     "result": "fail",
+     "detail": "not published on 5 company pages read; role addresses found: hello@matters.ai, contact@matters.ai, careers@matters.ai",
+     "source_url": "https://matters.ai"
+    },
+    {
+     "step": "pattern",
+     "result": "info",
+     "detail": "no real address at matters.ai to learn from; most common pattern guessed (\"first\"), 8 candidates in all"
+    },
+    {
+     "step": "syntax",
+     "result": "pass",
+     "detail": "valid address syntax"
+    },
+    {
+     "step": "mx",
+     "result": "pass",
+     "detail": "3 MX records: mx1-us1.ppe-hosted.com, mx2-us1.ppe-hosted.com"
+    },
+    {
+     "step": "provider",
+     "result": "info",
+     "detail": "Google Workspace"
+    },
+    {
+     "step": "smtp",
+     "result": "skipped",
+     "detail": "not run: outbound port 25 is blocked on this network (timed out (port 25 blocked on this network))"
+    },
+    {
+     "step": "catch_all",
+     "result": "skipped",
+     "detail": "needs an SMTP probe, so unknown"
+    }
+   ],
+   "checked_at": "2026-12-07T08:28:30.339Z"
+  },
+  "matters-ai--harsh-sahu": {
+   "channel": {
+    "address": "hello@matters.ai",
+    "source_url": "https://www.matters.ai/"
+   },
+   "address": null,
+   "display": "h••••@matters.ai",
+   "pattern": "first",
+   "status": "unknown",
+   "confidence": 0.25,
+   "steps": [
+    {
+     "step": "public",
+     "result": "fail",
+     "detail": "not published on 5 company pages read; role addresses found: hello@matters.ai, contact@matters.ai, careers@matters.ai",
+     "source_url": "https://matters.ai"
+    },
+    {
+     "step": "pattern",
+     "result": "info",
+     "detail": "no real address at matters.ai to learn from; most common pattern guessed (\"first\"), 8 candidates in all"
+    },
+    {
+     "step": "syntax",
+     "result": "pass",
+     "detail": "valid address syntax"
+    },
+    {
+     "step": "mx",
+     "result": "pass",
+     "detail": "3 MX records: mx1-us1.ppe-hosted.com, mx2-us1.ppe-hosted.com"
+    },
+    {
+     "step": "provider",
+     "result": "info",
+     "detail": "Google Workspace"
+    },
+    {
+     "step": "smtp",
+     "result": "skipped",
+     "detail": "not run: outbound port 25 is blocked on this network (timed out (port 25 blocked on this network))"
+    },
+    {
+     "step": "catch_all",
+     "result": "skipped",
+     "detail": "needs an SMTP probe, so unknown"
+    }
+   ],
+   "checked_at": "2026-12-07T08:28:30.340Z"
   },
   "maya-labs--sibesh-kar": {
    "channel": {
@@ -2600,7 +3868,7 @@
      "detail": "needs an SMTP probe, so unknown"
     }
    ],
-   "checked_at": "2026-12-06T19:45:23.407Z"
+   "checked_at": "2026-12-07T08:28:30.427Z"
   },
   "maya-labs--shubham-mishra": {
    "channel": {
@@ -2650,7 +3918,7 @@
      "detail": "needs an SMTP probe, so unknown"
     }
    ],
-   "checked_at": "2026-12-06T19:45:23.407Z"
+   "checked_at": "2026-12-07T08:28:30.427Z"
   },
   "peoplebox--abhinav-chugh": {
    "channel": {
@@ -2700,7 +3968,7 @@
      "detail": "needs an SMTP probe, so unknown"
     }
    ],
-   "checked_at": "2026-12-06T19:45:27.480Z"
+   "checked_at": "2026-12-07T08:28:30.578Z"
   },
   "peoplebox--alagu-m": {
    "channel": {
@@ -2750,7 +4018,7 @@
      "detail": "needs an SMTP probe, so unknown"
     }
    ],
-   "checked_at": "2026-12-06T19:45:27.481Z"
+   "checked_at": "2026-12-07T08:28:30.578Z"
   },
   "primevault--prashant-upadhyay": {
    "channel": null,
@@ -2797,7 +4065,7 @@
      "detail": "needs an SMTP probe, so unknown"
     }
    ],
-   "checked_at": "2026-12-06T19:45:30.876Z"
+   "checked_at": "2026-12-07T08:28:30.850Z"
   },
   "primevault--vivek-kumar": {
    "channel": null,
@@ -2844,7 +4112,107 @@
      "detail": "needs an SMTP probe, so unknown"
     }
    ],
-   "checked_at": "2026-12-06T19:45:30.876Z"
+   "checked_at": "2026-12-07T08:28:30.850Z"
+  },
+  "prodoc-ai--asit-kumar-vidyarthi": {
+   "channel": {
+    "address": "sales@prodoc.ai",
+    "source_url": "https://prodoc.ai/contact"
+   },
+   "address": null,
+   "display": "a•••@prodoc.ai",
+   "pattern": "first",
+   "status": "unknown",
+   "confidence": 0.25,
+   "steps": [
+    {
+     "step": "public",
+     "result": "fail",
+     "detail": "not published on 7 company pages read; role addresses found: careers@prodoc.ai, sales@prodoc.ai, support@prodoc.ai, hello@prodoc.ai, hr@prodoc.ai",
+     "source_url": "https://prodoc.ai"
+    },
+    {
+     "step": "pattern",
+     "result": "info",
+     "detail": "no real address at prodoc.ai to learn from; most common pattern guessed (\"first\"), 8 candidates in all"
+    },
+    {
+     "step": "syntax",
+     "result": "pass",
+     "detail": "valid address syntax"
+    },
+    {
+     "step": "mx",
+     "result": "pass",
+     "detail": "1 MX record: prodoc-ai.mail.protection.outlook.com"
+    },
+    {
+     "step": "provider",
+     "result": "info",
+     "detail": "Microsoft 365"
+    },
+    {
+     "step": "smtp",
+     "result": "skipped",
+     "detail": "not run: outbound port 25 is blocked on this network (timed out (port 25 blocked on this network))"
+    },
+    {
+     "step": "catch_all",
+     "result": "skipped",
+     "detail": "needs an SMTP probe, so unknown"
+    }
+   ],
+   "checked_at": "2026-12-07T08:28:30.907Z"
+  },
+  "prodoc-ai--raghuvamshi-thakur": {
+   "channel": {
+    "address": "sales@prodoc.ai",
+    "source_url": "https://prodoc.ai/contact"
+   },
+   "address": null,
+   "display": "r••••••@prodoc.ai",
+   "pattern": "first",
+   "status": "unknown",
+   "confidence": 0.25,
+   "steps": [
+    {
+     "step": "public",
+     "result": "fail",
+     "detail": "not published on 7 company pages read; role addresses found: careers@prodoc.ai, sales@prodoc.ai, support@prodoc.ai, hello@prodoc.ai, hr@prodoc.ai",
+     "source_url": "https://prodoc.ai"
+    },
+    {
+     "step": "pattern",
+     "result": "info",
+     "detail": "no real address at prodoc.ai to learn from; most common pattern guessed (\"first\"), 8 candidates in all"
+    },
+    {
+     "step": "syntax",
+     "result": "pass",
+     "detail": "valid address syntax"
+    },
+    {
+     "step": "mx",
+     "result": "pass",
+     "detail": "1 MX record: prodoc-ai.mail.protection.outlook.com"
+    },
+    {
+     "step": "provider",
+     "result": "info",
+     "detail": "Microsoft 365"
+    },
+    {
+     "step": "smtp",
+     "result": "skipped",
+     "detail": "not run: outbound port 25 is blocked on this network (timed out (port 25 blocked on this network))"
+    },
+    {
+     "step": "catch_all",
+     "result": "skipped",
+     "detail": "needs an SMTP probe, so unknown"
+    }
+   ],
+   "checked_at": "2026-12-07T08:28:30.907Z"
   },
   "ramain--shourya-vir-jain": {
    "channel": {
@@ -2894,7 +4262,7 @@
      "detail": "needs an SMTP probe, so unknown"
     }
    ],
-   "checked_at": "2026-12-06T19:45:34.818Z"
+   "checked_at": "2026-12-07T08:28:30.979Z"
   },
   "ramain--vansh-ramani": {
    "channel": {
@@ -2944,7 +4312,97 @@
      "detail": "needs an SMTP probe, so unknown"
     }
    ],
-   "checked_at": "2026-12-06T19:45:34.818Z"
+   "checked_at": "2026-12-07T08:28:30.979Z"
+  },
+  "raven--priyansh-srivastava": {
+   "channel": null,
+   "address": "priyansh@startraven.com",
+   "display": "priyansh@startraven.com",
+   "pattern": "first",
+   "status": "public",
+   "confidence": 0.95,
+   "steps": [
+    {
+     "step": "public",
+     "result": "pass",
+     "detail": "published on the company site",
+     "source_url": "https://startraven.com/contact-us"
+    },
+    {
+     "step": "syntax",
+     "result": "pass",
+     "detail": "valid address syntax"
+    },
+    {
+     "step": "mx",
+     "result": "pass",
+     "detail": "5 MX records: alt1.aspmx.l.google.com, alt2.aspmx.l.google.com"
+    },
+    {
+     "step": "provider",
+     "result": "info",
+     "detail": "Google Workspace"
+    },
+    {
+     "step": "smtp",
+     "result": "skipped",
+     "detail": "not run: outbound port 25 is blocked on this network (timed out (port 25 blocked on this network))"
+    },
+    {
+     "step": "catch_all",
+     "result": "skipped",
+     "detail": "needs an SMTP probe, so unknown"
+    }
+   ],
+   "checked_at": "2026-12-07T08:28:31.109Z"
+  },
+  "raven--sriyansh-srivastava": {
+   "channel": null,
+   "address": null,
+   "display": "s••••••@startraven.com",
+   "pattern": "first",
+   "status": "likely",
+   "confidence": 0.7,
+   "steps": [
+    {
+     "step": "public",
+     "result": "fail",
+     "detail": "not published on 9 company pages read",
+     "source_url": "https://startraven.com"
+    },
+    {
+     "step": "pattern",
+     "result": "pass",
+     "detail": "Priyansh Srivastava's published address uses the \"first\" pattern",
+     "source_url": "https://startraven.com/contact-us"
+    },
+    {
+     "step": "syntax",
+     "result": "pass",
+     "detail": "valid address syntax"
+    },
+    {
+     "step": "mx",
+     "result": "pass",
+     "detail": "5 MX records: alt1.aspmx.l.google.com, alt2.aspmx.l.google.com"
+    },
+    {
+     "step": "provider",
+     "result": "info",
+     "detail": "Google Workspace"
+    },
+    {
+     "step": "smtp",
+     "result": "skipped",
+     "detail": "not run: outbound port 25 is blocked on this network (timed out (port 25 blocked on this network))"
+    },
+    {
+     "step": "catch_all",
+     "result": "skipped",
+     "detail": "needs an SMTP probe, so unknown"
+    }
+   ],
+   "checked_at": "2026-12-07T08:28:31.109Z"
   },
   "reclaim-protocol--madhavan-malolan": {
    "channel": {
@@ -2994,7 +4452,7 @@
      "detail": "needs an SMTP probe, so unknown"
     }
    ],
-   "checked_at": "2026-12-06T19:45:38.004Z"
+   "checked_at": "2026-12-07T08:28:31.195Z"
   },
   "reclaim-protocol--sriharsha-karamchati": {
    "channel": {
@@ -3044,7 +4502,7 @@
      "detail": "needs an SMTP probe, so unknown"
     }
    ],
-   "checked_at": "2026-12-06T19:45:38.004Z"
+   "checked_at": "2026-12-07T08:28:31.195Z"
   },
   "redapto--anirudh-pupneja": {
    "channel": {
@@ -3094,12 +4552,15 @@
      "detail": "needs an SMTP probe, so unknown"
     }
    ],
-   "checked_at": "2026-12-06T19:45:41.168Z"
+   "checked_at": "2026-12-07T08:28:31.225Z"
   },
-  "rivia-ai--samay-jain": {
-   "channel": null,
+  "ressl-ai--arushi-gandhi": {
+   "channel": {
+    "address": "hello@ressl.ai",
+    "source_url": "https://ressl.ai/"
+   },
    "address": null,
-   "display": "s••••@rivia.ai",
+   "display": "a•••••@ressl.ai",
    "pattern": "first",
    "status": "unknown",
    "confidence": 0.25,
@@ -3107,8 +4568,403 @@
     {
      "step": "public",
      "result": "fail",
+     "detail": "not published on 3 company pages read; role addresses found: hello@ressl.ai",
+     "source_url": "https://ressl.ai"
+    },
+    {
+     "step": "pattern",
+     "result": "info",
+     "detail": "no real address at ressl.ai to learn from; most common pattern guessed (\"first\"), 8 candidates in all"
+    },
+    {
+     "step": "syntax",
+     "result": "pass",
+     "detail": "valid address syntax"
+    },
+    {
+     "step": "mx",
+     "result": "pass",
+     "detail": "1 MX record: smtp.google.com"
+    },
+    {
+     "step": "provider",
+     "result": "info",
+     "detail": "Google Workspace"
+    },
+    {
+     "step": "smtp",
+     "result": "skipped",
+     "detail": "not run: outbound port 25 is blocked on this network (timed out (port 25 blocked on this network))"
+    },
+    {
+     "step": "catch_all",
+     "result": "skipped",
+     "detail": "needs an SMTP probe, so unknown"
+    }
+   ],
+   "checked_at": "2026-12-07T08:28:31.299Z"
+  },
+  "ressl-ai--abhishek-e": {
+   "channel": {
+    "address": "hello@ressl.ai",
+    "source_url": "https://ressl.ai/"
+   },
+   "address": null,
+   "display": "a••••••@ressl.ai",
+   "pattern": "first",
+   "status": "unknown",
+   "confidence": 0.25,
+   "steps": [
+    {
+     "step": "public",
+     "result": "fail",
+     "detail": "not published on 3 company pages read; role addresses found: hello@ressl.ai",
+     "source_url": "https://ressl.ai"
+    },
+    {
+     "step": "pattern",
+     "result": "info",
+     "detail": "no real address at ressl.ai to learn from; most common pattern guessed (\"first\"), 7 candidates in all"
+    },
+    {
+     "step": "syntax",
+     "result": "pass",
+     "detail": "valid address syntax"
+    },
+    {
+     "step": "mx",
+     "result": "pass",
+     "detail": "1 MX record: smtp.google.com"
+    },
+    {
+     "step": "provider",
+     "result": "info",
+     "detail": "Google Workspace"
+    },
+    {
+     "step": "smtp",
+     "result": "skipped",
+     "detail": "not run: outbound port 25 is blocked on this network (timed out (port 25 blocked on this network))"
+    },
+    {
+     "step": "catch_all",
+     "result": "skipped",
+     "detail": "needs an SMTP probe, so unknown"
+    }
+   ],
+   "checked_at": "2026-12-07T08:28:31.300Z"
+  },
+  "retape--sahil-singla": {
+   "channel": null,
+   "address": "sahil@retape.ai",
+   "display": "sahil@retape.ai",
+   "pattern": "first",
+   "status": "public",
+   "confidence": 0.95,
+   "steps": [
+    {
+     "step": "public",
+     "result": "pass",
+     "detail": "published on the company site",
+     "source_url": "https://retape.ai/"
+    },
+    {
+     "step": "listed",
+     "result": "info",
+     "detail": "the StartupsMap community list gives s••••@retape.ai: syntax ok; domain receives mail; same domain as the company; \"first\" pattern; also published on the company's own pages. A third-party claim, not verified."
+    },
+    {
+     "step": "syntax",
+     "result": "pass",
+     "detail": "valid address syntax"
+    },
+    {
+     "step": "mx",
+     "result": "pass",
+     "detail": "1 MX record: smtp.google.com"
+    },
+    {
+     "step": "provider",
+     "result": "info",
+     "detail": "Google Workspace"
+    },
+    {
+     "step": "smtp",
+     "result": "skipped",
+     "detail": "not run: outbound port 25 is blocked on this network (timed out (port 25 blocked on this network))"
+    },
+    {
+     "step": "catch_all",
+     "result": "skipped",
+     "detail": "needs an SMTP probe, so unknown"
+    }
+   ],
+   "checked_at": "2026-12-07T08:28:31.353Z"
+  },
+  "retape--ankit-goyal": {
+   "channel": null,
+   "address": null,
+   "display": "a••••@retape.ai",
+   "pattern": "first",
+   "status": "likely",
+   "confidence": 0.7,
+   "steps": [
+    {
+     "step": "public",
+     "result": "fail",
+     "detail": "not published on 2 company pages read",
+     "source_url": "https://www.retape.ai/"
+    },
+    {
+     "step": "pattern",
+     "result": "pass",
+     "detail": "Sahil Singla's published address uses the \"first\" pattern",
+     "source_url": "https://retape.ai/"
+    },
+    {
+     "step": "syntax",
+     "result": "pass",
+     "detail": "valid address syntax"
+    },
+    {
+     "step": "mx",
+     "result": "pass",
+     "detail": "1 MX record: smtp.google.com"
+    },
+    {
+     "step": "provider",
+     "result": "info",
+     "detail": "Google Workspace"
+    },
+    {
+     "step": "smtp",
+     "result": "skipped",
+     "detail": "not run: outbound port 25 is blocked on this network (timed out (port 25 blocked on this network))"
+    },
+    {
+     "step": "catch_all",
+     "result": "skipped",
+     "detail": "needs an SMTP probe, so unknown"
+    }
+   ],
+   "checked_at": "2026-12-07T08:28:31.353Z"
+  },
+  "retape--shubham-rana": {
+   "channel": null,
+   "address": null,
+   "display": "s••••••@retape.ai",
+   "pattern": "first",
+   "status": "likely",
+   "confidence": 0.7,
+   "steps": [
+    {
+     "step": "public",
+     "result": "fail",
+     "detail": "not published on 2 company pages read",
+     "source_url": "https://www.retape.ai/"
+    },
+    {
+     "step": "pattern",
+     "result": "pass",
+     "detail": "Sahil Singla's published address uses the \"first\" pattern",
+     "source_url": "https://retape.ai/"
+    },
+    {
+     "step": "syntax",
+     "result": "pass",
+     "detail": "valid address syntax"
+    },
+    {
+     "step": "mx",
+     "result": "pass",
+     "detail": "1 MX record: smtp.google.com"
+    },
+    {
+     "step": "provider",
+     "result": "info",
+     "detail": "Google Workspace"
+    },
+    {
+     "step": "smtp",
+     "result": "skipped",
+     "detail": "not run: outbound port 25 is blocked on this network (timed out (port 25 blocked on this network))"
+    },
+    {
+     "step": "catch_all",
+     "result": "skipped",
+     "detail": "needs an SMTP probe, so unknown"
+    }
+   ],
+   "checked_at": "2026-12-07T08:28:31.353Z"
+  },
+  "revspot--darshan-subash": {
+   "channel": {
+    "address": "hello@revspot.ai",
+    "source_url": "https://revspot.ai/careers.html"
+   },
+   "address": null,
+   "display": "d••••••@revspot.ai",
+   "pattern": "first",
+   "status": "unknown",
+   "confidence": 0.25,
+   "steps": [
+    {
+     "step": "public",
+     "result": "fail",
+     "detail": "not published on 4 company pages read; role addresses found: hello@revspot.ai",
+     "source_url": "https://revspot.ai"
+    },
+    {
+     "step": "pattern",
+     "result": "info",
+     "detail": "no real address at revspot.ai to learn from; most common pattern guessed (\"first\"), 8 candidates in all"
+    },
+    {
+     "step": "syntax",
+     "result": "pass",
+     "detail": "valid address syntax"
+    },
+    {
+     "step": "mx",
+     "result": "pass",
+     "detail": "5 MX records: alt1.aspmx.l.google.com, alt2.aspmx.l.google.com"
+    },
+    {
+     "step": "provider",
+     "result": "info",
+     "detail": "Google Workspace"
+    },
+    {
+     "step": "smtp",
+     "result": "skipped",
+     "detail": "not run: outbound port 25 is blocked on this network (timed out (port 25 blocked on this network))"
+    },
+    {
+     "step": "catch_all",
+     "result": "skipped",
+     "detail": "needs an SMTP probe, so unknown"
+    }
+   ],
+   "checked_at": "2026-12-07T08:28:31.391Z"
+  },
+  "revspot--chirag-wadhera": {
+   "channel": {
+    "address": "hello@revspot.ai",
+    "source_url": "https://revspot.ai/careers.html"
+   },
+   "address": null,
+   "display": "c•••••@revspot.ai",
+   "pattern": "first",
+   "status": "unknown",
+   "confidence": 0.25,
+   "steps": [
+    {
+     "step": "public",
+     "result": "fail",
+     "detail": "not published on 4 company pages read; role addresses found: hello@revspot.ai",
+     "source_url": "https://revspot.ai"
+    },
+    {
+     "step": "pattern",
+     "result": "info",
+     "detail": "no real address at revspot.ai to learn from; most common pattern guessed (\"first\"), 8 candidates in all"
+    },
+    {
+     "step": "syntax",
+     "result": "pass",
+     "detail": "valid address syntax"
+    },
+    {
+     "step": "mx",
+     "result": "pass",
+     "detail": "5 MX records: alt1.aspmx.l.google.com, alt2.aspmx.l.google.com"
+    },
+    {
+     "step": "provider",
+     "result": "info",
+     "detail": "Google Workspace"
+    },
+    {
+     "step": "smtp",
+     "result": "skipped",
+     "detail": "not run: outbound port 25 is blocked on this network (timed out (port 25 blocked on this network))"
+    },
+    {
+     "step": "catch_all",
+     "result": "skipped",
+     "detail": "needs an SMTP probe, so unknown"
+    }
+   ],
+   "checked_at": "2026-12-07T08:28:31.392Z"
+  },
+  "revspot--varun-garg": {
+   "channel": {
+    "address": "hello@revspot.ai",
+    "source_url": "https://revspot.ai/careers.html"
+   },
+   "address": null,
+   "display": "v••••@revspot.ai",
+   "pattern": "first",
+   "status": "unknown",
+   "confidence": 0.25,
+   "steps": [
+    {
+     "step": "public",
+     "result": "fail",
+     "detail": "not published on 4 company pages read; role addresses found: hello@revspot.ai",
+     "source_url": "https://revspot.ai"
+    },
+    {
+     "step": "pattern",
+     "result": "info",
+     "detail": "no real address at revspot.ai to learn from; most common pattern guessed (\"first\"), 8 candidates in all"
+    },
+    {
+     "step": "syntax",
+     "result": "pass",
+     "detail": "valid address syntax"
+    },
+    {
+     "step": "mx",
+     "result": "pass",
+     "detail": "5 MX records: alt1.aspmx.l.google.com, alt2.aspmx.l.google.com"
+    },
+    {
+     "step": "provider",
+     "result": "info",
+     "detail": "Google Workspace"
+    },
+    {
+     "step": "smtp",
+     "result": "skipped",
+     "detail": "not run: outbound port 25 is blocked on this network (timed out (port 25 blocked on this network))"
+    },
+    {
+     "step": "catch_all",
+     "result": "skipped",
+     "detail": "needs an SMTP probe, so unknown"
+    }
+   ],
+   "checked_at": "2026-12-07T08:28:31.392Z"
+  },
+  "rivia-ai--samay-jain": {
+   "channel": null,
+   "address": null,
+   "display": "s••••@rivia.ai",
+   "pattern": "first",
+   "status": "listed",
+   "confidence": 0.5,
+   "steps": [
+    {
+     "step": "public",
+     "result": "fail",
      "detail": "not published on 9 company pages read",
      "source_url": "https://rivia.ai"
+    },
+    {
+     "step": "listed",
+     "result": "info",
+     "detail": "the StartupsMap community list gives s••••@rivia.ai: syntax ok; domain receives mail; same domain as the company; \"first\" pattern. A third-party claim, not verified."
     },
     {
      "step": "pattern",
@@ -3141,7 +4997,7 @@
      "detail": "needs an SMTP probe, so unknown"
     }
    ],
-   "checked_at": "2026-12-06T19:45:44.377Z"
+   "checked_at": "2026-12-07T08:28:31.470Z"
   },
   "rocketsdr--ayush-pateria": {
    "channel": {
@@ -3191,7 +5047,7 @@
      "detail": "needs an SMTP probe, so unknown"
     }
    ],
-   "checked_at": "2026-12-06T19:45:48.029Z"
+   "checked_at": "2026-12-07T08:28:31.573Z"
   },
   "rocketsdr--keshav-chouksey": {
    "channel": {
@@ -3241,7 +5097,109 @@
      "detail": "needs an SMTP probe, so unknown"
     }
    ],
-   "checked_at": "2026-12-06T19:45:48.029Z"
+   "checked_at": "2026-12-07T08:28:31.573Z"
+  },
+  "rowboat-labs--arjun-maheswaran": {
+   "channel": {
+    "address": "founders@rowboatlabs.com",
+    "source_url": null,
+    "origin": "the StartupsMap community list (not seen on the company's own pages)"
+   },
+   "address": null,
+   "display": "a••••@rowboatlabs.com",
+   "pattern": "first",
+   "status": "unknown",
+   "confidence": 0.25,
+   "steps": [
+    {
+     "step": "public",
+     "result": "fail",
+     "detail": "not published on 9 company pages read",
+     "source_url": "https://www.rowboatlabs.com"
+    },
+    {
+     "step": "pattern",
+     "result": "info",
+     "detail": "no real address at rowboatlabs.com to learn from; most common pattern guessed (\"first\"), 8 candidates in all"
+    },
+    {
+     "step": "syntax",
+     "result": "pass",
+     "detail": "valid address syntax"
+    },
+    {
+     "step": "mx",
+     "result": "pass",
+     "detail": "5 MX records: alt1.aspmx.l.google.com, alt2.aspmx.l.google.com"
+    },
+    {
+     "step": "provider",
+     "result": "info",
+     "detail": "Google Workspace"
+    },
+    {
+     "step": "smtp",
+     "result": "skipped",
+     "detail": "not run: outbound port 25 is blocked on this network (timed out (port 25 blocked on this network))"
+    },
+    {
+     "step": "catch_all",
+     "result": "skipped",
+     "detail": "needs an SMTP probe, so unknown"
+    }
+   ],
+   "checked_at": "2026-12-07T08:28:31.777Z"
+  },
+  "rowboat-labs--ramnique-singh": {
+   "channel": {
+    "address": "founders@rowboatlabs.com",
+    "source_url": null,
+    "origin": "the StartupsMap community list (not seen on the company's own pages)"
+   },
+   "address": null,
+   "display": "r••••••@rowboatlabs.com",
+   "pattern": "first",
+   "status": "unknown",
+   "confidence": 0.25,
+   "steps": [
+    {
+     "step": "public",
+     "result": "fail",
+     "detail": "not published on 9 company pages read",
+     "source_url": "https://www.rowboatlabs.com"
+    },
+    {
+     "step": "pattern",
+     "result": "info",
+     "detail": "no real address at rowboatlabs.com to learn from; most common pattern guessed (\"first\"), 8 candidates in all"
+    },
+    {
+     "step": "syntax",
+     "result": "pass",
+     "detail": "valid address syntax"
+    },
+    {
+     "step": "mx",
+     "result": "pass",
+     "detail": "5 MX records: alt1.aspmx.l.google.com, alt2.aspmx.l.google.com"
+    },
+    {
+     "step": "provider",
+     "result": "info",
+     "detail": "Google Workspace"
+    },
+    {
+     "step": "smtp",
+     "result": "skipped",
+     "detail": "not run: outbound port 25 is blocked on this network (timed out (port 25 blocked on this network))"
+    },
+    {
+     "step": "catch_all",
+     "result": "skipped",
+     "detail": "needs an SMTP probe, so unknown"
+    }
+   ],
+   "checked_at": "2026-12-07T08:28:31.777Z"
   },
   "salarybox--nikhil-goel": {
    "channel": {
@@ -3291,7 +5249,7 @@
      "detail": "needs an SMTP probe, so unknown"
     }
    ],
-   "checked_at": "2026-12-06T19:45:55.512Z"
+   "checked_at": "2026-12-07T08:28:31.955Z"
   },
   "salarybox--peeyush-goyal": {
    "channel": {
@@ -3341,7 +5299,7 @@
      "detail": "needs an SMTP probe, so unknown"
     }
    ],
-   "checked_at": "2026-12-06T19:45:55.512Z"
+   "checked_at": "2026-12-07T08:28:31.955Z"
   },
   "salt--ankit-parasher": {
    "channel": {
@@ -3391,7 +5349,7 @@
      "detail": "needs an SMTP probe, so unknown"
     }
    ],
-   "checked_at": "2026-12-06T19:46:00.044Z"
+   "checked_at": "2026-12-07T08:28:32.015Z"
   },
   "salt--udita-pal": {
    "channel": {
@@ -3441,7 +5399,7 @@
      "detail": "needs an SMTP probe, so unknown"
     }
    ],
-   "checked_at": "2026-12-06T19:46:00.044Z"
+   "checked_at": "2026-12-07T08:28:32.015Z"
   },
   "shortloop--vishnu-vinjam": {
    "channel": {
@@ -3491,7 +5449,7 @@
      "detail": "needs an SMTP probe, so unknown"
     }
    ],
-   "checked_at": "2026-12-06T19:46:06.787Z"
+   "checked_at": "2026-12-07T08:28:32.088Z"
   },
   "shortloop--sumit-mulchandani": {
    "channel": {
@@ -3541,7 +5499,7 @@
      "detail": "needs an SMTP probe, so unknown"
     }
    ],
-   "checked_at": "2026-12-06T19:46:06.787Z"
+   "checked_at": "2026-12-07T08:28:32.088Z"
   },
   "shortloop--deepak-thakur": {
    "channel": {
@@ -3591,7 +5549,307 @@
      "detail": "needs an SMTP probe, so unknown"
     }
    ],
-   "checked_at": "2026-12-06T19:46:06.787Z"
+   "checked_at": "2026-12-07T08:28:32.088Z"
+  },
+  "slidely-ai--apoorve-singhal": {
+   "channel": {
+    "address": "support@slidely.ai",
+    "source_url": "https://slidely.ai/"
+   },
+   "address": null,
+   "display": "a••••••@slidely.ai",
+   "pattern": "first",
+   "status": "unknown",
+   "confidence": 0.25,
+   "steps": [
+    {
+     "step": "public",
+     "result": "fail",
+     "detail": "not published on 3 company pages read; role addresses found: support@slidely.ai",
+     "source_url": "https://slidely.ai/"
+    },
+    {
+     "step": "pattern",
+     "result": "info",
+     "detail": "no real address at slidely.ai to learn from; most common pattern guessed (\"first\"), 8 candidates in all"
+    },
+    {
+     "step": "syntax",
+     "result": "pass",
+     "detail": "valid address syntax"
+    },
+    {
+     "step": "mx",
+     "result": "pass",
+     "detail": "1 MX record: slidely-ai.mail.protection.outlook.com"
+    },
+    {
+     "step": "provider",
+     "result": "info",
+     "detail": "Microsoft 365"
+    },
+    {
+     "step": "smtp",
+     "result": "skipped",
+     "detail": "not run: outbound port 25 is blocked on this network (timed out (port 25 blocked on this network))"
+    },
+    {
+     "step": "catch_all",
+     "result": "skipped",
+     "detail": "needs an SMTP probe, so unknown"
+    }
+   ],
+   "checked_at": "2026-12-07T08:28:32.284Z"
+  },
+  "slidely-ai--nikhil-shah": {
+   "channel": {
+    "address": "support@slidely.ai",
+    "source_url": "https://slidely.ai/"
+   },
+   "address": null,
+   "display": "n•••••@slidely.ai",
+   "pattern": "first",
+   "status": "unknown",
+   "confidence": 0.25,
+   "steps": [
+    {
+     "step": "public",
+     "result": "fail",
+     "detail": "not published on 3 company pages read; role addresses found: support@slidely.ai",
+     "source_url": "https://slidely.ai/"
+    },
+    {
+     "step": "pattern",
+     "result": "info",
+     "detail": "no real address at slidely.ai to learn from; most common pattern guessed (\"first\"), 8 candidates in all"
+    },
+    {
+     "step": "syntax",
+     "result": "pass",
+     "detail": "valid address syntax"
+    },
+    {
+     "step": "mx",
+     "result": "pass",
+     "detail": "1 MX record: slidely-ai.mail.protection.outlook.com"
+    },
+    {
+     "step": "provider",
+     "result": "info",
+     "detail": "Microsoft 365"
+    },
+    {
+     "step": "smtp",
+     "result": "skipped",
+     "detail": "not run: outbound port 25 is blocked on this network (timed out (port 25 blocked on this network))"
+    },
+    {
+     "step": "catch_all",
+     "result": "skipped",
+     "detail": "needs an SMTP probe, so unknown"
+    }
+   ],
+   "checked_at": "2026-12-07T08:28:32.284Z"
+  },
+  "spark-studio--anushree-goenka": {
+   "channel": {
+    "address": "hello@sparkstudio.co",
+    "source_url": "https://sparkstudio.co/"
+   },
+   "address": null,
+   "display": "a••••••@sparkstudio.co",
+   "pattern": "first",
+   "status": "unknown",
+   "confidence": 0.25,
+   "steps": [
+    {
+     "step": "public",
+     "result": "fail",
+     "detail": "not published on 3 company pages read; role addresses found: hello@sparkstudio.co",
+     "source_url": "https://sparkstudio.co"
+    },
+    {
+     "step": "pattern",
+     "result": "info",
+     "detail": "no real address at sparkstudio.co to learn from; most common pattern guessed (\"first\"), 8 candidates in all"
+    },
+    {
+     "step": "syntax",
+     "result": "pass",
+     "detail": "valid address syntax"
+    },
+    {
+     "step": "mx",
+     "result": "pass",
+     "detail": "6 MX records: 65uwlu5el6hykw23qvuivr3twy6mmjzr5fbdmrdv2izhcymwtgfa.mx-verification.google.com, alt1.aspmx.l.google.com"
+    },
+    {
+     "step": "provider",
+     "result": "info",
+     "detail": "Google Workspace"
+    },
+    {
+     "step": "smtp",
+     "result": "skipped",
+     "detail": "not run: outbound port 25 is blocked on this network (timed out (port 25 blocked on this network))"
+    },
+    {
+     "step": "catch_all",
+     "result": "skipped",
+     "detail": "needs an SMTP probe, so unknown"
+    }
+   ],
+   "checked_at": "2026-12-07T08:28:32.370Z"
+  },
+  "spark-studio--namita-goel": {
+   "channel": {
+    "address": "hello@sparkstudio.co",
+    "source_url": "https://sparkstudio.co/"
+   },
+   "address": null,
+   "display": "n•••••@sparkstudio.co",
+   "pattern": "first",
+   "status": "unknown",
+   "confidence": 0.25,
+   "steps": [
+    {
+     "step": "public",
+     "result": "fail",
+     "detail": "not published on 3 company pages read; role addresses found: hello@sparkstudio.co",
+     "source_url": "https://sparkstudio.co"
+    },
+    {
+     "step": "pattern",
+     "result": "info",
+     "detail": "no real address at sparkstudio.co to learn from; most common pattern guessed (\"first\"), 8 candidates in all"
+    },
+    {
+     "step": "syntax",
+     "result": "pass",
+     "detail": "valid address syntax"
+    },
+    {
+     "step": "mx",
+     "result": "pass",
+     "detail": "6 MX records: 65uwlu5el6hykw23qvuivr3twy6mmjzr5fbdmrdv2izhcymwtgfa.mx-verification.google.com, alt1.aspmx.l.google.com"
+    },
+    {
+     "step": "provider",
+     "result": "info",
+     "detail": "Google Workspace"
+    },
+    {
+     "step": "smtp",
+     "result": "skipped",
+     "detail": "not run: outbound port 25 is blocked on this network (timed out (port 25 blocked on this network))"
+    },
+    {
+     "step": "catch_all",
+     "result": "skipped",
+     "detail": "needs an SMTP probe, so unknown"
+    }
+   ],
+   "checked_at": "2026-12-07T08:28:32.370Z"
+  },
+  "spark-studio--kaustubh-khade": {
+   "channel": {
+    "address": "hello@sparkstudio.co",
+    "source_url": "https://sparkstudio.co/"
+   },
+   "address": null,
+   "display": "k••••••@sparkstudio.co",
+   "pattern": "first",
+   "status": "unknown",
+   "confidence": 0.25,
+   "steps": [
+    {
+     "step": "public",
+     "result": "fail",
+     "detail": "not published on 3 company pages read; role addresses found: hello@sparkstudio.co",
+     "source_url": "https://sparkstudio.co"
+    },
+    {
+     "step": "pattern",
+     "result": "info",
+     "detail": "no real address at sparkstudio.co to learn from; most common pattern guessed (\"first\"), 8 candidates in all"
+    },
+    {
+     "step": "syntax",
+     "result": "pass",
+     "detail": "valid address syntax"
+    },
+    {
+     "step": "mx",
+     "result": "pass",
+     "detail": "6 MX records: 65uwlu5el6hykw23qvuivr3twy6mmjzr5fbdmrdv2izhcymwtgfa.mx-verification.google.com, alt1.aspmx.l.google.com"
+    },
+    {
+     "step": "provider",
+     "result": "info",
+     "detail": "Google Workspace"
+    },
+    {
+     "step": "smtp",
+     "result": "skipped",
+     "detail": "not run: outbound port 25 is blocked on this network (timed out (port 25 blocked on this network))"
+    },
+    {
+     "step": "catch_all",
+     "result": "skipped",
+     "detail": "needs an SMTP probe, so unknown"
+    }
+   ],
+   "checked_at": "2026-12-07T08:28:32.370Z"
+  },
+  "spark-studio--jyothika-sahajanandan": {
+   "channel": {
+    "address": "hello@sparkstudio.co",
+    "source_url": "https://sparkstudio.co/"
+   },
+   "address": null,
+   "display": "j••••••@sparkstudio.co",
+   "pattern": "first",
+   "status": "unknown",
+   "confidence": 0.25,
+   "steps": [
+    {
+     "step": "public",
+     "result": "fail",
+     "detail": "not published on 3 company pages read; role addresses found: hello@sparkstudio.co",
+     "source_url": "https://sparkstudio.co"
+    },
+    {
+     "step": "pattern",
+     "result": "info",
+     "detail": "no real address at sparkstudio.co to learn from; most common pattern guessed (\"first\"), 8 candidates in all"
+    },
+    {
+     "step": "syntax",
+     "result": "pass",
+     "detail": "valid address syntax"
+    },
+    {
+     "step": "mx",
+     "result": "pass",
+     "detail": "6 MX records: 65uwlu5el6hykw23qvuivr3twy6mmjzr5fbdmrdv2izhcymwtgfa.mx-verification.google.com, alt1.aspmx.l.google.com"
+    },
+    {
+     "step": "provider",
+     "result": "info",
+     "detail": "Google Workspace"
+    },
+    {
+     "step": "smtp",
+     "result": "skipped",
+     "detail": "not run: outbound port 25 is blocked on this network (timed out (port 25 blocked on this network))"
+    },
+    {
+     "step": "catch_all",
+     "result": "skipped",
+     "detail": "needs an SMTP probe, so unknown"
+    }
+   ],
+   "checked_at": "2026-12-07T08:28:32.370Z"
   },
   "spenny--gaurav-arora": {
    "channel": null,
@@ -3638,7 +5896,258 @@
      "detail": "needs an SMTP probe, so unknown"
     }
    ],
-   "checked_at": "2026-12-06T19:46:12.220Z"
+   "checked_at": "2026-12-07T08:28:32.474Z"
+  },
+  "stownest--sudhindra-subbarao": {
+   "channel": {
+    "address": "contact@stownest.com",
+    "source_url": "https://stownest.com/"
+   },
+   "address": null,
+   "display": "s••••••@stownest.com",
+   "pattern": "first",
+   "status": "unknown",
+   "confidence": 0.25,
+   "steps": [
+    {
+     "step": "public",
+     "result": "fail",
+     "detail": "not published on 5 company pages read; role addresses found: contact@stownest.com",
+     "source_url": "https://stownest.com"
+    },
+    {
+     "step": "pattern",
+     "result": "info",
+     "detail": "no real address at stownest.com to learn from; most common pattern guessed (\"first\"), 8 candidates in all"
+    },
+    {
+     "step": "syntax",
+     "result": "pass",
+     "detail": "valid address syntax"
+    },
+    {
+     "step": "mx",
+     "result": "pass",
+     "detail": "7 MX records: alt1.aspmx.l.google.com, alt2.aspmx.l.google.com"
+    },
+    {
+     "step": "provider",
+     "result": "info",
+     "detail": "Google Workspace"
+    },
+    {
+     "step": "smtp",
+     "result": "skipped",
+     "detail": "not run: outbound port 25 is blocked on this network (timed out (port 25 blocked on this network))"
+    },
+    {
+     "step": "catch_all",
+     "result": "skipped",
+     "detail": "needs an SMTP probe, so unknown"
+    }
+   ],
+   "checked_at": "2026-12-07T08:28:32.575Z"
+  },
+  "stownest--ramesh-chincholi": {
+   "channel": {
+    "address": "contact@stownest.com",
+    "source_url": "https://stownest.com/"
+   },
+   "address": null,
+   "display": "r•••••@stownest.com",
+   "pattern": "first",
+   "status": "unknown",
+   "confidence": 0.25,
+   "steps": [
+    {
+     "step": "public",
+     "result": "fail",
+     "detail": "not published on 5 company pages read; role addresses found: contact@stownest.com",
+     "source_url": "https://stownest.com"
+    },
+    {
+     "step": "pattern",
+     "result": "info",
+     "detail": "no real address at stownest.com to learn from; most common pattern guessed (\"first\"), 8 candidates in all"
+    },
+    {
+     "step": "syntax",
+     "result": "pass",
+     "detail": "valid address syntax"
+    },
+    {
+     "step": "mx",
+     "result": "pass",
+     "detail": "7 MX records: alt1.aspmx.l.google.com, alt2.aspmx.l.google.com"
+    },
+    {
+     "step": "provider",
+     "result": "info",
+     "detail": "Google Workspace"
+    },
+    {
+     "step": "smtp",
+     "result": "skipped",
+     "detail": "not run: outbound port 25 is blocked on this network (timed out (port 25 blocked on this network))"
+    },
+    {
+     "step": "catch_all",
+     "result": "skipped",
+     "detail": "needs an SMTP probe, so unknown"
+    }
+   ],
+   "checked_at": "2026-12-07T08:28:32.575Z"
+  },
+  "stownest--amieth-kumar": {
+   "channel": {
+    "address": "contact@stownest.com",
+    "source_url": "https://stownest.com/"
+   },
+   "address": null,
+   "display": "a•••••@stownest.com",
+   "pattern": "first",
+   "status": "unknown",
+   "confidence": 0.25,
+   "steps": [
+    {
+     "step": "public",
+     "result": "fail",
+     "detail": "not published on 5 company pages read; role addresses found: contact@stownest.com",
+     "source_url": "https://stownest.com"
+    },
+    {
+     "step": "pattern",
+     "result": "info",
+     "detail": "no real address at stownest.com to learn from; most common pattern guessed (\"first\"), 8 candidates in all"
+    },
+    {
+     "step": "syntax",
+     "result": "pass",
+     "detail": "valid address syntax"
+    },
+    {
+     "step": "mx",
+     "result": "pass",
+     "detail": "7 MX records: alt1.aspmx.l.google.com, alt2.aspmx.l.google.com"
+    },
+    {
+     "step": "provider",
+     "result": "info",
+     "detail": "Google Workspace"
+    },
+    {
+     "step": "smtp",
+     "result": "skipped",
+     "detail": "not run: outbound port 25 is blocked on this network (timed out (port 25 blocked on this network))"
+    },
+    {
+     "step": "catch_all",
+     "result": "skipped",
+     "detail": "needs an SMTP probe, so unknown"
+    }
+   ],
+   "checked_at": "2026-12-07T08:28:32.575Z"
+  },
+  "stownest--srinivasa-murthy": {
+   "channel": {
+    "address": "contact@stownest.com",
+    "source_url": "https://stownest.com/"
+   },
+   "address": null,
+   "display": "s••••••@stownest.com",
+   "pattern": "first",
+   "status": "unknown",
+   "confidence": 0.25,
+   "steps": [
+    {
+     "step": "public",
+     "result": "fail",
+     "detail": "not published on 5 company pages read; role addresses found: contact@stownest.com",
+     "source_url": "https://stownest.com"
+    },
+    {
+     "step": "pattern",
+     "result": "info",
+     "detail": "no real address at stownest.com to learn from; most common pattern guessed (\"first\"), 8 candidates in all"
+    },
+    {
+     "step": "syntax",
+     "result": "pass",
+     "detail": "valid address syntax"
+    },
+    {
+     "step": "mx",
+     "result": "pass",
+     "detail": "7 MX records: alt1.aspmx.l.google.com, alt2.aspmx.l.google.com"
+    },
+    {
+     "step": "provider",
+     "result": "info",
+     "detail": "Google Workspace"
+    },
+    {
+     "step": "smtp",
+     "result": "skipped",
+     "detail": "not run: outbound port 25 is blocked on this network (timed out (port 25 blocked on this network))"
+    },
+    {
+     "step": "catch_all",
+     "result": "skipped",
+     "detail": "needs an SMTP probe, so unknown"
+    }
+   ],
+   "checked_at": "2026-12-07T08:28:32.576Z"
+  },
+  "superapi--adithya-kavuluru": {
+   "channel": {
+    "address": "founders@trysuperapi.com",
+    "source_url": null,
+    "origin": "the StartupsMap community list (not seen on the company's own pages)"
+   },
+   "address": null,
+   "display": "a••••••@trysuperapi.com",
+   "pattern": "first",
+   "status": "unknown",
+   "confidence": 0.25,
+   "steps": [
+    {
+     "step": "public",
+     "result": "fail",
+     "detail": "not published on 1 company page read",
+     "source_url": "https://trysuperapi.com"
+    },
+    {
+     "step": "pattern",
+     "result": "info",
+     "detail": "no real address at trysuperapi.com to learn from; most common pattern guessed (\"first\"), 8 candidates in all"
+    },
+    {
+     "step": "syntax",
+     "result": "pass",
+     "detail": "valid address syntax"
+    },
+    {
+     "step": "mx",
+     "result": "pass",
+     "detail": "5 MX records: alt1.aspmx.l.google.com, alt2.aspmx.l.google.com"
+    },
+    {
+     "step": "provider",
+     "result": "info",
+     "detail": "Google Workspace"
+    },
+    {
+     "step": "smtp",
+     "result": "skipped",
+     "detail": "not run: outbound port 25 is blocked on this network (timed out (port 25 blocked on this network))"
+    },
+    {
+     "step": "catch_all",
+     "result": "skipped",
+     "detail": "needs an SMTP probe, so unknown"
+    }
+   ],
+   "checked_at": "2026-12-07T08:28:32.675Z"
   },
   "superkalam--vimal-singh-rathore": {
    "channel": {
@@ -3688,7 +6197,7 @@
      "detail": "needs an SMTP probe, so unknown"
     }
    ],
-   "checked_at": "2026-12-06T19:46:15.545Z"
+   "checked_at": "2026-12-07T08:28:32.777Z"
   },
   "superkalam--aseem-gupta": {
    "channel": {
@@ -3738,7 +6247,7 @@
      "detail": "needs an SMTP probe, so unknown"
     }
    ],
-   "checked_at": "2026-12-06T19:46:15.546Z"
+   "checked_at": "2026-12-07T08:28:32.777Z"
   },
   "surebright--manish-chauhan": {
    "channel": {
@@ -3788,7 +6297,7 @@
      "detail": "needs an SMTP probe, so unknown"
     }
    ],
-   "checked_at": "2026-12-06T19:46:19.499Z"
+   "checked_at": "2026-12-07T08:28:32.865Z"
   },
   "surebright--sanket-munjal": {
    "channel": {
@@ -3838,7 +6347,107 @@
      "detail": "needs an SMTP probe, so unknown"
     }
    ],
-   "checked_at": "2026-12-06T19:46:19.500Z"
+   "checked_at": "2026-12-07T08:28:32.865Z"
+  },
+  "vecton-ai--himanshu-goyal": {
+   "channel": {
+    "address": "hi@vecton.ai",
+    "source_url": "https://www.vecton.ai/"
+   },
+   "address": null,
+   "display": "h••••••@vecton.ai",
+   "pattern": "first",
+   "status": "unknown",
+   "confidence": 0.25,
+   "steps": [
+    {
+     "step": "public",
+     "result": "fail",
+     "detail": "not published on 5 company pages read; role addresses found: hi@vecton.ai",
+     "source_url": "https://vecton.ai"
+    },
+    {
+     "step": "pattern",
+     "result": "info",
+     "detail": "no real address at vecton.ai to learn from; most common pattern guessed (\"first\"), 8 candidates in all"
+    },
+    {
+     "step": "syntax",
+     "result": "pass",
+     "detail": "valid address syntax"
+    },
+    {
+     "step": "mx",
+     "result": "pass",
+     "detail": "1 MX record: smtp.google.com"
+    },
+    {
+     "step": "provider",
+     "result": "info",
+     "detail": "Google Workspace"
+    },
+    {
+     "step": "smtp",
+     "result": "skipped",
+     "detail": "not run: outbound port 25 is blocked on this network (timed out (port 25 blocked on this network))"
+    },
+    {
+     "step": "catch_all",
+     "result": "skipped",
+     "detail": "needs an SMTP probe, so unknown"
+    }
+   ],
+   "checked_at": "2026-12-07T08:28:32.925Z"
+  },
+  "vecton-ai--gaurav-mandlecha": {
+   "channel": {
+    "address": "hi@vecton.ai",
+    "source_url": "https://www.vecton.ai/"
+   },
+   "address": null,
+   "display": "g•••••@vecton.ai",
+   "pattern": "first",
+   "status": "unknown",
+   "confidence": 0.25,
+   "steps": [
+    {
+     "step": "public",
+     "result": "fail",
+     "detail": "not published on 5 company pages read; role addresses found: hi@vecton.ai",
+     "source_url": "https://vecton.ai"
+    },
+    {
+     "step": "pattern",
+     "result": "info",
+     "detail": "no real address at vecton.ai to learn from; most common pattern guessed (\"first\"), 8 candidates in all"
+    },
+    {
+     "step": "syntax",
+     "result": "pass",
+     "detail": "valid address syntax"
+    },
+    {
+     "step": "mx",
+     "result": "pass",
+     "detail": "1 MX record: smtp.google.com"
+    },
+    {
+     "step": "provider",
+     "result": "info",
+     "detail": "Google Workspace"
+    },
+    {
+     "step": "smtp",
+     "result": "skipped",
+     "detail": "not run: outbound port 25 is blocked on this network (timed out (port 25 blocked on this network))"
+    },
+    {
+     "step": "catch_all",
+     "result": "skipped",
+     "detail": "needs an SMTP probe, so unknown"
+    }
+   ],
+   "checked_at": "2026-12-07T08:28:32.925Z"
   },
   "volopay--rajith-shaji": {
    "channel": null,
@@ -3885,7 +6494,7 @@
      "detail": "needs an SMTP probe, so unknown"
     }
    ],
-   "checked_at": "2026-12-06T19:46:23.383Z"
+   "checked_at": "2026-12-07T08:28:33.043Z"
   },
   "volopay--rajesh-raikwar": {
    "channel": null,
@@ -3932,7 +6541,7 @@
      "detail": "needs an SMTP probe, so unknown"
     }
    ],
-   "checked_at": "2026-12-06T19:46:23.383Z"
+   "checked_at": "2026-12-07T08:28:33.043Z"
   },
   "wareiq--harsh-vaidya": {
    "channel": {
@@ -3942,14 +6551,19 @@
    "address": null,
    "display": "h••••@wareiq.com",
    "pattern": "first",
-   "status": "unknown",
-   "confidence": 0.25,
+   "status": "listed",
+   "confidence": 0.5,
    "steps": [
     {
      "step": "public",
      "result": "fail",
      "detail": "not published on 7 company pages read; role addresses found: sales@wareiq.com, support@wareiq.com",
      "source_url": "https://www.wareiq.com/"
+    },
+    {
+     "step": "listed",
+     "result": "info",
+     "detail": "the StartupsMap community list gives h••••@wareiq.com: syntax ok; domain receives mail; same domain as the company; \"first\" pattern. A third-party claim, not verified."
     },
     {
      "step": "pattern",
@@ -3982,7 +6596,7 @@
      "detail": "needs an SMTP probe, so unknown"
     }
    ],
-   "checked_at": "2026-12-06T19:46:27.766Z"
+   "checked_at": "2026-12-07T08:28:33.224Z"
   },
   "wareiq--aayush-mattoo": {
    "channel": {
@@ -4032,7 +6646,112 @@
      "detail": "needs an SMTP probe, so unknown"
     }
    ],
-   "checked_at": "2026-12-06T19:46:27.767Z"
+   "checked_at": "2026-12-07T08:28:33.224Z"
+  },
+  "waybill--rishi-laddha": {
+   "channel": {
+    "address": "hello@waybill.to",
+    "source_url": "https://www.waybill.to/"
+   },
+   "address": null,
+   "display": "r••••@waybill.to",
+   "pattern": "first",
+   "status": "listed",
+   "confidence": 0.5,
+   "steps": [
+    {
+     "step": "public",
+     "result": "fail",
+     "detail": "not published on 3 company pages read; role addresses found: hello@waybill.to",
+     "source_url": "https://www.waybill.to/"
+    },
+    {
+     "step": "listed",
+     "result": "info",
+     "detail": "the StartupsMap community list gives r••••@waybill.to: syntax ok; domain receives mail; same domain as the company; \"first\" pattern. A third-party claim, not verified."
+    },
+    {
+     "step": "pattern",
+     "result": "info",
+     "detail": "no real address at waybill.to to learn from; most common pattern guessed (\"first\"), 8 candidates in all"
+    },
+    {
+     "step": "syntax",
+     "result": "pass",
+     "detail": "valid address syntax"
+    },
+    {
+     "step": "mx",
+     "result": "pass",
+     "detail": "1 MX record: smtp.google.com"
+    },
+    {
+     "step": "provider",
+     "result": "info",
+     "detail": "Google Workspace"
+    },
+    {
+     "step": "smtp",
+     "result": "skipped",
+     "detail": "not run: outbound port 25 is blocked on this network (timed out (port 25 blocked on this network))"
+    },
+    {
+     "step": "catch_all",
+     "result": "skipped",
+     "detail": "needs an SMTP probe, so unknown"
+    }
+   ],
+   "checked_at": "2026-12-07T08:28:33.277Z"
+  },
+  "waybill--tushar-goyal": {
+   "channel": {
+    "address": "hello@waybill.to",
+    "source_url": "https://www.waybill.to/"
+   },
+   "address": null,
+   "display": "t•••••@waybill.to",
+   "pattern": "first",
+   "status": "unknown",
+   "confidence": 0.25,
+   "steps": [
+    {
+     "step": "public",
+     "result": "fail",
+     "detail": "not published on 3 company pages read; role addresses found: hello@waybill.to",
+     "source_url": "https://www.waybill.to/"
+    },
+    {
+     "step": "pattern",
+     "result": "info",
+     "detail": "no real address at waybill.to to learn from; most common pattern guessed (\"first\"), 8 candidates in all"
+    },
+    {
+     "step": "syntax",
+     "result": "pass",
+     "detail": "valid address syntax"
+    },
+    {
+     "step": "mx",
+     "result": "pass",
+     "detail": "1 MX record: smtp.google.com"
+    },
+    {
+     "step": "provider",
+     "result": "info",
+     "detail": "Google Workspace"
+    },
+    {
+     "step": "smtp",
+     "result": "skipped",
+     "detail": "not run: outbound port 25 is blocked on this network (timed out (port 25 blocked on this network))"
+    },
+    {
+     "step": "catch_all",
+     "result": "skipped",
+     "detail": "needs an SMTP probe, so unknown"
+    }
+   ],
+   "checked_at": "2026-12-07T08:28:33.277Z"
   },
   "weekday--amit-singh": {
    "channel": {
@@ -4082,7 +6801,7 @@
      "detail": "needs an SMTP probe, so unknown"
     }
    ],
-   "checked_at": "2026-12-06T19:46:30.945Z"
+   "checked_at": "2026-12-07T08:28:33.343Z"
   },
   "weekday--chetan-dalal": {
    "channel": {
@@ -4132,7 +6851,7 @@
      "detail": "needs an SMTP probe, so unknown"
     }
    ],
-   "checked_at": "2026-12-06T19:46:30.945Z"
+   "checked_at": "2026-12-07T08:28:33.343Z"
   },
   "weekday--anubhav-malik": {
    "channel": {
@@ -4182,7 +6901,7 @@
      "detail": "needs an SMTP probe, so unknown"
     }
    ],
-   "checked_at": "2026-12-06T19:46:30.945Z"
+   "checked_at": "2026-12-07T08:28:33.343Z"
   },
   "writesonic--samanyou-garg": {
    "channel": {
@@ -4232,7 +6951,7 @@
      "detail": "needs an SMTP probe, so unknown"
     }
    ],
-   "checked_at": "2026-12-06T19:46:39.107Z"
+   "checked_at": "2026-12-07T08:28:33.450Z"
   },
   "xpay--aniket-gupta": {
    "channel": {
@@ -4264,7 +6983,7 @@
     {
      "step": "mx",
      "result": "pass",
-     "detail": "2 MX records: SMTP.google.com, lva4m6nwevytmgyjiral7bqolkyuomwpmkrcfs343uea2tz5siaa.mx-verification.google.com"
+     "detail": "2 MX records: SMTP.GOOGLE.com, lva4m6nwevytmgyjiral7bqolkyuomwpmkrcfs343uea2tz5siaa.mx-verification.GOOGLE.com"
     },
     {
      "step": "provider",
@@ -4282,7 +7001,7 @@
      "detail": "needs an SMTP probe, so unknown"
     }
    ],
-   "checked_at": "2026-12-06T19:46:42.327Z"
+   "checked_at": "2026-12-07T08:28:33.632Z"
   },
   "xpay--rakshit-bansal": {
    "channel": {
@@ -4314,7 +7033,7 @@
     {
      "step": "mx",
      "result": "pass",
-     "detail": "2 MX records: SMTP.google.com, lva4m6nwevytmgyjiral7bqolkyuomwpmkrcfs343uea2tz5siaa.mx-verification.google.com"
+     "detail": "2 MX records: SMTP.GOOGLE.com, lva4m6nwevytmgyjiral7bqolkyuomwpmkrcfs343uea2tz5siaa.mx-verification.GOOGLE.com"
     },
     {
      "step": "provider",
@@ -4332,7 +7051,97 @@
      "detail": "needs an SMTP probe, so unknown"
     }
    ],
-   "checked_at": "2026-12-06T19:46:42.327Z"
+   "checked_at": "2026-12-07T08:28:33.632Z"
+  },
+  "yenmo--ashutosh-purohit": {
+   "channel": {
+    "address": "support@yenmo.in",
+    "source_url": "https://yenmo.in/"
+   },
+   "address": "ashutosh@yenmo.in",
+   "display": "ashutosh@yenmo.in",
+   "pattern": "first",
+   "status": "public",
+   "confidence": 0.95,
+   "steps": [
+    {
+     "step": "public",
+     "result": "pass",
+     "detail": "published on the company site",
+     "source_url": "https://yenmo.in/terms"
+    },
+    {
+     "step": "syntax",
+     "result": "pass",
+     "detail": "valid address syntax"
+    },
+    {
+     "step": "mx",
+     "result": "pass",
+     "detail": "5 MX records: alt1.aspmx.l.google.com, alt2.aspmx.l.google.com"
+    },
+    {
+     "step": "provider",
+     "result": "info",
+     "detail": "Google Workspace"
+    },
+    {
+     "step": "smtp",
+     "result": "skipped",
+     "detail": "not run: outbound port 25 is blocked on this network (timed out (port 25 blocked on this network))"
+    },
+    {
+     "step": "catch_all",
+     "result": "skipped",
+     "detail": "needs an SMTP probe, so unknown"
+    }
+   ],
+   "checked_at": "2026-12-07T08:28:33.673Z"
+  },
+  "yenmo--aryan-agarwal": {
+   "channel": {
+    "address": "support@yenmo.in",
+    "source_url": "https://yenmo.in/"
+   },
+   "address": "aryan@yenmo.in",
+   "display": "aryan@yenmo.in",
+   "pattern": "first",
+   "status": "public",
+   "confidence": 0.95,
+   "steps": [
+    {
+     "step": "public",
+     "result": "pass",
+     "detail": "published on the company site",
+     "source_url": "https://yenmo.in/privacy"
+    },
+    {
+     "step": "syntax",
+     "result": "pass",
+     "detail": "valid address syntax"
+    },
+    {
+     "step": "mx",
+     "result": "pass",
+     "detail": "5 MX records: alt1.aspmx.l.google.com, alt2.aspmx.l.google.com"
+    },
+    {
+     "step": "provider",
+     "result": "info",
+     "detail": "Google Workspace"
+    },
+    {
+     "step": "smtp",
+     "result": "skipped",
+     "detail": "not run: outbound port 25 is blocked on this network (timed out (port 25 blocked on this network))"
+    },
+    {
+     "step": "catch_all",
+     "result": "skipped",
+     "detail": "needs an SMTP probe, so unknown"
+    }
+   ],
+   "checked_at": "2026-12-07T08:28:33.673Z"
   },
   "zeo-route-planner--ritesh-singh": {
    "channel": null,
@@ -4379,7 +7188,57 @@
      "detail": "needs an SMTP probe, so unknown"
     }
    ],
-   "checked_at": "2026-12-06T19:46:47.279Z"
+   "checked_at": "2026-12-07T08:28:35.711Z"
+  },
+  "zoko--arjun-paul": {
+   "channel": {
+    "address": "contact@zoko.io",
+    "source_url": "https://www.zoko.io/"
+   },
+   "address": null,
+   "display": "a••••@zoko.io",
+   "pattern": "first",
+   "status": "unknown",
+   "confidence": 0.25,
+   "steps": [
+    {
+     "step": "public",
+     "result": "fail",
+     "detail": "not published on 3 company pages read; role addresses found: contact@zoko.io",
+     "source_url": "https://www.zoko.io/"
+    },
+    {
+     "step": "pattern",
+     "result": "info",
+     "detail": "no real address at zoko.io to learn from; most common pattern guessed (\"first\"), 8 candidates in all"
+    },
+    {
+     "step": "syntax",
+     "result": "pass",
+     "detail": "valid address syntax"
+    },
+    {
+     "step": "mx",
+     "result": "pass",
+     "detail": "6 MX records: alt1.aspmx.l.google.com, alt2.aspmx.l.google.com"
+    },
+    {
+     "step": "provider",
+     "result": "info",
+     "detail": "Google Workspace"
+    },
+    {
+     "step": "smtp",
+     "result": "skipped",
+     "detail": "not run: outbound port 25 is blocked on this network (timed out (port 25 blocked on this network))"
+    },
+    {
+     "step": "catch_all",
+     "result": "skipped",
+     "detail": "needs an SMTP probe, so unknown"
+    }
+   ],
+   "checked_at": "2026-12-07T08:28:35.746Z"
   }
  }
 }

@@ -14,6 +14,7 @@ import { Button, ButtonLink, Chip, Empty, EmailStatusChip, PageHead, Provenance,
 
 const STEP_LABEL: Record<EmailStep["step"], string> = {
   public: "Published by the company",
+  listed: "Given by a community list",
   pattern: "Address pattern",
   syntax: "Syntax",
   mx: "Mail server (MX)",
@@ -45,7 +46,12 @@ export function EmailAudit({ founder }: { founder: Founder }) {
       ) : null}
       {e.channel ? (
         <p className="mt-3 text-sm text-ink-2">
-          The company publishes <span className="text-ink">{e.channel.address}</span> (<SourceLink url={e.channel.source_url}>where</SourceLink>). A team inbox is often the more polite first contact.
+          {e.channel.source_url ? (
+            <>The company publishes <span className="text-ink">{e.channel.address}</span> (<SourceLink url={e.channel.source_url}>where</SourceLink>).</>
+          ) : (
+            <><span className="text-ink">{e.channel.address}</span> is given by {e.channel.origin ?? "a community list"}; it wasn&apos;t found on the company&apos;s own pages, so treat it as unverified.</>
+          )}{" "}
+          A team inbox is often the more polite first contact.
         </p>
       ) : null}
       {e.steps.length ? (

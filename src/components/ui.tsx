@@ -47,6 +47,7 @@ const EMAIL_LABEL: Record<EmailStatus, { label: string; tone: "good" | "warn" | 
   public: { label: "Public", tone: "good", mark: "●", help: "Published by the company itself; source linked." },
   verified: { label: "Verified", tone: "good", mark: "●", help: "The mail server accepted it and the domain is not catch-all." },
   likely: { label: "Likely", tone: "warn", mark: "◐", help: "Pattern learned from a real address at this domain, and the domain receives mail. Not SMTP-verified." },
+  listed: { label: "Listed (unverified)", tone: "plain", mark: "◌", help: "A community list gives this address. It passed syntax, MX and company-domain checks, but nobody has verified it." },
   unknown: { label: "Unverified guess", tone: "plain", mark: "○", help: "Most common pattern for the domain; no address at the domain to learn from, no SMTP check possible." },
   invalid: { label: "Undeliverable", tone: "flag", mark: "×", help: "The domain has no mail server, or the address was rejected." },
   not_checked: { label: "Not checked", tone: "plain", mark: "–", help: "The email pipeline has not run for this founder." },

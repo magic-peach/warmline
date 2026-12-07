@@ -98,7 +98,7 @@ function opening(item: Ranked, book: FactBook, key: string, variant: number): Dr
     return {
       text: pick(key, [
         `We have two things in common: we both studied at ${col.userFacts[0].value}, and I worked at ${co.theirFacts[0].value} too.`,
-        `I saw on your YC profile that you studied at ${col.theirFacts[0].value} and worked at ${co.theirFacts[0].value}; so did I.`,
+        `I saw on your ${s.batch ? "YC profile" : "company's site"} that you studied at ${col.theirFacts[0].value} and worked at ${co.theirFacts[0].value}; so did I.`,
       ], variant),
       factIds: [...you, ...(colId ? [colId] : []), ...(coId ? [coId] : [])],
     };
@@ -107,9 +107,9 @@ function opening(item: Ranked, book: FactBook, key: string, variant: number): Dr
     const mine = col.userFacts[0].value;
     return {
       text: pick(key, [
-        `Like you, I studied at ${mine}, so ${s.name} caught my eye on YC.`,
-        `I'm a fellow ${mine} student, and your YC profile is how I found ${s.name}.`,
-        `Your YC profile says you studied at ${col.theirFacts[0].value}, which is my college too.`,
+        `Like you, I studied at ${mine}, so ${s.name} caught my eye${s.batch ? " on YC" : ""}.`,
+        s.batch ? `I'm a fellow ${mine} student, and your YC profile is how I found ${s.name}.` : `I'm a fellow ${mine} student, which made ${s.name} stand out to me.`,
+        `Your ${s.batch ? "YC profile" : "company's site"} says you studied at ${col.theirFacts[0].value}, which is my college too.`,
       ], variant),
       factIds: [...you, ...(colId ? [colId] : []), "them:startup"],
     };
@@ -246,7 +246,7 @@ export function draftWithRules(item: Ranked, profile: Profile, facts: UserFact[]
   }
   if (body.length === 0) {
     const what = pitch(item.startup.name, item.startup.one_liner);
-    body.push({ text: what ? `I came across ${item.startup.name} on YC: ${what}.` : `I came across ${item.startup.name} on YC and liked what you're building.`, factIds: ["them:startup", "them:oneliner"] });
+    body.push({ text: what ? `I came across ${item.startup.name}${item.startup.batch ? " on YC" : ""}: ${what}.` : `I came across ${item.startup.name}${item.startup.batch ? " on YC" : ""} and liked what you're building.`, factIds: ["them:startup", "them:oneliner"] });
   }
   if (!br) {
     const me = aboutMe(profile, facts, variant);

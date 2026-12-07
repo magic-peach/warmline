@@ -28,6 +28,16 @@ const args = process.argv.slice(2);
 const limit = Number(args[args.indexOf("--limit") + 1]) || Infinity;
 const all = args.includes("--all");
 const db = JSON.parse(await readFile("data/startups.json", "utf8"));
+// Addresses two community lists give (discover.mjs). Third-party claims: checked, never verified.
+const LIST_ORIGIN = "the StartupsMap community list";
+let listed = [];
+try {
+  listed = JSON.parse(await readFile("data/private/listed-emails.json", "utf8")).filter((x) => x.startup_id);
+} catch {
+  /* discovery not run */
+}
+const listedBy = new Map();
+for (const x of listed) listedBy.set(x.startup_id, [...(listedBy.get(x.startup_id) ?? []), x.address]);
 const now = () => new Date().toISOString();
 
 // ---- DNS over HTTPS ---------------------------------------------------------------
@@ -37,12 +47,19 @@ async function doh(name, type) {
   if (dnsCache.has(key)) return dnsCache.get(key);
   const url = `https://cloudflare-dns.com/dns-query?name=${encodeURIComponent(name)}&type=${type}`;
   let answer = [];
-  try {
-    const r = await fetch(url, { headers: { accept: "application/dns-json" }, signal: AbortSignal.timeout(8000) });
-    const j = await r.json();
-    answer = (j.Answer ?? []).map((a) => a.data);
-  } catch {
-    answer = null;
+  // An empty answer is retried twice before it counts: a resolver hiccup once marked a domain
+  // with working MX records as undeliverable.
+  for (let attempt = 0; attempt < 3; attempt++) {
+    try {
+      const r = await fetch(url, { headers: { accept: "application/dns-json" }, signal: AbortSignal.timeout(8000) });
+      const j = await r.json();
+      answer = (j.Answer ?? []).filter((a) => (type === "MX" ? a.type === 15 : true)).map((a) => a.data);
+    } catch {
+      answer = null;
+    }
+    if (answer && answer.length) break;
+    if (process.env.DEBUG_DNS) console.log("empty DNS answer", type, name, attempt);
+    await new Promise((res) => setTimeout(res, 2000 * (attempt + 1)));
   }
   dnsCache.set(key, answer);
   return answer;
@@ -96,7 +113,7 @@ async function publicAddresses(startup) {
 }
 
 // ---- Run ----------------------------------------------------------------------------
-const pool = db.startups.filter((s) => all || s.hiring.signal !== "none");
+const pool = db.startups.filter((s) => all || s.hiring.signal !== "none" || listedBy.has(s.id));
 const results = {};
 const full = {};
 let count = 0;
@@ -161,7 +178,30 @@ outer: for (const s of pool) {
           detail: `no real address at ${s.domain} to learn from; most common pattern guessed ("${best?.pattern ?? "none"}"), ${cands.length} candidates in all`,
         });
     }
-    const address = publicAddress ?? best?.address ?? null;
+    // 2b. listed: an address a community list gives for this founder
+    const { first: fn } = nameParts(f.name);
+    const theirs = (listedBy.get(s.id) ?? []).find((a) => !isRoleAddress(a) && (inferPattern(a, f.name) || (fn && a.split("@")[0].includes(fn))));
+    let listedEv = null;
+    if (theirs) {
+      const dom = theirs.split("@")[1];
+      const domainOk = dom === s.domain || dom.endsWith("." + s.domain);
+      const mxL = await doh(dom, "MX");
+      const mxOk = Boolean(mxL && mxL.length);
+      const syn = SYNTAX.test(theirs);
+      const pat = inferPattern(theirs, f.name);
+      const consistent = patternFromKnown ? pat === patternFromKnown : null;
+      listedEv = { ok: syn && mxOk && domainOk, consistent };
+      const bits = [
+        syn ? "syntax ok" : "bad syntax",
+        mxOk ? "domain receives mail" : "no MX record",
+        domainOk ? "same domain as the company" : `a different domain (${dom}) from the company's (${s.domain})`,
+        pat ? `"${pat}" pattern` : "matches no usual name pattern",
+        consistent === true ? "consistent with a published address at the domain" : consistent === false ? `not the "${patternFromKnown}" pattern a published address shows` : null,
+        publicAddress === theirs ? "also published on the company's own pages" : null,
+      ].filter(Boolean);
+      steps.splice(1, 0, { step: "listed", result: listedEv.ok ? "info" : "fail", detail: `${LIST_ORIGIN} gives ${maskAddress(theirs)}: ${bits.join("; ")}. A third-party claim, not verified.` });
+    }
+    const address = publicAddress ?? (listedEv?.ok ? theirs : null) ?? best?.address ?? null;
 
     // 3. checks
     const syntaxOk = Boolean(address && SYNTAX.test(address));
@@ -184,23 +224,31 @@ outer: for (const s of pool) {
     });
     steps.push({ step: "catch_all", result: "skipped", detail: "needs an SMTP probe, so unknown" });
 
-    const { status, confidence } = statusFrom({ publicAddress, patternFromKnown, syntaxOk, hasMx, smtp: "not_run", catchAll: null });
+    const { status, confidence } = statusFrom({ publicAddress, patternFromKnown, syntaxOk, hasMx, smtp: "not_run", catchAll: null, listed: listedEv });
     // A published team address is a legitimate channel even when the founder's own isn't.
     const channel =
       found
         .filter((x) => isRoleAddress(x.address))
         .sort((a, b) => CHANNEL_ORDER.indexOf(a.address.split("@")[0]) - CHANNEL_ORDER.indexOf(b.address.split("@")[0]))[0] ?? null;
+    // No inbox on the company's pages: a team inbox a list gives, at the company's domain, labelled as such.
+    const listedInbox = channel
+      ? null
+      : (listedBy.get(s.id) ?? []).filter((a) => isRoleAddress(a) && a.endsWith("@" + s.domain)).sort((a, b) => CHANNEL_ORDER.indexOf(a.split("@")[0]) - CHANNEL_ORDER.indexOf(b.split("@")[0]))[0];
     results[f.id] = {
-      channel: channel ? { address: channel.address, source_url: channel.url } : null,
+      channel: channel
+        ? { address: channel.address, source_url: channel.url }
+        : listedInbox && hasMx
+          ? { address: listedInbox, source_url: null, origin: `${LIST_ORIGIN} (not seen on the company's own pages)` }
+          : null,
       address: publicAddress, // only public addresses are stored in the committed file
       display: publicAddress ?? (address ? maskAddress(address) : null),
-      pattern: publicAddress ? inferPattern(publicAddress, f.name) : best?.pattern ?? null,
+      pattern: publicAddress ? inferPattern(publicAddress, f.name) : listedEv?.ok ? inferPattern(theirs, f.name) : best?.pattern ?? null,
       status,
       confidence,
       steps,
       checked_at: now(),
     };
-    full[f.id] = { address, status, source_url: publicUrl, candidates: s.domain ? candidates(f.name, s.domain).map((c) => c.address) : [] };
+    full[f.id] = { address, status, source_url: publicUrl, listed: theirs ?? null, candidates: s.domain ? candidates(f.name, s.domain).map((c) => c.address) : [] };
   }
   process.stdout.write(".");
 }
@@ -216,13 +264,14 @@ for (const r of Object.values(results)) {
 await writeFile("data/emails.json", JSON.stringify({ generated_at: now(), port25: port25.ok ? "open" : "blocked", smtp_probe: probing, founders: results }, null, 1) + "\n");
 await mkdir("data/private", { recursive: true });
 await writeFile("data/private/emails-full.json", JSON.stringify(full, null, 1) + "\n");
-const withChannel = Object.values(results).filter((r) => r.channel).length;
+const withChannel = Object.values(results).filter((r) => r.channel && r.channel.source_url).length;
+const withListedChannel = Object.values(results).filter((r) => r.channel && !r.channel.source_url).length;
 const domains = new Set(pool.flatMap((s) => (s.domain ? [s.domain] : []))).size;
 const pagesRead = [...domainPages.values()].reduce((n, d) => n + d.checked.filter((c) => c.result === "read").length, 0);
 const pagesBlocked = [...domainPages.values()].reduce((n, d) => n + d.checked.filter((c) => c.result === "robots.txt disallows").length, 0);
 await writeFile(
   "data/emails-report.json",
-  JSON.stringify({ generated_at: now(), founders_checked: count, startups: pool.length, domains, pages_read: pagesRead, pages_blocked_by_robots: pagesBlocked, port25: port25.ok ? "open" : "blocked", smtp_probe: probing, status_counts: tally, founders_with_published_team_address: withChannel, providers }, null, 1) + "\n",
+  JSON.stringify({ generated_at: now(), founders_checked: count, startups: pool.length, domains, pages_read: pagesRead, pages_blocked_by_robots: pagesBlocked, port25: port25.ok ? "open" : "blocked", smtp_probe: probing, status_counts: tally, founders_with_published_team_address: withChannel, founders_with_listed_team_address: withListedChannel, providers }, null, 1) + "\n",
 );
 console.log({ founders_checked: count, status_counts: tally, withChannel, providers, pagesRead, pagesBlocked });
 void localPart;

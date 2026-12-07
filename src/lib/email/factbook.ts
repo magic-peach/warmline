@@ -46,7 +46,7 @@ export function buildFactBook(profile: Profile, facts: UserFact[], founder: Foun
     put({ id: "them:description", side: "them", label: "Description", value: startup.description, origin: ycPage, url: ycPage });
   if (founder.bio) put({ id: "them:bio", side: "them", label: "Founder bio", value: founder.bio, origin: ycPage, url: ycPage, evidence: founder.bio });
   if (startup.city) put({ id: "them:city", side: "them", label: "City", value: startup.city, origin: ycPage, url: ycPage });
-  put({ id: "them:batch", side: "them", label: "YC batch", value: `YC ${startup.batch}`, origin: ycPage, url: ycPage });
+  if (startup.batch) put({ id: "them:batch", side: "them", label: "YC batch", value: `YC ${startup.batch}`, origin: ycPage, url: ycPage });
   startup.sector_tags.forEach((t, i) => put({ id: `them:tag:${i}`, side: "them", label: "Sector", value: t, origin: ycPage, url: ycPage }));
   founder.education.forEach((e, i) => put({ id: `them:edu:${i}`, side: "them", label: "Founder education", value: e.value, origin: e.source_url, url: e.source_url, evidence: e.evidence }));
   founder.companies.forEach((e, i) => put({ id: `them:co:${i}`, side: "them", label: "Founder past company", value: e.value, origin: e.source_url, url: e.source_url, evidence: e.evidence }));

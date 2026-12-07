@@ -93,7 +93,12 @@ export function BriefCard({ s, f, baseline }: { s: Startup; f: Founder; baseline
           <p className="mt-1 text-xs text-ink-3">Hiring last checked {fmtDate(s.hiring.checked_at)}. Roles can close at any time.</p>
         </>
       ) : null}
-      <p className="mt-4 text-xs text-ink-3">Public, ToS-allowed pages only: the YC company page and the company's own site. Nothing from LinkedIn or X is fetched.</p>
+      <p className="mt-4 text-xs text-ink-3">Public, ToS-allowed pages only: the YC company page (for YC companies) and the company&apos;s own site. Nothing from LinkedIn or X is fetched.</p>
+      {s.discovered_via ? (
+        <p className="mt-1 text-xs text-ink-3">
+          {s.name} was found through a {s.discovered_via}, then checked on {s.batch ? "its YC page" : "its own site, which names the founders"}. The list itself isn&apos;t used as a source.
+        </p>
+      ) : null}
     </section>
   );
 }

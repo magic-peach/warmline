@@ -1,11 +1,12 @@
 # The startup database
 
-`startups.json` is the only pool Warmline recommends from: **92 early-stage Indian software startups and 170 founders**, built on 7 Dec 2026. It's read-only in the app and rebuilt by scripts. Every fact carries the URL it was read from and when.
+`startups.json` is the only pool Warmline recommends from: **106 early-stage Indian software startups and 201 founders**, built on 7 Dec 2026. 92 are YC companies chosen by the rule below. 14 (31 founders) were found through community lists and confirmed on primary sources (see *Community lists*). It's read-only in the app and rebuilt by scripts. Every fact carries the URL it was read from and when.
 
 ## How it's built
 
 ```sh
 npm run data:yc        # candidates + founders from public YC pages     -> data/raw/yc.json
+node scripts/data/discover.mjs  # community lists, re-checked on primary sources -> data/raw/discovered.json, data/discovery.json
 npm run data:careers   # homepage -> careers page, engineering roles     -> data/raw/careers.json
 npm run data:select    # apply data/criteria.json, merge, tag            -> data/startups.json
 npm run data:emails    # founder email pipeline (see scripts/emails/)    -> data/emails.json
@@ -25,7 +26,27 @@ The refresh re-reads each startup's public YC page (job postings) and its career
 - A page that can't be read changes nothing.
 - `hiring_baseline` is the day tracking began; a role first seen after it is shown as "New role".
 
-[`.github/workflows/refresh-hiring.yml`](../.github/workflows/refresh-hiring.yml) runs it daily at 02:30 UTC (08:00 IST) and commits the two files if they changed, using only the built-in `GITHUB_TOKEN`; no secrets. Its first run, on 7 Dec 2026, read 92 YC pages and 33 careers pages, and found 1 new role. The hosted site shows new data after its next deploy.
+[`.github/workflows/refresh-hiring.yml`](../.github/workflows/refresh-hiring.yml) runs it daily at 02:30 UTC (08:00 IST) and commits the two files if they changed, using only the built-in `GITHUB_TOKEN`; no secrets. Its first run, on 7 Dec 2026, read 92 YC pages and 33 careers pages, and found 1 new role. Companies outside YC have no YC page, so only their careers page is re-read. The hosted site shows new data after its next deploy.
+
+## Community lists (discovery only)
+
+Two StartupsMap community spreadsheets were used to find companies the YC rule can't see:
+
+- "Bengaluru AI & Agentic AI Startups 2026": 95 rows, plus 12 on its "website not confirmed" tab;
+- "Bangalore Startups Contacts": 53 rows.
+
+The raw lists sit in `data/private/community/`, which is gitignored, because they include personal addresses. Nothing in them is used as a fact. `scripts/data/discover.mjs` works like this:
+
+1. **Dedupe.** It removes duplicates within the lists and against the YC pool, by domain, normalised name and founder name. That leaves 160 rows, 156 companies, and 41 already in the pool.
+2. **Re-check on a primary source,** with the same polite fetcher.
+   - **YC companies** must pass the rule below, using yc-oss and their YC page.
+   - **Other companies** are kept only if their own site loads, names a listed founder and shows an Indian presence (a city, "Pvt Ltd", or "based/HQ … India"). The site must also describe a software product.
+   - Stage and team size are rarely on a website, so the list's funding note may only **drop** a company (Series B or later, "unicorn", $50M or more), never add one.
+3. **Record.** Kept rows carry `discovered_via: "StartupsMap community list"`, and their `sources` are the primary pages. Founders cite the page that names them.
+
+**Result:** 14 kept and 101 dropped. [`discovery.json`](discovery.json) lists every candidate with its outcome and reason. The most common reason for dropping is that no listed founder is named on the company's own pages (31), usually because the site renders only with JavaScript.
+
+**Emails from the lists** are third-party claims. They're stored privately (`data/private/listed-emails.json`) and go through the email pipeline as status `listed`: syntax, MX, same domain as the company, and consistency with any pattern published there. They're never marked verified. In the committed files, personal addresses are masked, and only standard team inboxes (support@, founders@…) appear in full.
 
 All fetching goes through `scripts/lib/polite.mjs`:
 
@@ -54,7 +75,7 @@ This is written down in `criteria.json` and applied by `scripts/data/select.mjs`
 - none of the excluded tags (hardware, aerospace, medical devices, biotech, food, real estate);
 - at least one founder listed.
 
-**Hiring signal.** An engineering role on the YC page or the careers page counts as strong (24 startups). YC marking the company as hiring, or a careers page with no engineering role, counts as weaker (23). With no signal found, a company stays in as a labelled **watchlist** entry (45): it ranks lower, and the UI says no signal was found on the date checked. I chose this over loosening "hiring" until enough companies passed.
+**Hiring signal.** An engineering role on the YC page or the careers page counts as strong (26 startups). YC marking the company as hiring, or a careers page with no engineering role, counts as weaker (28). With no signal found, a company stays in as a labelled **watchlist** entry (52): it ranks lower, and the UI says no signal was found on the date checked. I chose this over loosening "hiring" until enough companies passed.
 
 ## Fields
 
@@ -64,16 +85,16 @@ This is written down in `criteria.json` and applied by `scripts/data/select.mjs`
 
 **Rationale tags** ("why work here") are defined in `criteria.json`, each with the rule that sets it: ai-native, dev-tools, infra, saas, hiring-engineers, hiring, technical-founder, small-team, recent-batch, remote-friendly, watchlist.
 
-## Coverage, 7 Dec 2026
+## Coverage, 7 Dec 2026 (after the community-list additions)
 
 | | |
 |---|---|
-| Startups / founders | 92 / 170 |
-| Cities | Bengaluru 60, Gurugram 7, New Delhi 6, others 19 |
-| Founders with school found in their public bio | 52 |
-| Founders with past companies found | 49 |
-| Founders marked technical | 72 |
-| Careers pages: engineering roles listed / page but no eng role / no careers link found / HTTP errors | 7 / 26 / 50 / 9 |
+| Startups / founders | 106 / 201 (YC 92 / 170; from community lists 14 / 31) |
+| Cities | Bengaluru 73, Gurugram 7, New Delhi 6, Hyderabad 5, others 15 |
+| Founders with school found in their public bio | 55 |
+| Founders with past companies found | 54 |
+| Founders marked technical | 84 |
+| Careers pages: engineering roles listed / page but no eng role / no careers link found / HTTP errors | 9 / 30 / 57 / 10 |
 
 ## Emails
 

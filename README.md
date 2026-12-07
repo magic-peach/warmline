@@ -4,7 +4,7 @@ Cold emails to founders of early-stage Indian startups, built only from facts yo
 
 **Hosted:** https://warmline-eta.vercel.app · runs free, no keys, nothing to sign up for
 
-Add your CV. Warmline pulls out your schools, companies, skills and interests, each linked to the CV line it came from. It ranks founders of 92 early-stage Indian software startups by what you have in common, and drafts a short email for each. A checker marks any sentence that isn't backed by a fact, and test sends go only to you.
+Add your CV. Warmline pulls out your schools, companies, skills and interests, each linked to the CV line it came from. It ranks founders of 106 early-stage Indian software startups by what you have in common, and drafts a short email for each. A checker marks any sentence that isn't backed by a fact, and test sends go only to you.
 
 ![Review and send: the draft as a letter, checks, and the test-mode postmark](docs/screenshots/3-review-light.png)
 
@@ -60,7 +60,8 @@ flowchart LR
   subgraph Build["Build time: scripts/, polite, cached, robots.txt respected"]
     YC[yc-oss dataset + public YC pages] --> SEL[select.mjs<br/>data/criteria.json]
     CAR[company homepages + careers pages] --> SEL
-    SEL --> DB[(data/startups.json<br/>92 startups, 170 founders)]
+    SEL --> DB[(data/startups.json<br/>106 startups, 201 founders)]
+    LISTS[community lists<br/>discovery only] --> DISC[discover.mjs<br/>re-checked on YC page or own site] --> SEL
     DB --> EM[emails pipeline<br/>public, pattern, MX via DoH]
     EM --> DB
     DB --> EMB[MiniLM vectors<br/>public/data/embeddings.json]
@@ -110,15 +111,22 @@ Matching uses `all-MiniLM-L6-v2` via transformers.js (23 MB, in the browser), wi
 
 ### The data, in one paragraph
 
-92 YC-backed Indian startups (active, early stage, 2019 or later, at most 150 people, software), chosen by a written rule and a script. 47 show a hiring signal (24 with an engineering role posted); the rest are a labelled watchlist. 170 founders, with schools and past companies taken from their public bios, each with the quoted sentence and URL. See [`data/README.md`](data/README.md).
+106 early-stage Indian software startups and 201 founders:
+
+- **92 YC companies** (active, early stage, 2019 or later, at most 150 people, software), chosen by a written rule and a script.
+- **14 more**, found through two StartupsMap community lists. The lists were used for discovery only: every row was re-checked against a primary source (the YC page, or the company's own site naming a founder and an Indian presence), and the facts come from there. 101 of the lists' 156 companies were dropped and 41 were already in the pool; [`data/discovery.json`](data/discovery.json) gives the reason for each.
+
+54 show a hiring signal (26 with an engineering role posted); the rest are a labelled watchlist. Schools and past companies come from public bios, each with the quoted sentence and URL. See [`data/README.md`](data/README.md).
 
 ### Founder emails, in one table
 
-The pipeline ran on 7 Dec 2026 on the 89 founders at hiring startups: public pages first, then pattern inference, syntax, MX over DNS-over-HTTPS, and provider. An SMTP probe runs only if port 25 is open; it wasn't, so nothing is marked verified.
+The pipeline ran on 7 Dec 2026 on 146 founders: everyone at hiring startups, plus founders a community list gives an address for. The steps are public pages first, then the list's address as an unverified claim, then pattern inference, syntax, MX over DNS-over-HTTPS, and provider. An SMTP probe runs only if port 25 is open; it wasn't, so nothing is marked verified.
 
-| Public | Verified | Likely | Unverified guess | Invalid | Company publishes a team inbox |
-|---|---|---|---|---|---|
-| 2 | 0 | 1 | 86 | 0 | 68 |
+| Public | Verified | Likely | Listed (unverified) | Unverified guess | Invalid | Team inbox on the company's site |
+|---|---|---|---|---|---|---|
+| 9 | 0 | 4 | 4 | 129 | 0 | 112 (+10 only on a list) |
+
+**Pattern guesser, measured:** for the 11 founders where a list gives an address at the company's domain, our top guess (made with that address withheld) matched 11 of 11. All 11 use `first@`, the sample is small, and the list's accuracy is unknown; see [the methodology](docs/METHODOLOGY.md#email-finding-method).
 
 Guessed addresses are masked in the app and in this repo, and nothing is ever sent to them. The full method, and costs against Hunter, Snov.io and ZeroBounce, are in [`docs/METHODOLOGY.md`](docs/METHODOLOGY.md).
 
@@ -151,7 +159,7 @@ echo "MAILPIT_SMTP=127.0.0.1:1025" >> .env.local
 **Checks:**
 
 ```sh
-npm test               # 73 unit tests
+npm test               # 80 unit tests
 npm run e2e            # Playwright: the demo flow, and the founder tools + reply flow
 npm run typecheck && npm run lint
 ```
@@ -159,9 +167,11 @@ npm run typecheck && npm run lint
 **Rebuild the data** (polite and slow on purpose, cached in `data/cache/`):
 
 ```sh
-npm run data:yc && npm run data:careers && npm run data:select
+npm run data:yc && node scripts/data/discover.mjs   # lists in data/private/community/ (gitignored)
+npm run data:careers && npm run data:select
 npm run data:emails && npm run data:select && npm run data:embed
 node scripts/data/refresh-hiring.mjs   # daily in CI: .github/workflows/refresh-hiring.yml
+node scripts/emails/measure-guesser.mjs # pattern guess vs list addresses -> data/pattern-check.json
 ```
 
 ## Privacy and safety
@@ -174,7 +184,7 @@ node scripts/data/refresh-hiring.mjs   # daily in CI: .github/workflows/refresh-
 
 ## Limitations
 
-- The pool is YC companies only (one source with clean founder data and clear terms), so other good startups are missing.
+- The pool is mostly YC companies (one source with clean founder data and clear terms). Community lists added 14 more, but only where the company's own site could be read and named a founder, so JavaScript-only sites and other good startups are still missing.
 - Founder emails are mostly unverified guesses, because port 25 is blocked on most networks. They're shown masked, with their confidence.
 - The rules extractor handles conventional CVs. Scanned PDFs need the form.
 - The truthfulness check catches invented names, numbers and acronyms, not every false sentence. Read before you send.

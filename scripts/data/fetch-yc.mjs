@@ -8,10 +8,11 @@
 //    (no avatars: their URLs are short-lived signed links).
 //
 // Output: data/raw/yc.json. Usage: node scripts/data/fetch-yc.mjs
-import { mkdir, readFile, writeFile } from "node:fs/promises";
+import { mkdir, writeFile } from "node:fs/promises";
 import { cachedFetch } from "../lib/polite.mjs";
+import { prefilter } from "./prefilter.mjs";
+export { prefilter };
 
-const criteria = JSON.parse(await readFile("data/criteria.json", "utf8"));
 const LIST_URL = "https://yc-oss.github.io/api/companies/all.json";
 
 const decode = (s) =>
@@ -21,24 +22,6 @@ const decode = (s) =>
     .replace(/&lt;/g, "<")
     .replace(/&gt;/g, ">")
     .replace(/&amp;/g, "&");
-
-const batchYear = (b) => Number((b ?? "").match(/(\d{4})/)?.[1] ?? 0);
-
-export function prefilter(c) {
-  const inIndia =
-    (c.regions ?? []).includes("India") || /\bIndia\b/.test(c.all_locations ?? "");
-  if (!inIndia) return false;
-  if (!criteria.status.includes(c.status)) return false;
-  if (!criteria.stage.includes(c.stage)) return false;
-  if (batchYear(c.batch) < criteria.min_batch_year) return false;
-  if ((c.team_size ?? 0) > criteria.max_team_size) return false;
-  const tags = c.tags ?? [];
-  if (tags.some((t) => criteria.exclude_tags.includes(t))) return false;
-  const software =
-    tags.some((t) => criteria.software_tags.includes(t)) ||
-    criteria.software_industries.includes(c.industry);
-  return software;
-}
 
 const list = await cachedFetch(LIST_URL);
 if (list.status !== 200) throw new Error(`yc-oss list: HTTP ${list.status}`);

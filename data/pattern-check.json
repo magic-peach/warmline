@@ -1,0 +1,139 @@
+{
+ "generated_at": "2026-12-07T08:27:10.747Z",
+ "what": "Our top pattern guess vs a founder address a StartupsMap community list gives at the company's own domain. The listed address is withheld from the guesser.",
+ "n": 11,
+ "matches": 11,
+ "match_rate": 1,
+ "listed_patterns": {
+  "first": 11
+ },
+ "also_published_on_company_pages": 3,
+ "caveats": [
+  "Small sample.",
+  "The list's own accuracy is unknown; its addresses are not verified either.",
+  "Lists tend to carry short, published addresses, which favours a first-name guess; the real rate on unlisted founders may be lower."
+ ],
+ "rows": [
+  {
+   "startup": "Efficient Computation Inc.",
+   "in_database": true,
+   "listed": "s••••••@ecomp.so",
+   "listed_pattern": "first",
+   "guess": "s••••••@ecomp.so",
+   "guess_pattern": "first",
+   "guess_basis": "most common pattern (no evidence)",
+   "match": true,
+   "listed_address_on_company_pages": true
+  },
+  {
+   "startup": "Dialflo",
+   "in_database": true,
+   "listed": "a••••••@dialflo.ai",
+   "listed_pattern": "first",
+   "guess": "a••••••@dialflo.ai",
+   "guess_pattern": "first",
+   "guess_basis": "most common pattern (no evidence)",
+   "match": true,
+   "listed_address_on_company_pages": true
+  },
+  {
+   "startup": "Waybill",
+   "in_database": true,
+   "listed": "r••••@waybill.to",
+   "listed_pattern": "first",
+   "guess": "r••••@waybill.to",
+   "guess_pattern": "first",
+   "guess_basis": "most common pattern (no evidence)",
+   "match": true,
+   "listed_address_on_company_pages": false
+  },
+  {
+   "startup": "Infinity",
+   "in_database": true,
+   "listed": "s•••••@infinityapp.in",
+   "listed_pattern": "first",
+   "guess": "s•••••@infinityapp.in",
+   "guess_pattern": "first",
+   "guess_basis": "most common pattern (no evidence)",
+   "match": true,
+   "listed_address_on_company_pages": false
+  },
+  {
+   "startup": "Rivia.AI",
+   "in_database": true,
+   "listed": "s••••@rivia.ai",
+   "listed_pattern": "first",
+   "guess": "s••••@rivia.ai",
+   "guess_pattern": "first",
+   "guess_basis": "most common pattern (no evidence)",
+   "match": true,
+   "listed_address_on_company_pages": false
+  },
+  {
+   "startup": "Retape",
+   "in_database": true,
+   "listed": "s••••@retape.ai",
+   "listed_pattern": "first",
+   "guess": "s••••@retape.ai",
+   "guess_pattern": "first",
+   "guess_basis": "most common pattern (no evidence)",
+   "match": true,
+   "listed_address_on_company_pages": true
+  },
+  {
+   "startup": "WareIQ",
+   "in_database": true,
+   "listed": "h••••@wareiq.com",
+   "listed_pattern": "first",
+   "guess": "h••••@wareiq.com",
+   "guess_pattern": "first",
+   "guess_basis": "most common pattern (no evidence)",
+   "match": true,
+   "listed_address_on_company_pages": false
+  },
+  {
+   "startup": "bentolabs.ai",
+   "in_database": false,
+   "listed": "a••••••@bentolabs.ai",
+   "listed_pattern": "first",
+   "guess": "a••••••@bentolabs.ai",
+   "guess_pattern": "first",
+   "guess_basis": "most common pattern (no evidence)",
+   "match": true,
+   "listed_address_on_company_pages": false
+  },
+  {
+   "startup": "cheq.money",
+   "in_database": false,
+   "listed": "s••••••@cheq.money",
+   "listed_pattern": "first",
+   "guess": "s••••••@cheq.money",
+   "guess_pattern": "first",
+   "guess_basis": "most common pattern (no evidence)",
+   "match": true,
+   "listed_address_on_company_pages": false
+  },
+  {
+   "startup": "explorex.co",
+   "in_database": false,
+   "listed": "m•••••@explorex.co",
+   "listed_pattern": "first",
+   "guess": "m•••••@explorex.co",
+   "guess_pattern": "first",
+   "guess_basis": "most common pattern (no evidence)",
+   "match": true,
+   "listed_address_on_company_pages": false
+  },
+  {
+   "startup": "vahan.ai",
+   "in_database": false,
+   "listed": "m•••••@vahan.ai",
+   "listed_pattern": "first",
+   "guess": "m•••••@vahan.ai",
+   "guess_pattern": "first",
+   "guess_basis": "most common pattern (no evidence)",
+   "match": true,
+   "listed_address_on_company_pages": false
+  }
+ ]
+}

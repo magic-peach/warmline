@@ -84,9 +84,11 @@ export type Evidence = {
   hasMx: boolean;
   smtp?: "accepted" | "rejected" | "not_run";
   catchAll?: boolean | null; // null = unknown
+  /** A third-party list gives an address; ok = syntax, MX and the company's domain all check out. */
+  listed?: { ok: boolean; consistent: boolean | null } | null;
 };
 
-export type Status = "public" | "verified" | "likely" | "unknown" | "invalid";
+export type Status = "public" | "verified" | "likely" | "listed" | "unknown" | "invalid";
 
 /**
  * The status rule. "verified" needs an SMTP acceptance on a domain shown not to be
@@ -98,6 +100,8 @@ export function statusFrom(e: Evidence): { status: Status; confidence: number } 
   if (e.smtp === "rejected") return { status: "invalid", confidence: 0.1 };
   if (e.smtp === "accepted" && e.catchAll === false) return { status: "verified", confidence: 0.9 };
   if (e.patternFromKnown) return { status: "likely", confidence: e.catchAll === true ? 0.55 : 0.7 };
+  // A community list's claim: better than a blind guess, never "verified".
+  if (e.listed?.ok) return { status: "listed", confidence: e.listed.consistent === false ? 0.35 : 0.5 };
   return { status: "unknown", confidence: 0.25 };
 }
 

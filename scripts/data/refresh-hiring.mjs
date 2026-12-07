@@ -27,7 +27,8 @@ const tally = { checked: 0, yc_ok: 0, yc_failed: 0, careers_ok: 0, careers_faile
 
 for (const s of db.startups) {
   tally.checked++;
-  const ycUrl = s.sources.find((x) => /ycombinator\.com\/companies\//.test(x.url))?.url ?? s.founders[0]?.source_url;
+  // Companies found via a community list may have no YC page; then only the careers page is read.
+  const ycUrl = s.sources.find((x) => /ycombinator\.com\/companies\//.test(x.url))?.url ?? [s.founders[0]?.source_url].find((u) => /ycombinator\.com\/companies\//.test(u ?? ""));
   let seen = [];
   let ok = false;
   let ycHiring = false;

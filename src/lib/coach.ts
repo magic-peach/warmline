@@ -109,7 +109,7 @@ export function coachTips(item: Ranked, facts: UserFact[], book: FactBook, draft
   const bio = book.get("them:bio");
   if (bio)
     for (const f of facts.filter((x) => (x.kind === "skill" || x.kind === "company") && x.value.length > 2 && has(bio.value, x.value)))
-      add(`bio-${f.id}`, `Pick up on ${f.value} from their bio`, `Their YC bio mentions ${f.value}, and so does your CV.`, you(f), bio, f.kind === "company" ? `Your bio mentions ${f.value}, where I worked too.` : `Your bio mentions ${f.value}, which I've worked with as well.`);
+      add(`bio-${f.id}`, `Pick up on ${f.value} from their bio`, `Their ${s.batch ? "YC bio" : "bio on their company site"} mentions ${f.value}, and so does your CV.`, you(f), bio, f.kind === "company" ? `Your bio mentions ${f.value}, where I worked too.` : `Your bio mentions ${f.value}, which I've worked with as well.`);
   const loc = facts.find((f) => f.kind === "location");
   const city = book.get("them:city");
   if (loc && city && has(loc.value, city.value) && !has(body, city.value))

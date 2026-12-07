@@ -16,7 +16,7 @@ type Report = {
   providers: Record<string, number>;
 };
 
-const ORDER: EmailStatus[] = ["public", "verified", "likely", "unknown", "invalid", "not_checked"];
+const ORDER: EmailStatus[] = ["public", "verified", "likely", "listed", "unknown", "invalid", "not_checked"];
 
 export function DataPage() {
   const data = useStartups();
@@ -139,7 +139,7 @@ export function DataPage() {
                     <span className="block max-w-xs text-xs text-ink-3">{s.one_liner}</span>
                   </td>
                   <td className="px-4 py-2.5 text-ink-2">{s.city ?? "–"}</td>
-                  <td className="px-4 py-2.5 text-ink-2">{s.batch}</td>
+                  <td className="px-4 py-2.5 text-ink-2">{s.batch ?? "Not YC"}</td>
                   <td className="px-4 py-2.5 tabular-nums text-ink-2">{s.team_size ?? "–"}</td>
                   <td className="px-4 py-2.5">
                     {s.founders.map((f) => (
@@ -177,7 +177,7 @@ function EmailAuditTable({ startups }: { startups: StartupDb["startups"] }) {
           Email finder audit, every founder checked
         </h2>
         <div className="flex flex-wrap gap-1" role="group" aria-label="Filter by status">
-          {(["all", "public", "likely", "unknown", "invalid"] as const).map((s) => (
+          {(["all", "public", "likely", "listed", "unknown", "invalid"] as const).map((s) => (
             <button key={s} type="button" aria-pressed={status === s} onClick={() => setStatus(s)} className={`rounded-full border px-3 py-1 text-xs capitalize ${status === s ? "border-ink bg-ink text-paper" : "border-rule text-ink-2 hover:border-ink-3"}`}>
               {s === "unknown" ? "unverified guess" : s}
             </button>
@@ -220,7 +220,7 @@ function EmailAuditTable({ startups }: { startups: StartupDb["startups"] }) {
                     {step(f, "provider")?.detail ?? step(f, "mx")?.detail}
                   </td>
                   <td className="px-4 py-2.5 text-xs text-ink-3">{step(f, "smtp")?.result === "skipped" ? "not run" : step(f, "smtp")?.result}</td>
-                  <td className="px-4 py-2.5 text-xs">{f.email.channel ? <SourceLink url={f.email.channel.source_url}>{f.email.channel.address}</SourceLink> : <span className="text-ink-3">–</span>}</td>
+                  <td className="px-4 py-2.5 text-xs">{f.email.channel ? (f.email.channel.source_url ? <SourceLink url={f.email.channel.source_url}>{f.email.channel.address}</SourceLink> : <span title={f.email.channel.origin}>{f.email.channel.address} <span className="text-ink-3">(listed)</span></span>) : <span className="text-ink-3">–</span>}</td>
                 </tr>
               );
             })}

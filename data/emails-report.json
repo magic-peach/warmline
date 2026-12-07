@@ -1,21 +1,23 @@
 {
- "generated_at": "2026-12-06T19:46:47.284Z",
- "founders_checked": 89,
- "startups": 47,
- "domains": 47,
- "pages_read": 232,
- "pages_blocked_by_robots": 0,
+ "generated_at": "2026-12-07T08:28:35.751Z",
+ "founders_checked": 146,
+ "startups": 75,
+ "domains": 75,
+ "pages_read": 364,
+ "pages_blocked_by_robots": 9,
  "port25": "blocked",
  "smtp_probe": false,
  "status_counts": {
-  "unknown": 86,
-  "likely": 1,
-  "public": 2
+  "unknown": 129,
+  "public": 9,
+  "likely": 4,
+  "listed": 4
  },
- "founders_with_published_team_address": 68,
+ "founders_with_published_team_address": 112,
+ "founders_with_listed_team_address": 10,
  "providers": {
-  "Google Workspace": 85,
-  "Zoho Mail": 1,
-  "Microsoft 365": 3
+  "Google Workspace": 137,
+  "Microsoft 365": 8,
+  "Zoho Mail": 1
  }
 }

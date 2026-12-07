@@ -18,25 +18,31 @@ I kept the scope to what a student would really use in a week of outreach: 5 to 
 
 ## Data sourcing
 
-The pool is 92 startups and 170 founders, rebuilt by scripts from public pages (details in `data/README.md`).
+The pool is 106 startups and 201 founders, rebuilt by scripts from public pages (details in `data/README.md`): 92 YC companies chosen by a written rule, plus 14 companies (31 founders) that two community lists pointed to and that I then confirmed on primary sources.
 
 - **Candidates.** I used the open [yc-oss](https://github.com/yc-oss/api) dataset of YC's public directory (6,414 companies) and filtered it by a written rule in `data/criteria.json`: India, active, early stage, 2019 batch or later, at most 150 people, a software tag, no hardware/health/food/real-estate tags, at least one founder listed.
 - **Founders.** I read them from each company's public YC page: name, title, bio, links. robots.txt there allows `/companies/<slug>` and disallows only the search URLs, which I didn't use. No logins anywhere.
-- **Hiring.** I read the company homepage, followed it to a careers page or a known applicant-tracking page, and looked for engineering roles. 24 startups have an engineering role posted, 23 have a weaker signal, and 45 have none found. I kept the last group as a labelled **watchlist** rather than loosen the definition of "hiring", because a student may still want to write to them, and the UI says plainly that no signal was found on the date checked. A daily job (below) keeps the hiring fields fresh.
-- **Founder facts.** School and past companies come from the founder's own bio and keep the exact sentence as evidence. 52 founders have a school and 49 have past companies. The rest have bios too thin to say.
+- **Community lists, for discovery only.** Two StartupsMap community spreadsheets (Bengaluru AI & agentic startups 2026, with its "website not confirmed" tab; Bangalore startups contacts) gave 160 rows, 156 distinct companies. None of their facts are used. `scripts/data/discover.mjs` removes duplicates by domain, name and founder name, then re-checks each new company through the same polite fetcher:
+  - **YC companies** go through the same rule as above, using yc-oss and the YC page.
+  - **Other companies** are kept only if their own site loads, names at least one listed founder, and shows an Indian presence (an Indian city, an Indian company name such as "Pvt Ltd", or "based in/HQ … India"; event and customer lines don't count). The site must also describe a software product. Stage and team size usually aren't on a website, so the list's funding note was only allowed to *remove* a company (Series B or later, "unicorn", or $50M or more raised), never to add one. These companies have no team size on record, and the UI says "Not YC".
+  - **Outcome:** 41 were already in the pool, 14 were kept, and 101 were dropped. The reasons for dropping were: no listed founder named on the company's own pages (31; mostly JavaScript-only sites); YC companies that fail the rule (22: growth stage, acquired, US-based, excluded or no software tag, or batch before 2019); no Indian presence on the site (16); no founder named in the list (11); the site couldn't be read (7); excluded sector (6); late stage (3); no website (3); a YC page belonging to a different company (1); and no software product (1).
+  - Every kept row has `discovered_via: "StartupsMap community list"`, and its sources are the primary pages. The full audit, with every candidate and its reason, is `data/discovery.json`.
+- **Hiring.** I read the company homepage, followed it to a careers page or a known applicant-tracking page, and looked for engineering roles. Across the 106, 26 startups have an engineering role posted, 28 have a weaker signal, and 52 have none found. I kept the last group as a labelled **watchlist** rather than loosen the definition of "hiring", because a student may still want to write to them, and the UI says plainly that no signal was found on the date checked. A daily job (below) keeps the hiring fields fresh.
+- **Founder facts.** School and past companies come from the founder's own bio and keep the exact sentence as evidence. 55 founders have a school and 54 have past companies (for the 14 companies outside YC, this comes from the team text on their own about pages). The rest have bios too thin to say.
 - **Politeness.** Every request checks robots.txt, waits 2 s per host, is cached on disk, and says who it is in its user agent. The first build fetched and cached 712 responses between 00:57 and 01:16 IST on 7 Dec 2026, according to the cache files' own timestamps.
 - **Hiring refresh.** `scripts/data/refresh-hiring.mjs` re-reads each startup's public YC page (job postings) and its careers page through the same polite fetcher, and records when each role was first and last seen (`data/hiring-history.json`). A GitHub Action runs it daily at 08:00 IST and commits the data if it changed; it needs no secrets. Its first run in CI read all 92 YC pages and 33 careers pages, and found 1 role that hadn't been there in the morning. The hosted site picks the data up on its next deploy.
 
-Things I chose not to use: LinkedIn (its terms forbid scraping), Crunchbase and Tracxn (logins and paywalls), and other VC portfolio pages. The portfolio pages are mostly JavaScript-rendered and rarely name founders, so they'd have added companies without the founder facts matching depends on. That's the main reason the pool is 92 rather than 120.
+Things I chose not to use: LinkedIn (its terms forbid scraping), Crunchbase and Tracxn (logins and paywalls), and other VC portfolio pages. The portfolio pages are mostly JavaScript-rendered and rarely name founders, so they'd have added companies without the founder facts matching depends on. That's the main reason the YC pool is 92 rather than 120. The community lists were a way round that: they name the companies, and I confirm each one on a page I can cite.
 
 ## Email-finding method
 
-The pipeline is in `scripts/emails/`. I ran it on the 89 founders of the 47 startups with a hiring signal, on 7 Dec 2026. Each founder goes through these steps, and each step is recorded as evidence shown in the UI:
+The pipeline is in `scripts/emails/`. I ran it on 7 Dec 2026 on 146 founders at 75 startups: everyone at the 54 startups with a hiring signal, plus founders at watchlist startups for whom a community list gives an address. Each founder goes through these steps, and each step is recorded as evidence shown in the UI:
 
 1. **Public first.** Read the company's own home, about, team, contact, privacy, terms and careers pages. An address counts as the founder's only if it matches their name. Privacy pages turned out to be useful: Indian companies often name a grievance officer there.
-2. **Pattern.** If a real person at the domain has a published address, learn the pattern (`first@`, `first.last@`, …) from it. Otherwise rank the usual patterns by how common they are, and say that this is a guess.
-3. **Syntax**, then **MX** over DNS-over-HTTPS (Cloudflare), then **mail provider** from the MX hosts.
-4. **SMTP probe and catch-all test, only if outbound port 25 works.** The script tests this first. On my network it timed out, so it reports "port 25 blocked" and skips the probe rather than pretending.
+2. **Listed by a community list.** If a list gives this founder's address, it's a third-party claim. It's recorded with that origin and checked: syntax, MX, whether it's at the company's own domain, and whether it fits a pattern seen in a published address there. It's never marked verified. A team inbox from a list (support@, founders@) is shown as one only if it's at the company's domain and the company's own pages don't already publish one, and it's labelled as coming from the list.
+3. **Pattern.** If a real person at the domain has a published address, learn the pattern (`first@`, `first.last@`, …) from it. Otherwise rank the usual patterns by how common they are, and say that this is a guess.
+4. **Syntax**, then **MX** over DNS-over-HTTPS (Cloudflare), then **mail provider** from the MX hosts. An empty DNS answer is retried twice before it counts. One run had marked a domain with working MX as undeliverable.
+5. **SMTP probe and catch-all test, only if outbound port 25 works.** The script tests this first. On my network it timed out, so it reports "port 25 blocked" and skips the probe rather than pretending.
 
 **Status rule.** This lives in `src/lib/emailfinder/patterns.ts` and is unit-tested:
 
@@ -45,22 +51,33 @@ The pipeline is in `scripts/emails/`. I ran it on the 89 founders of the 47 star
 | **Public** | Published by the company itself, with the URL. |
 | **Verified** | The mail server accepted the address *and* the domain is not catch-all. Never set without an SMTP acceptance. |
 | **Likely** | The pattern was learned from a real address at the domain, and the domain has MX. |
+| **Listed (unverified)** | A community list gives the address, and it passes syntax, MX and company-domain checks. Confidence is 50%, or 35% if it contradicts a pattern seen on the company's pages. |
 | **Unverified guess** (unknown) | The most common pattern, MX ok, no evidence. |
 | **Invalid** | No MX record, or the address was rejected. |
 
-**Results, 89 founders, 7 Dec 2026:**
+**Results, 146 founders, 7 Dec 2026:**
 
 | Status | Founders |
 |---|---|
-| Public | 2 |
+| Public | 9 |
 | Verified | 0 (no SMTP probing possible from this network) |
-| Likely | 1 |
-| Unverified guess | 86 |
+| Likely | 4 |
+| Listed (unverified) | 4 |
+| Unverified guess | 129 |
 | Invalid | 0 |
 
-- **Mail providers:** Google Workspace 85, Microsoft 365 3, Zoho 1.
-- **Coverage:** 232 company pages were read and none were blocked by robots.txt.
-- **Team inboxes:** 68 of the 89 founders' companies publish one (hello@, founders@, careers@…). The profile shows it, because it's often the more polite first contact.
+- **Mail providers:** Google Workspace 137, Microsoft 365 8, Zoho 1.
+- **Coverage:** 364 company pages were read; robots.txt blocked 9.
+- **Team inboxes:** 112 of the 146 founders' companies publish one on their own pages (hello@, founders@, careers@…). For 10 more, only a community list gives one. The profile shows the inbox, because it's often the more polite first contact.
+
+**How good is the pattern guess? A measured, small test.** For 11 founders, a community list gives an address at the company's own domain that matches the founder's name. I withheld that address and ran the guesser as it would run without it: public pages, then a pattern from a teammate's published address, then the most common pattern. **Its top guess matched the listed address for 11 of 11 founders** (`scripts/emails/measure-guesser.mjs`, `data/pattern-check.json`). Caveats:
+
+- n = 11.
+- All 11 listed addresses are `first@`, which is also the guesser's default, so this tests one pattern, not the ranking.
+- The list's own accuracy is unknown; its addresses aren't verified either.
+- Lists carry addresses someone found published. 3 of the 11 were also on the company's own pages. Those skew towards short, public addresses, so the rate for founders no list covers is probably lower.
+
+What it does show is that, where there's any evidence, small Indian startups mostly use `first@`. It doesn't show that a guessed address is deliverable.
 
 This is an honest result, not a good-looking one. Founders of small Indian startups rarely publish their own address, and without port 25 a pattern guess can't be verified. That's why Warmline **masks guessed addresses**, never sends to them, and shows a confidence number with every status. On a host with port 25 open, the SMTP step would move some guesses to verified or invalid. Catch-all domains would stay unknown even then. I didn't measure how many of these domains are catch-all, because that also needs port 25.
 
@@ -94,7 +111,7 @@ This is an honest result, not a good-looking one. Founders of small Indian start
 
 **Reasons.** Each person gets 2 or 3 "why relevant" reasons, generated only from a part that scored. Each carries the user fact (with its CV line) and the founder fact (with its URL and quote), and opens on click.
 
-**Drafts.** Drafts are at most 120 words, with one ask. There are three tones (warm, direct, formal), three subject lines, single-sentence rewording, and follow-ups for day 4 and day 9. The template tier opens with what you share, then ties your closest CV project to what the startup builds in one sentence ("I built Askdocs, a RAG assistant over college notes…, which is close to the AI work RocketSDR does"). It uses the CV's own words and picks phrasing per founder by a stable hash, so drafts vary but are reproducible. A unit test drafts for all 170 founders in 3 tones and 3 variants and requires every draft to pass the checker.
+**Drafts.** Drafts are at most 120 words, with one ask. There are three tones (warm, direct, formal), three subject lines, single-sentence rewording, and follow-ups for day 4 and day 9. The template tier opens with what you share, then ties your closest CV project to what the startup builds in one sentence ("I built Askdocs, a RAG assistant over college notes…, which is close to the AI work RocketSDR does"). It uses the CV's own words and picks phrasing per founder by a stable hash, so drafts vary but are reproducible. A unit test drafts for all 201 founders in 3 tones and 3 variants and requires every draft to pass the checker.
 
 **Other tools, all held to the same rule:**
 
@@ -177,7 +194,7 @@ There is no code path that takes a recipient from the request. Unit tests cover 
 
 **Quality.**
 
-- 73 unit tests: scoring, extraction, the truthfulness checker in both directions, every template draft for every founder, the send guard, email patterns, the coach, briefs, paste and LinkedIn parsing, intros, deliverability and DNS verdicts, hiring merges, reply tags and the planner.
+- 80 unit tests: scoring, extraction, the truthfulness checker in both directions, every template draft for every founder, the send guard, email patterns, the coach, briefs, paste and LinkedIn parsing, intros, deliverability and DNS verdicts, hiring merges, reply tags, the planner, community-list parsing and the "listed" email status.
 - Two Playwright tests: the full demo flow (a made-up claim is blocked), and the founder tools (paste, coach tip applied, a "built for you" claim blocked, a test send, a reply logged and the follow-ups stopped).
 - CI on GitHub Actions with a Mailpit service.
 - Keyboard shortcuts (⌘K, J/K/E/A/S), visible focus, reduced-motion support, and light and dark themes.
@@ -210,8 +227,8 @@ For this product the gap matters less than it looks. The recommended first conta
 
 ## Limitations and trade-offs
 
-- **92 startups, all YC.** It's one source with good founder data and clear terms. Other good startups are invisible to Warmline. Adding more sources means founder data I can't cite as cleanly.
-- **Emails are mostly guesses.** Only 3 of 89 have evidence beyond MX. I chose masking and honesty over looking complete.
+- **Mostly YC.** 92 of the 106 startups come from YC, one source with good founder data and clear terms. The other 14 came from community lists and were confirmed on their own sites. For those, there's no team size or YC batch, and founder backgrounds are only what their about pages say. Companies whose sites render only with JavaScript couldn't be confirmed and were left out (31 of the list's candidates), so the pool still misses good startups.
+- **Emails are mostly guesses.** Only 17 of 146 have evidence beyond MX: 9 public, 4 likely, and 4 listed by a community list, which is a third-party claim. I chose masking and honesty over looking complete.
 - **Founder facts come from bios.** If a founder's bio doesn't mention their school, a same-college match is missed. It's never invented.
 - **Rules-based CV extraction** handles conventional CV layouts. Unusual layouts, scanned PDFs (no OCR) and non-English CVs need the form. The model tiers help when they're available.
 - **Template drafts are still templates.** They now vary their openings and tie a project to the startup in one sentence, but a careful reader can tell. Ollama writes better, and is checked the same way. The in-browser model wasn't good enough for whole drafts.

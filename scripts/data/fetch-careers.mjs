@@ -8,6 +8,11 @@ import { readFile, writeFile } from "node:fs/promises";
 import { cachedFetch } from "../lib/polite.mjs";
 
 const raw = JSON.parse(await readFile("data/raw/yc.json", "utf8"));
+try {
+  raw.push(...JSON.parse(await readFile("data/raw/discovered.json", "utf8")));
+} catch {
+  /* discovery not run */
+}
 const ATS = /(jobs\.lever\.co|boards\.greenhouse\.io|job-boards\.greenhouse\.io|jobs\.ashbyhq\.com|apply\.workable\.com|[a-z0-9-]+\.keka\.com\/careers|zohorecruit|wellfound\.com\/company|instahyre\.com|cutshort\.io|careers\.[a-z0-9-]+\.[a-z.]+|notion\.site\/[^"']*(career|job|hiring))/i;
 const LINK = /href=["']([^"'#]+)["'][^>]*>([\s\S]{0,120}?)<\/a>/gi;
 const ENG = /\b(software|backend|back-end|frontend|front-end|full[- ]?stack|founding|platform|ml|machine learning|ai|data|devops|sre|mobile|android|ios)\s+(engineer|developer)|\bSDE\b|engineering intern/i;

@@ -11,10 +11,10 @@ export type SourcedFact = {
   evidence?: string;
 };
 
-export type EmailStatus = "public" | "verified" | "likely" | "unknown" | "invalid" | "not_checked";
+export type EmailStatus = "public" | "verified" | "likely" | "listed" | "unknown" | "invalid" | "not_checked";
 
 export type EmailStep = {
-  step: "public" | "pattern" | "syntax" | "mx" | "provider" | "smtp" | "catch_all";
+  step: "public" | "listed" | "pattern" | "syntax" | "mx" | "provider" | "smtp" | "catch_all";
   result: "pass" | "fail" | "skipped" | "info";
   detail: string;
   source_url?: string;
@@ -22,7 +22,8 @@ export type EmailStep = {
 
 export type FounderEmail = {
   /** A team address the company publishes (hello@, founders@…), with where it's published. */
-  channel?: { address: string; source_url: string } | null;
+  /** origin is set when the inbox comes from a community list rather than the company's own pages. */
+  channel?: { address: string; source_url: string | null; origin?: string } | null;
   /** Only set when the address is published publicly (status "public"). */
   address: string | null;
   /** What the UI shows for inferred addresses, e.g. "a•••@example.in". */
@@ -58,7 +59,10 @@ export type Startup = {
   sector_tags: string[];
   rationale_tags: string[];
   stage: string;
-  batch: string;
+  /** YC batch; null for companies found via a community list and confirmed on their own site. */
+  batch: string | null;
+  /** Set when a community list pointed us to the company; the facts still come from primary sources. */
+  discovered_via?: string;
   founded_year: number | null;
   city: string | null;
   location: string | null;

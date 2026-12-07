@@ -9,6 +9,13 @@ import { findCompanies, findInstitutes, findSkills } from "../../src/lib/knowled
 
 const criteria = JSON.parse(await readFile("data/criteria.json", "utf8"));
 const raw = JSON.parse(await readFile("data/raw/yc.json", "utf8"));
+// Companies a community list pointed to, re-checked on a primary source by discover.mjs.
+try {
+  const found = JSON.parse(await readFile("data/raw/discovered.json", "utf8"));
+  for (const d of found) if (!raw.some((r) => r.slug === d.slug)) raw.push(d);
+} catch {
+  /* discovery not run */
+}
 let careers = {};
 try {
   careers = JSON.parse(await readFile("data/raw/careers.json", "utf8"));
@@ -88,7 +95,7 @@ for (const c of raw) {
       ? "hiring"
       : "none";
   // No signal found: kept, but labelled "watchlist" and given no hiring points.
-  const ycPage = c.yc_url;
+  const ycPage = c.yc_url; // null for non-YC companies: each founder then cites the page that names them
   const founders = c.founders.map((f) => {
     const id = `${c.slug}--${slugify(f.name)}`;
     const text = `${f.title}. ${f.bio}`;
@@ -98,17 +105,17 @@ for (const c of raw) {
       role: f.title,
       bio: f.bio,
       technical: TECHNICAL.test(text),
-      education: factsFrom(f.bio, findInstitutes, ycPage),
-      companies: factsFrom(f.bio, (s) => findCompanies(s).filter((x) => x.toLowerCase() !== c.name.toLowerCase()), ycPage),
+      education: factsFrom(f.bio, findInstitutes, f.source_url ?? ycPage),
+      companies: factsFrom(f.bio, (s) => findCompanies(s).filter((x) => x.toLowerCase() !== c.name.toLowerCase()), f.source_url ?? ycPage),
       links: { linkedin: f.linkedin_url, twitter: f.twitter_url },
       email: emails[id] ?? notChecked,
-      source_url: ycPage,
-      retrieved_at: c.retrieved_at,
+      source_url: f.source_url ?? ycPage,
+      retrieved_at: f.retrieved_at ?? c.retrieved_at,
     };
   });
 
   const tags = c.tags;
-  const year = Number(c.batch.match(/\d{4}/)?.[0] ?? 0);
+  const year = Number((c.batch ?? "").match(/\d{4}/)?.[0] ?? c.year_founded ?? 0);
   const remote = c.regions.some((r) => /remote/i.test(r)) || /remote/i.test(c.location ?? "");
   const rationale = [];
   if (has(tags, ["Artificial Intelligence", "AI", "Generative AI", "Machine Learning", "AI Assistant"])) rationale.push("ai-native");
@@ -125,7 +132,7 @@ for (const c of raw) {
 
   const descText = `${c.one_liner}. ${c.long_description ?? ""}`;
   const tech = [
-    ...factsFrom(descText, findSkills, c.yc_url),
+    ...factsFrom(descText, findSkills, c.yc_url ?? c.website),
     ...c.jobs.flatMap((j) => findSkills(j.title).map((v) => ({ value: v, source_url: j.url ?? c.yc_url, evidence: `Job posting: ${j.title}` }))),
   ].filter((f, i, a) => a.findIndex((g) => g.value === f.value) === i);
 
@@ -140,7 +147,8 @@ for (const c of raw) {
     sector_tags: tags,
     rationale_tags: rationale,
     stage: c.stage,
-    batch: c.batch,
+    batch: c.batch ?? null,
+    ...(c.discovered_via ? { discovered_via: c.discovered_via } : {}),
     founded_year: c.year_founded,
     city: c.city,
     location: c.location,
@@ -168,7 +176,8 @@ const db = {
     `Y Combinator companies located in India, status ${criteria.status.join("/")}, stage ${criteria.stage.join("/")}, ` +
     `batch ${criteria.min_batch_year} or later, team of ${criteria.max_team_size} or fewer, with a software tag (AI, developer tools, SaaS, infrastructure and similar) ` +
     `and none of the hardware, health, food or real-estate tags, and at least one founder listed. Hiring is checked on the YC page and the company's careers page; ` +
-    `companies with no hiring signal stay in as a labelled watchlist. Rules in data/criteria.json, applied by scripts/data/select.mjs.`,
+    `companies with no hiring signal stay in as a labelled watchlist. Rules in data/criteria.json, applied by scripts/data/select.mjs. ` +
+    `Also: companies two StartupsMap community lists pointed to, kept only where a primary source (the YC page, or the company's own site naming a founder and an Indian presence) confirms them; see data/discovery.json.`,
   counts: { startups: startups.length, founders: startups.reduce((s, x) => s + x.founders.length, 0) },
   startups,
 };

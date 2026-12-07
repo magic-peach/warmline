@@ -1,0 +1,983 @@
+[
+ {
+  "slug": "adopt-ai",
+  "name": "Adopt AI",
+  "yc_url": null,
+  "website": "https://adopt.ai",
+  "one_liner": "AI agents categorize, reconcile and close your books inside the systems you already use. Nothing posts without your sign-off. Start free.",
+  "long_description": "AI agents categorize, reconcile and close your books inside the systems you already use. Nothing posts without your sign-off. Start free.",
+  "tags": [
+   "AI"
+  ],
+  "industry": null,
+  "batch": null,
+  "stage": "Early",
+  "status": "Active",
+  "year_founded": null,
+  "team_size": null,
+  "city": "Bengaluru",
+  "location": "Bengaluru, India",
+  "regions": [
+   "India"
+  ],
+  "is_hiring": false,
+  "jobs": [],
+  "jobs_url": null,
+  "company_links": {
+   "linkedin": null,
+   "twitter": null,
+   "github": null
+  },
+  "founders": [
+   {
+    "name": "Deepak Anchala",
+    "title": "Founder",
+    "bio": "",
+    "linkedin_url": null,
+    "twitter_url": null,
+    "source_url": "https://www.adopt.ai/",
+    "retrieved_at": "2026-12-07T08:09:08.281Z"
+   },
+   {
+    "name": "Rahul Bhattacharya",
+    "title": "Founder",
+    "bio": "",
+    "linkedin_url": null,
+    "twitter_url": null,
+    "source_url": "https://www.adopt.ai/",
+    "retrieved_at": "2026-12-07T08:09:08.281Z"
+   },
+   {
+    "name": "Anirudh Badam",
+    "title": "Founder",
+    "bio": "",
+    "linkedin_url": null,
+    "twitter_url": null,
+    "source_url": "https://www.adopt.ai/",
+    "retrieved_at": "2026-12-07T08:09:08.281Z"
+   }
+  ],
+  "retrieved_at": "2026-12-07T08:09:08.281Z",
+  "discovered_via": "StartupsMap community list",
+  "sources": [
+   {
+    "url": "https://www.adopt.ai/",
+    "what": "company homepage: description, Bengaluru presence",
+    "retrieved_at": "2026-12-07T08:09:08.281Z"
+   },
+   {
+    "url": "https://www.adopt.ai/",
+    "what": "company site: names the founders",
+    "retrieved_at": "2026-12-07T08:09:08.281Z"
+   }
+  ],
+  "evidence": {
+   "india": "Bengaluru"
+  }
+ },
+ {
+  "slug": "angoor-ai",
+  "name": "Angoor AI",
+  "yc_url": null,
+  "website": "https://angoor.ai",
+  "one_liner": "Angoor AI is an Agentic AI-native Customer Interaction Platform to help businesses automate their customer engagement across all platforms like WhatsApp, Calls, Web, Instagram, Email, Messenger, everything.",
+  "long_description": "Angoor AI is an Agentic AI-native Customer Interaction Platform to help businesses automate their customer engagement across all platforms like WhatsApp, Calls, Web, Instagram, Email, Messenger, everything.",
+  "tags": [
+   "AI"
+  ],
+  "industry": null,
+  "batch": null,
+  "stage": "Early",
+  "status": "Active",
+  "year_founded": null,
+  "team_size": null,
+  "city": null,
+  "location": "India",
+  "regions": [
+   "India"
+  ],
+  "is_hiring": false,
+  "jobs": [],
+  "jobs_url": null,
+  "company_links": {
+   "linkedin": null,
+   "twitter": null,
+   "github": null
+  },
+  "founders": [
+   {
+    "name": "Arpit Agrawal",
+    "title": "Founder",
+    "bio": "",
+    "linkedin_url": null,
+    "twitter_url": null,
+    "source_url": "https://angoor.ai/",
+    "retrieved_at": "2026-12-07T08:09:06.874Z"
+   },
+   {
+    "name": "Anuj Agrawal",
+    "title": "Founder",
+    "bio": "",
+    "linkedin_url": null,
+    "twitter_url": null,
+    "source_url": "https://angoor.ai/",
+    "retrieved_at": "2026-12-07T08:09:06.874Z"
+   },
+   {
+    "name": "Rishabh Kumar",
+    "title": "Founder",
+    "bio": "Rishabh Kumar",
+    "linkedin_url": null,
+    "twitter_url": null,
+    "source_url": "https://angoor.ai/",
+    "retrieved_at": "2026-12-07T08:09:06.874Z"
+   }
+  ],
+  "retrieved_at": "2026-12-07T08:09:06.874Z",
+  "discovered_via": "StartupsMap community list",
+  "sources": [
+   {
+    "url": "https://angoor.ai/",
+    "what": "company homepage: description, India presence",
+    "retrieved_at": "2026-12-07T08:09:06.874Z"
+   },
+   {
+    "url": "https://angoor.ai/",
+    "what": "company site: names the founders",
+    "retrieved_at": "2026-12-07T08:09:06.874Z"
+   }
+  ],
+  "evidence": {
+   "india": "© 2024-2026 Angoor AI Private Limited All rights reserved."
+  }
+ },
+ {
+  "slug": "arrowhead",
+  "name": "Arrowhead",
+  "yc_url": null,
+  "website": "https://arrowhead.ai",
+  "one_liner": "Enterprise-grade, humanlike AI voice agent for India. Arrowhead automates sales & support calls with understanding of Indian tonality, nuances and Indic languages.",
+  "long_description": "Enterprise-grade, humanlike AI voice agent for India. Arrowhead automates sales & support calls with understanding of Indian tonality, nuances and Indic languages.",
+  "tags": [
+   "AI",
+   "B2B"
+  ],
+  "industry": null,
+  "batch": null,
+  "stage": "Early",
+  "status": "Active",
+  "year_founded": null,
+  "team_size": null,
+  "city": "Bengaluru",
+  "location": "Bengaluru, India",
+  "regions": [
+   "India"
+  ],
+  "is_hiring": false,
+  "jobs": [],
+  "jobs_url": null,
+  "company_links": {
+   "linkedin": null,
+   "twitter": null,
+   "github": null
+  },
+  "founders": [
+   {
+    "name": "Devyani Gupta",
+    "title": "Founder",
+    "bio": "",
+    "linkedin_url": null,
+    "twitter_url": null,
+    "source_url": "https://arrowhead.ai/",
+    "retrieved_at": "2026-12-07T08:09:06.607Z"
+   },
+   {
+    "name": "Vengadanathan Srinivasan",
+    "title": "Founder",
+    "bio": "",
+    "linkedin_url": null,
+    "twitter_url": null,
+    "source_url": "https://arrowhead.ai/",
+    "retrieved_at": "2026-12-07T08:09:06.607Z"
+   }
+  ],
+  "retrieved_at": "2026-12-07T08:09:06.607Z",
+  "discovered_via": "StartupsMap community list",
+  "sources": [
+   {
+    "url": "https://arrowhead.ai/",
+    "what": "company homepage: description, Bengaluru presence",
+    "retrieved_at": "2026-12-07T08:09:06.607Z"
+   },
+   {
+    "url": "https://arrowhead.ai/",
+    "what": "company site: names the founders",
+    "retrieved_at": "2026-12-07T08:09:06.607Z"
+   }
+  ],
+  "evidence": {
+   "india": "Bengaluru, India"
+  }
+ },
+ {
+  "slug": "atomicwork",
+  "name": "Atomicwork",
+  "yc_url": null,
+  "website": "https://atomicwork.com",
+  "one_liner": "Atomicwork is the AI Workforce platform for IT — agentic ITSM & ESM that lets enterprises deploy, govern, and scale AI Coworkers alongside their people.",
+  "long_description": "Atomicwork is the AI Workforce platform for IT — agentic ITSM & ESM that lets enterprises deploy, govern, and scale AI Coworkers alongside their people.",
+  "tags": [
+   "AI",
+   "B2B"
+  ],
+  "industry": null,
+  "batch": null,
+  "stage": "Early",
+  "status": "Active",
+  "year_founded": null,
+  "team_size": null,
+  "city": "Bengaluru",
+  "location": "Bengaluru, India",
+  "regions": [
+   "India"
+  ],
+  "is_hiring": false,
+  "jobs": [],
+  "jobs_url": null,
+  "company_links": {
+   "linkedin": null,
+   "twitter": null,
+   "github": null
+  },
+  "founders": [
+   {
+    "name": "Vijay Rayapati",
+    "title": "Co-founder & CEO",
+    "bio": "Vijay Rayapati · Co-founder & CEO",
+    "linkedin_url": null,
+    "twitter_url": null,
+    "source_url": "https://www.atomicwork.com/company/about",
+    "retrieved_at": "2026-12-07T08:09:15.604Z"
+   },
+   {
+    "name": "Kiran Darisi",
+    "title": "Co-founder & CTO",
+    "bio": "Kiran Darisi · Co-founder & CTO",
+    "linkedin_url": null,
+    "twitter_url": null,
+    "source_url": "https://www.atomicwork.com/company/about",
+    "retrieved_at": "2026-12-07T08:09:15.604Z"
+   },
+   {
+    "name": "Parsuram Vijayasankar",
+    "title": "Co-founder and Chief Designer",
+    "bio": "Parsuram Vijayasankar · Co-founder and Chief Designer",
+    "linkedin_url": null,
+    "twitter_url": null,
+    "source_url": "https://www.atomicwork.com/company/about",
+    "retrieved_at": "2026-12-07T08:09:15.604Z"
+   }
+  ],
+  "retrieved_at": "2026-12-07T08:09:07.219Z",
+  "discovered_via": "StartupsMap community list",
+  "sources": [
+   {
+    "url": "https://www.atomicwork.com/",
+    "what": "company homepage: description, Bengaluru presence",
+    "retrieved_at": "2026-12-07T08:09:07.219Z"
+   },
+   {
+    "url": "https://www.atomicwork.com/company/about",
+    "what": "company site: names the founders",
+    "retrieved_at": "2026-12-07T08:09:15.604Z"
+   }
+  ],
+  "evidence": {
+   "india": "Bengaluru"
+  }
+ },
+ {
+  "slug": "codekarma",
+  "name": "CodeKarma",
+  "yc_url": null,
+  "website": "https://codekarma.ai",
+  "one_liner": "CodeKarma maps production behavior directly to code. Understand how systems actually behave in production.",
+  "long_description": "CodeKarma maps production behavior directly to code. Understand how systems actually behave in production.",
+  "tags": [
+   "AI"
+  ],
+  "industry": null,
+  "batch": null,
+  "stage": "Early",
+  "status": "Active",
+  "year_founded": null,
+  "team_size": null,
+  "city": "Bengaluru",
+  "location": "Bengaluru, India",
+  "regions": [
+   "India"
+  ],
+  "is_hiring": false,
+  "jobs": [],
+  "jobs_url": null,
+  "company_links": {
+   "linkedin": null,
+   "twitter": null,
+   "github": null
+  },
+  "founders": [
+   {
+    "name": "Anantharam Vanchi Prakash",
+    "title": "Co-Founder & CEO",
+    "bio": "Anantharam Vanchi Prakash · Co-Founder & CEO",
+    "linkedin_url": null,
+    "twitter_url": null,
+    "source_url": "https://codekarma.ai/",
+    "retrieved_at": "2026-12-07T08:09:06.859Z"
+   }
+  ],
+  "retrieved_at": "2026-12-07T08:09:06.859Z",
+  "discovered_via": "StartupsMap community list",
+  "sources": [
+   {
+    "url": "https://codekarma.ai/",
+    "what": "company homepage: description, Bengaluru presence",
+    "retrieved_at": "2026-12-07T08:09:06.859Z"
+   },
+   {
+    "url": "https://codekarma.ai/",
+    "what": "company site: names the founders",
+    "retrieved_at": "2026-12-07T08:09:06.859Z"
+   }
+  ],
+  "evidence": {
+   "india": "Bengaluru, IN"
+  }
+ },
+ {
+  "slug": "desible-ai",
+  "name": "Desible.ai",
+  "yc_url": null,
+  "website": "https://desible.ai",
+  "one_liner": "Transform customer engagement with enterprise grade autonomous AI agents. Optimize every interaction with  intelligent and compliant workflows that drive business outcomes",
+  "long_description": "Transform customer engagement with enterprise grade autonomous AI agents. Optimize every interaction with  intelligent and compliant workflows that drive business outcomes",
+  "tags": [
+   "AI",
+   "B2B"
+  ],
+  "industry": null,
+  "batch": null,
+  "stage": "Early",
+  "status": "Active",
+  "year_founded": null,
+  "team_size": null,
+  "city": "Bengaluru",
+  "location": "Bengaluru, India",
+  "regions": [
+   "India"
+  ],
+  "is_hiring": false,
+  "jobs": [],
+  "jobs_url": null,
+  "company_links": {
+   "linkedin": null,
+   "twitter": null,
+   "github": null
+  },
+  "founders": [
+   {
+    "name": "Omkar Raikar",
+    "title": "Co-founder - Tech & Product",
+    "bio": "Omkar Raikar · Co-founder - Tech & Product · AI-focused product and tech leader with 12+ years in machine learning, statistical modeling, and enterprise software delivery. Ex-Crisil and Edelweiss. Co-founded and exited an edtech startup. Drives Desible's AI, produc",
+    "linkedin_url": null,
+    "twitter_url": null,
+    "source_url": "https://desible.ai/company",
+    "retrieved_at": "2026-12-07T08:09:28.081Z"
+   }
+  ],
+  "retrieved_at": "2026-12-07T08:09:20.070Z",
+  "discovered_via": "StartupsMap community list",
+  "sources": [
+   {
+    "url": "https://desible.ai/",
+    "what": "company homepage: description, Bengaluru presence",
+    "retrieved_at": "2026-12-07T08:09:20.070Z"
+   },
+   {
+    "url": "https://desible.ai/company",
+    "what": "company site: names the founders",
+    "retrieved_at": "2026-12-07T08:09:28.081Z"
+   }
+  ],
+  "evidence": {
+   "india": "Bengaluru-based AI startup Desible.ai has raised Rs 32 crore in a seed-plus funding round. Prime Venture Partners led the round. Invention Engine, an existing investor also participated."
+  }
+ },
+ {
+  "slug": "dialflo",
+  "name": "Dialflo",
+  "yc_url": null,
+  "website": "https://dialflo.ai",
+  "one_liner": "India's first outcome-only voice AI. Every call answered, every load confirmed, every candidate screened, with measurable ROI for logistics and staffing teams, 24/7. Pay only when a call resolves.",
+  "long_description": "India's first outcome-only voice AI. Every call answered, every load confirmed, every candidate screened, with measurable ROI for logistics and staffing teams, 24/7. Pay only when a call resolves.",
+  "tags": [
+   "AI"
+  ],
+  "industry": null,
+  "batch": null,
+  "stage": "Early",
+  "status": "Active",
+  "year_founded": 2024,
+  "team_size": null,
+  "city": "Bengaluru",
+  "location": "Bengaluru, India",
+  "regions": [
+   "India"
+  ],
+  "is_hiring": false,
+  "jobs": [],
+  "jobs_url": null,
+  "company_links": {
+   "linkedin": null,
+   "twitter": null,
+   "github": null
+  },
+  "founders": [
+   {
+    "name": "Abhishek Kumar",
+    "title": "Founder & CEO",
+    "bio": "Abhishek Kumar · Founder & CEO",
+    "linkedin_url": null,
+    "twitter_url": null,
+    "source_url": "https://dialflo.ai/about",
+    "retrieved_at": "2026-12-07T08:09:32.936Z"
+   }
+  ],
+  "retrieved_at": "2026-12-07T08:09:30.897Z",
+  "discovered_via": "StartupsMap community list",
+  "sources": [
+   {
+    "url": "https://dialflo.ai/",
+    "what": "company homepage: description, Bengaluru presence",
+    "retrieved_at": "2026-12-07T08:09:30.897Z"
+   },
+   {
+    "url": "https://dialflo.ai/about",
+    "what": "company site: names the founders",
+    "retrieved_at": "2026-12-07T08:09:32.936Z"
+   }
+  ],
+  "evidence": {
+   "india": "24th Main Rd, 2nd Sector, BDA Layout, HSR Layout, Bengaluru, Karnataka 560102"
+  }
+ },
+ {
+  "slug": "kello",
+  "name": "Kello",
+  "yc_url": null,
+  "website": "https://kello.ai",
+  "one_liner": "Kello is an AI recruiting agency, powered by the #1 people search engine. You pay 15% of first-year salary, only when a candidate accepts your offer.",
+  "long_description": "Kello is an AI recruiting agency, powered by the #1 people search engine. You pay 15% of first-year salary, only when a candidate accepts your offer.",
+  "tags": [
+   "AI"
+  ],
+  "industry": null,
+  "batch": null,
+  "stage": "Early",
+  "status": "Active",
+  "year_founded": null,
+  "team_size": null,
+  "city": "Bengaluru",
+  "location": "Bengaluru, India",
+  "regions": [
+   "India"
+  ],
+  "is_hiring": false,
+  "jobs": [],
+  "jobs_url": null,
+  "company_links": {
+   "linkedin": null,
+   "twitter": null,
+   "github": null
+  },
+  "founders": [
+   {
+    "name": "Mona Gandhi",
+    "title": "Co-founder & CEO",
+    "bio": "Mona Gandhi · Co-founder & CEO · Mona was Airbnb's first female engineer and a founding member of its growth team. She later led the launch of Airbnb Experiences in India. She then founded Upraised, a product-management upskilling platform whose alumni ",
+    "linkedin_url": null,
+    "twitter_url": null,
+    "source_url": "https://kello.ai/about",
+    "retrieved_at": "2026-12-07T08:09:34.161Z"
+   },
+   {
+    "name": "Subramanya Jingade",
+    "title": "Co-founder & CTO",
+    "bio": "Subramanya Jingade · Co-founder & CTO · Subramanya co-founded AmbitionBox (acquired by Naukri), where 10M+ people a month see what a company is really like before they join. At Upraised, he worked on the other side of hiring: getting graduates hired, working c",
+    "linkedin_url": null,
+    "twitter_url": null,
+    "source_url": "https://kello.ai/about",
+    "retrieved_at": "2026-12-07T08:09:34.161Z"
+   }
+  ],
+  "retrieved_at": "2026-12-07T08:09:32.239Z",
+  "discovered_via": "StartupsMap community list",
+  "sources": [
+   {
+    "url": "https://kello.ai/",
+    "what": "company homepage: description, Bengaluru presence",
+    "retrieved_at": "2026-12-07T08:09:32.239Z"
+   },
+   {
+    "url": "https://kello.ai/about",
+    "what": "company site: names the founders",
+    "retrieved_at": "2026-12-07T08:09:34.161Z"
+   }
+  ],
+  "evidence": {
+   "india": ", Bengaluru, India."
+  }
+ },
+ {
+  "slug": "lyzr",
+  "name": "Lyzr",
+  "yc_url": null,
+  "website": "https://lyzr.ai",
+  "one_liner": "Build and manage enterprise AI locally with Lyzr, a private agent infrastructure platform for fully air-gapped, on-premises and VPC deployments.",
+  "long_description": "Build and manage enterprise AI locally with Lyzr, a private agent infrastructure platform for fully air-gapped, on-premises and VPC deployments.",
+  "tags": [
+   "AI",
+   "B2B",
+   "Infrastructure"
+  ],
+  "industry": null,
+  "batch": null,
+  "stage": "Early",
+  "status": "Active",
+  "year_founded": null,
+  "team_size": null,
+  "city": "Bengaluru",
+  "location": "Bengaluru, India",
+  "regions": [
+   "India"
+  ],
+  "is_hiring": false,
+  "jobs": [],
+  "jobs_url": null,
+  "company_links": {
+   "linkedin": null,
+   "twitter": null,
+   "github": null
+  },
+  "founders": [
+   {
+    "name": "Siva Surendira",
+    "title": "Founder",
+    "bio": "Siva Surendira on how Lyzr builds, orchestrates and secures enterprise agents fully on-prem, from Opencontroller to Lyzr Optimus.",
+    "linkedin_url": null,
+    "twitter_url": null,
+    "source_url": "https://www.lyzr.ai/",
+    "retrieved_at": "2026-12-07T08:09:46.126Z"
+   },
+   {
+    "name": "Jithin George",
+    "title": "CTO & Co-Founder",
+    "bio": "Jithin George · CTO & Co-Founder",
+    "linkedin_url": null,
+    "twitter_url": null,
+    "source_url": "https://www.lyzr.ai/about-us/",
+    "retrieved_at": "2026-12-07T08:09:48.106Z"
+   }
+  ],
+  "retrieved_at": "2026-12-07T08:09:46.126Z",
+  "discovered_via": "StartupsMap community list",
+  "sources": [
+   {
+    "url": "https://www.lyzr.ai/",
+    "what": "company homepage: description, Bengaluru presence",
+    "retrieved_at": "2026-12-07T08:09:46.126Z"
+   },
+   {
+    "url": "https://www.lyzr.ai/",
+    "what": "company site: names the founders",
+    "retrieved_at": "2026-12-07T08:09:46.126Z"
+   },
+   {
+    "url": "https://www.lyzr.ai/about-us/",
+    "what": "company site: names the founders",
+    "retrieved_at": "2026-12-07T08:09:48.106Z"
+   }
+  ],
+  "evidence": {
+   "india": "Bangalore"
+  }
+ },
+ {
+  "slug": "matters-ai",
+  "name": "Matters.AI",
+  "yc_url": null,
+  "website": "https://matters.ai",
+  "one_liner": "Your AI security engineer for data. Protects sensitive data wherever it travels and lives across cloud, SaaS, and endpoints with contextual intelligence and behavioral analysis.",
+  "long_description": "Your AI security engineer for data. Protects sensitive data wherever it travels and lives across cloud, SaaS, and endpoints with contextual intelligence and behavioral analysis.",
+  "tags": [
+   "AI",
+   "Developer Tools",
+   "B2B",
+   "Security",
+   "Infrastructure"
+  ],
+  "industry": null,
+  "batch": null,
+  "stage": "Early",
+  "status": "Active",
+  "year_founded": null,
+  "team_size": null,
+  "city": "Bengaluru",
+  "location": "Bengaluru, India",
+  "regions": [
+   "India"
+  ],
+  "is_hiring": false,
+  "jobs": [],
+  "jobs_url": null,
+  "company_links": {
+   "linkedin": null,
+   "twitter": null,
+   "github": null
+  },
+  "founders": [
+   {
+    "name": "Keshava Murthy",
+    "title": "Co-Founder & CEO",
+    "bio": "Keshava Murthy · Co-Founder & CEO",
+    "linkedin_url": null,
+    "twitter_url": null,
+    "source_url": "https://www.matters.ai/about-us",
+    "retrieved_at": "2026-12-07T08:09:48.768Z"
+   },
+   {
+    "name": "Harsh Sahu",
+    "title": "Co-Founder & CTO",
+    "bio": "Harsh Sahu · Co-Founder & CTO",
+    "linkedin_url": null,
+    "twitter_url": null,
+    "source_url": "https://www.matters.ai/about-us",
+    "retrieved_at": "2026-12-07T08:09:48.768Z"
+   }
+  ],
+  "retrieved_at": "2026-12-07T08:09:44.849Z",
+  "discovered_via": "StartupsMap community list",
+  "sources": [
+   {
+    "url": "https://www.matters.ai/",
+    "what": "company homepage: description, Bengaluru presence",
+    "retrieved_at": "2026-12-07T08:09:44.849Z"
+   },
+   {
+    "url": "https://www.matters.ai/about-us",
+    "what": "company site: names the founders",
+    "retrieved_at": "2026-12-07T08:09:48.768Z"
+   }
+  ],
+  "evidence": {
+   "india": "Ground Floor, Hustle Hub H1901, No. 175, 19th Main, Sector 4, HSR-Layout, Bangalore, 560102"
+  }
+ },
+ {
+  "slug": "prodoc-ai",
+  "name": "Prodoc AI",
+  "yc_url": null,
+  "website": "https://prodoc.ai",
+  "one_liner": "Prodoc AI helps hospitals in India acquire, engage and retain patients with a healthcare CRM, referral management, OPD intelligence and DPDPA compliance.",
+  "long_description": "Prodoc AI helps hospitals in India acquire, engage and retain patients with a healthcare CRM, referral management, OPD intelligence and DPDPA compliance.",
+  "tags": [
+   "AI",
+   "Security"
+  ],
+  "industry": null,
+  "batch": null,
+  "stage": "Early",
+  "status": "Active",
+  "year_founded": null,
+  "team_size": null,
+  "city": "Bengaluru",
+  "location": "Bengaluru, India",
+  "regions": [
+   "India"
+  ],
+  "is_hiring": false,
+  "jobs": [],
+  "jobs_url": null,
+  "company_links": {
+   "linkedin": null,
+   "twitter": null,
+   "github": null
+  },
+  "founders": [
+   {
+    "name": "Asit Kumar Vidyarthi",
+    "title": "Founder",
+    "bio": "",
+    "linkedin_url": null,
+    "twitter_url": null,
+    "source_url": "https://prodoc.ai/",
+    "retrieved_at": "2026-12-07T08:10:12.119Z"
+   },
+   {
+    "name": "Raghuvamshi Thakur",
+    "title": "Founder",
+    "bio": "",
+    "linkedin_url": null,
+    "twitter_url": null,
+    "source_url": "https://prodoc.ai/",
+    "retrieved_at": "2026-12-07T08:10:12.119Z"
+   }
+  ],
+  "retrieved_at": "2026-12-07T08:10:12.119Z",
+  "discovered_via": "StartupsMap community list",
+  "sources": [
+   {
+    "url": "https://prodoc.ai/",
+    "what": "company homepage: description, Bengaluru presence",
+    "retrieved_at": "2026-12-07T08:10:12.119Z"
+   },
+   {
+    "url": "https://prodoc.ai/",
+    "what": "company site: names the founders",
+    "retrieved_at": "2026-12-07T08:10:12.119Z"
+   }
+  ],
+  "evidence": {
+   "india": "Prodoc AI is an agentic AI platform for hospitals in India, based in Bengaluru. Its Patient Journey OS connects patient acquisition, OPD, IPD and patient retention in one system, from first enquiry to follow-up. Prodoc works as a healthcare CRM, a referral management system and a DPDPA compliance layer, and runs on top of your existing HIS or EMR. 200+ hospitals use Prodoc, with 1M+ patient engagements every month."
+  }
+ },
+ {
+  "slug": "revspot",
+  "name": "Revspot",
+  "yc_url": null,
+  "website": "https://revspot.ai",
+  "one_liner": "Spot, Revspot",
+  "long_description": "Spot, Revspot",
+  "tags": [
+   "AI"
+  ],
+  "industry": null,
+  "batch": null,
+  "stage": "Early",
+  "status": "Active",
+  "year_founded": 2024,
+  "team_size": null,
+  "city": "Bengaluru",
+  "location": "Bengaluru, India",
+  "regions": [
+   "India"
+  ],
+  "is_hiring": false,
+  "jobs": [],
+  "jobs_url": null,
+  "company_links": {
+   "linkedin": null,
+   "twitter": null,
+   "github": null
+  },
+  "founders": [
+   {
+    "name": "Darshan Subash",
+    "title": "Co-founder & CEO",
+    "bio": "Darshan Subash · Co-founder & CEO · Darshan comes from the revenue side of B2B data. He led customer success at Slintel and, after its acquisition by 6sense, held customer-success leadership roles there. Revspot began with the problem he kept seeing up clo",
+    "linkedin_url": null,
+    "twitter_url": null,
+    "source_url": "https://revspot.ai/about",
+    "retrieved_at": "2026-12-07T08:10:33.482Z"
+   },
+   {
+    "name": "Chirag Wadhera",
+    "title": "Co-founder & CTO",
+    "bio": "Chirag Wadhera · Co-founder & CTO · Chirag has spent close to a decade building consumer and fintech systems from Bengaluru. Before Revspot he led the wallet and payments org at Mudrex, running custody and payment infrastructure at million-user scale, with",
+    "linkedin_url": null,
+    "twitter_url": null,
+    "source_url": "https://revspot.ai/about",
+    "retrieved_at": "2026-12-07T08:10:33.482Z"
+   },
+   {
+    "name": "Varun Garg",
+    "title": "Co-founder & COO",
+    "bio": "Varun Garg · Co-founder & COO · Varun is an engineer from IIT Patna, where he earned his B.Tech in Computer Science. Before co-founding Revspot he built products across Knit AI, Workduck, InterviewBit, and Arcesium, from developer tooling to financial ",
+    "linkedin_url": null,
+    "twitter_url": null,
+    "source_url": "https://revspot.ai/about",
+    "retrieved_at": "2026-12-07T08:10:33.482Z"
+   }
+  ],
+  "retrieved_at": "2026-12-07T08:10:31.477Z",
+  "discovered_via": "StartupsMap community list",
+  "sources": [
+   {
+    "url": "https://revspot.ai/",
+    "what": "company homepage: description, Bengaluru presence",
+    "retrieved_at": "2026-12-07T08:10:31.477Z"
+   },
+   {
+    "url": "https://revspot.ai/about",
+    "what": "company site: names the founders",
+    "retrieved_at": "2026-12-07T08:10:33.482Z"
+   }
+  ],
+  "evidence": {
+   "india": "Chirag has spent close to a decade building consumer and fintech systems from Bengaluru. Before Revspot he led the wallet and payments org at Mudrex, running custody and payment infrastructure at million-user scale, with earlier engineering roles at WhiteHat Jr and CodeNation. He holds a B.Tech in Computer Science from IIT Patna."
+  }
+ },
+ {
+  "slug": "truegradient",
+  "name": "TrueGradient",
+  "yc_url": null,
+  "website": "https://truegradient.ai",
+  "one_liner": "Best AI supply chain planning software for consumer brands. Lift forecast accuracy by 8-12%, cut stockouts and excess inventory. Start free or book a demo.",
+  "long_description": "Best AI supply chain planning software for consumer brands. Lift forecast accuracy by 8-12%, cut stockouts and excess inventory. Start free or book a demo.",
+  "tags": [
+   "AI"
+  ],
+  "industry": null,
+  "batch": null,
+  "stage": "Early",
+  "status": "Active",
+  "year_founded": 2023,
+  "team_size": null,
+  "city": "Bengaluru",
+  "location": "Bengaluru, India",
+  "regions": [
+   "India"
+  ],
+  "is_hiring": false,
+  "jobs": [],
+  "jobs_url": null,
+  "company_links": {
+   "linkedin": null,
+   "twitter": null,
+   "github": null
+  },
+  "founders": [
+   {
+    "name": "Namrata Gupta",
+    "title": "COO",
+    "bio": "Namrata Gupta · COO · Previously, Product Consultant & Data Scientist at Walmart, Fidelity Investments, Razorpay",
+    "linkedin_url": null,
+    "twitter_url": null,
+    "source_url": "https://www.truegradient.ai/about-us",
+    "retrieved_at": "2026-12-07T08:10:59.292Z"
+   },
+   {
+    "name": "Siddharth Shahi",
+    "title": "CTO",
+    "bio": "Siddharth Shahi · CTO · Previously, Data Scientist at Ola, Dunzo · founding team of Samya.ai (now Asper.ai)",
+    "linkedin_url": null,
+    "twitter_url": null,
+    "source_url": "https://www.truegradient.ai/about-us",
+    "retrieved_at": "2026-12-07T08:10:59.292Z"
+   },
+   {
+    "name": "Ankur Verma",
+    "title": "CEO",
+    "bio": "Ankur Verma · CEO · Previously, ML Scientist at Walmart, Amazon, Dunzo · founding team of Samya.ai (now Asper.ai)",
+    "linkedin_url": null,
+    "twitter_url": null,
+    "source_url": "https://www.truegradient.ai/about-us",
+    "retrieved_at": "2026-12-07T08:10:59.292Z"
+   },
+   {
+    "name": "Jasneet Kohli",
+    "title": "CRO",
+    "bio": "Jasneet Kohli · CRO · Previously, VP of Go-To-Market at Antuit.ai · S&OP expert · ex-Mondelēz, ex-IBM",
+    "linkedin_url": null,
+    "twitter_url": null,
+    "source_url": "https://www.truegradient.ai/about-us",
+    "retrieved_at": "2026-12-07T08:10:59.292Z"
+   }
+  ],
+  "retrieved_at": "2026-12-07T08:10:56.771Z",
+  "discovered_via": "StartupsMap community list",
+  "sources": [
+   {
+    "url": "https://www.truegradient.ai/",
+    "what": "company homepage: description, Bengaluru presence",
+    "retrieved_at": "2026-12-07T08:10:56.771Z"
+   },
+   {
+    "url": "https://www.truegradient.ai/about-us",
+    "what": "company site: names the founders",
+    "retrieved_at": "2026-12-07T08:10:59.292Z"
+   }
+  ],
+  "evidence": {
+   "india": "Founded 2023 · Bangalore, India"
+  }
+ },
+ {
+  "slug": "vecton-ai",
+  "name": "Vecton AI",
+  "yc_url": null,
+  "website": "https://vecton.ai",
+  "one_liner": "AI consulting, automation, and custom models for banking and financial services. Deploy secure, compliant BFSI software faster with Vecton's AI-first approach.",
+  "long_description": "AI consulting, automation, and custom models for banking and financial services. Deploy secure, compliant BFSI software faster with Vecton's AI-first approach.",
+  "tags": [
+   "AI",
+   "Fintech"
+  ],
+  "industry": null,
+  "batch": null,
+  "stage": "Early",
+  "status": "Active",
+  "year_founded": null,
+  "team_size": null,
+  "city": "Bengaluru",
+  "location": "Bengaluru, India",
+  "regions": [
+   "India"
+  ],
+  "is_hiring": false,
+  "jobs": [],
+  "jobs_url": null,
+  "company_links": {
+   "linkedin": null,
+   "twitter": null,
+   "github": null
+  },
+  "founders": [
+   {
+    "name": "Himanshu Goyal",
+    "title": "CO-FOUNDER",
+    "bio": "Himanshu Goyal · CO-FOUNDER · Himanshu is a persistent product builder who thrives at the intersection of business and technology. An engineering alumnus of BITS Pilani, he has spent over five years experimenting with LLMs and Generative AI. Today, h",
+    "linkedin_url": null,
+    "twitter_url": null,
+    "source_url": "https://www.vecton.ai/about-us",
+    "retrieved_at": "2026-12-07T08:11:02.737Z"
+   },
+   {
+    "name": "Gaurav Mandlecha",
+    "title": "CO-FOUNDER",
+    "bio": "Gaurav Mandlecha · CO-FOUNDER · Gaurav holds a double major in Economics and Mechanical Engineering from BITS Pilani. A Pan Macmillan published author by 23, his professional journey spans both at a VC fund and at early-stage startups, experiences that",
+    "linkedin_url": null,
+    "twitter_url": null,
+    "source_url": "https://www.vecton.ai/about-us",
+    "retrieved_at": "2026-12-07T08:11:02.737Z"
+   }
+  ],
+  "retrieved_at": "2026-12-07T08:10:59.285Z",
+  "discovered_via": "StartupsMap community list",
+  "sources": [
+   {
+    "url": "https://www.vecton.ai/",
+    "what": "company homepage: description, Bengaluru presence",
+    "retrieved_at": "2026-12-07T08:10:59.285Z"
+   },
+   {
+    "url": "https://www.vecton.ai/about-us",
+    "what": "company site: names the founders",
+    "retrieved_at": "2026-12-07T08:11:02.737Z"
+   }
+  ],
+  "evidence": {
+   "india": "HSR Layout, Bangalore, India"
+  }
+ }
+]
