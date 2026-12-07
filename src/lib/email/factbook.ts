@@ -1,6 +1,7 @@
 // The facts one email may use: the user's facts plus this founder's and startup's public
 // record. Every sentence of a draft cites ids from this book; the checker uses it to
 // decide what is supported.
+import { originLabel } from "../types";
 import type { Founder, Profile, Startup, UserFact } from "../types";
 
 export type BookFact = {
@@ -26,7 +27,7 @@ export function buildFactBook(profile: Profile, facts: UserFact[], founder: Foun
   if (profile.preferences.lookingFor)
     put({ id: "you:looking", side: "you", label: "What you're looking for", value: profile.preferences.lookingFor, origin: "your profile" });
   for (const f of facts) {
-    const origin = f.origin.type === "form" ? `your profile (${f.origin.field})` : `${f.origin.type === "demo" ? "demo CV" : "CV"} line ${f.origin.line}`;
+    const origin = f.origin.type === "form" ? `your profile (${f.origin.field})` : originLabel(f.origin);
     put({
       id: `you:${f.id}`,
       side: "you",

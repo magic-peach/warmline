@@ -10,6 +10,7 @@ import { findFounder, useFacts, useProfile, useStartups, useStore } from "@/lib/
 import { type DraftCheck, MAX_WORDS, checkDraft } from "@/lib/email/check";
 import { type FactBook, buildFactBook } from "@/lib/email/factbook";
 import type { Draft, Founder, Outreach, Profile, Startup, Tone, UserFact } from "@/lib/types";
+import { CoachPanel } from "./coach-panel";
 import { Button, ButtonLink, Chip, Empty, EmailStatusChip, PageHead, Skeleton, SourceLink } from "./ui";
 
 const DAY = 86_400_000;
@@ -158,6 +159,7 @@ function Letter(props: { draft: Draft; founder: Founder; startup: Startup; book:
 
   const save = (patch: Partial<Draft>) => db.drafts.put({ ...draft, ...patch, approved: patch.approved ?? false, updatedAt: Date.now() });
   const bySentence = new Map(check.sentences.map((s) => [s.index, s]));
+  const names = useMemo(() => [founder.name, startup.name, profile.name].filter(Boolean), [founder.name, startup.name, profile.name]);
 
   const send = useCallback(async () => {
     if (!profile.email) {
@@ -416,6 +418,8 @@ function Letter(props: { draft: Draft; founder: Founder; startup: Startup; book:
           </p>
         </div>
       </div>
+
+      <CoachPanel item={ranked} facts={facts} book={book} sentences={draft.sentences} names={names} onApply={(sentences) => save({ sentences })} />
 
       {lastSend ? (
         <div role="status" className="mt-4 rounded-lg border border-accent bg-accent-soft p-4 text-sm text-ink">

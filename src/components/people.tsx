@@ -1,4 +1,5 @@
 "use client";
+import { originLabel } from "@/lib/types";
 import Link from "next/link";
 import { useRouter } from "next/navigation";
 import { useEffect, useMemo, useState } from "react";
@@ -240,7 +241,7 @@ function PersonRow({ r, n, busy, onWrite }: { r: Ranked; n: number; busy: boolea
                     x.userFacts.map((u) => (
                       <span key={u.id} className="block">
                         {u.value}:{" "}
-                        {u.origin.type === "form" ? "added by you" : `${u.origin.type === "demo" ? "demo CV" : "CV"} line ${u.origin.line}, “${u.origin.text}”`}
+                        {u.origin.type === "form" ? "added by you" : `${originLabel(u.origin)}, “${u.origin.text}”`}
                       </span>
                     ))
                   ) : (

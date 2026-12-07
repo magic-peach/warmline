@@ -247,7 +247,7 @@ function FactItem({ fact }: { fact: UserFact }) {
           <>You added this ({fact.origin.field}).</>
         ) : (
           <>
-            <span className="block text-ink-3">{fact.origin.type === "demo" ? "Demo CV" : "Your CV"}, line {fact.origin.line}</span>
+            <span className="block text-ink-3">{fact.origin.type === "file" ? `${fact.origin.file}, line ${fact.origin.line}` : `${fact.origin.type === "demo" ? "Demo CV" : "Your CV"}, line ${fact.origin.line}`}</span>
             <span className="mt-1 block font-serif text-sm text-ink">“{fact.origin.text}”</span>
             <span className="mt-1 block text-ink-3">Found by {fact.by === "rules" ? "rules" : fact.by === "user" ? "you" : fact.by === "ollama" ? "qwen2.5:7b, then checked against the line" : "the in-browser model, then checked against the line"}.</span>
           </>

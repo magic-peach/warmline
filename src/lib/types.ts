@@ -98,7 +98,16 @@ export type FactKind =
 export type FactOrigin =
   | { type: "cv"; line: number; text: string }
   | { type: "form"; field: string }
-  | { type: "demo"; line: number; text: string };
+  | { type: "demo"; line: number; text: string }
+  /** An imported file other than the CV, e.g. a LinkedIn PDF or Positions.csv in the data export. */
+  | { type: "file"; file: string; line: number; text: string };
+
+/** "CV line 4", "demo CV line 6", "Positions.csv line 3", "added by you". */
+export function originLabel(o: FactOrigin): string {
+  if (o.type === "form") return `added by you (${o.field})`;
+  if (o.type === "file") return `${o.file} line ${o.line}`;
+  return `${o.type === "demo" ? "demo CV" : "CV"} line ${o.line}`;
+}
 
 export type UserFact = {
   id: string;
@@ -160,4 +169,27 @@ export type Outreach = {
   notes: string;
   followUpDue: number | null;
   lastSend?: { at: number; deliveredTo: string; transport: string; previewUrl?: string; messageId?: string };
+  /** Follow-up plan made at the first test send. Nothing is sent automatically. */
+  plan?: FollowUpPlan;
 };
+
+export type FollowUpPlan = {
+  timezone: string; // IANA, e.g. "Asia/Kolkata"
+  window: string; // human label, e.g. "Tue–Thu, 10:00–11:30 IST"
+  steps: { day: number; due: number; subject: string; body: string; done: boolean }[];
+  /** Set when a reply is logged: the sequence stops. */
+  stoppedAt?: number;
+  stopReason?: string;
+};
+
+/** Text the user pasted from a founder's public profile (LinkedIn, X…). Browser only. */
+export type PastedProfile = { id: string; founderId: string; text: string; source: string; at: number };
+
+/** Someone the user knows, from a pasted list or CSV. Browser only. */
+export type Contact = { id: string; name: string; company: string; school: string; note: string; origin: string };
+
+/** A "build something for them" idea the user marked as built, with a link. */
+export type BuiltIdea = { id: string; startupId: string; title: string; link: string; at: number };
+
+export type ReplyIntent = "interested" | "later" | "referral" | "not_now" | "no";
+export type LoggedReply = { id: string; founderId: string; text: string; intent: ReplyIntent; why: string; by: "rules" | "ollama"; at: number };
