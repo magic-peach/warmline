@@ -9,6 +9,7 @@ import { SIGNAL_LABELS, type Signal, WEIGHTS } from "@/lib/match/score";
 import { type EmailStep, type Founder, originLabel } from "@/lib/types";
 import { BriefCard, PasteCard } from "./brief-card";
 import { IdeasCard } from "./ideas-card";
+import { IntrosCard } from "./intros-card";
 import { Button, ButtonLink, Chip, Empty, EmailStatusChip, PageHead, Provenance, Skeleton, SourceLink, emailHelp, fmtDate, initials } from "./ui";
 
 const STEP_LABEL: Record<EmailStep["step"], string> = {
@@ -205,6 +206,7 @@ export function FounderProfile() {
               </p>
             ) : null}
           </section>
+          {facts && profile && data ? <IntrosCard s={s} f={f} startups={data.startups} facts={facts} profile={profile} /> : null}
           {facts ? <IdeasCard s={s} facts={facts} /> : null}
         </div>
         <div className="space-y-6">
